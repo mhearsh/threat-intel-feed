@@ -6,9 +6,17 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-11-29 09:03 UTC   Count: 253   Expiry: 30 days               #
+#  Updated: 2026-11-29 12:50 UTC   Count: 244   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-29
+
+allegrolokalnie.oferta2568902.top/xbox-series-x-1tb-z-padem/k31rko7
+bucolic-empanada-56167f.netlify.app/login/login.html
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -370,9 +378,6 @@ redjaxfire.com/nfront.php
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-10-30
 
-134.209.82.225:8099/beacon
-134.209.89.212/r
-134.209.89.212/x86_64
 ai.akantoto.com/f3
 ai.akantoto.com/gn
 ai.akantoto.com/hw
@@ -385,7 +390,6 @@ ai.akantoto.com/sy
 ai.akantoto.com/ta
 ai.akantoto.com/xc
 ai.akantoto.com/yh
-api.telegram.org/bot8320911571:AAGWRwP6H6w41Ujb6F7lh6rccpqEx9KV51g/sendDocument
 b6.akasia988.net/b0
 b6.akasia988.net/bq4
 b6.akasia988.net/bz
@@ -397,13 +401,6 @@ b6.akasia988.net/nj
 b6.akasia988.net/wy
 b6.akasia988.net/yb
 balladquartz.com/curl/ajb6hflv17/7z625q0ah02v5qzgs17eri.dat
-d.bb69.org/b
-d.bb69.org/c
-d.bb69.org/q
-d.bb69.org/u
-hw.akantoto.com/cx
-hw.akantoto.com/ge
-hw.akantoto.com/hj
 p.au338.org/y
 s4.afktogel.org/ig/gate
 

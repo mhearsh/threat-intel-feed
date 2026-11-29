@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-11-29 09:03 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-11-29 12:50 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,22 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-11-29
 
-102[.]220[.]163[.]39
-109[.]160[.]32[.]123
-62[.]60[.]134[.]100
-62[.]60[.]134[.]103
-hxxp://12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-662061[.]pages[.]dev/
-hxxp://13n6e-ihp-8ewf-quiys-06-10-2026-hh[.]pages[.]dev/
-hxxp://1weu0-o1c-xztw-kjuxp-06-10-2026-hh[.]pages[.]dev/
-hxxp://2gp8e-lr0-10d2-gr5hf-20-09-2026-hh[.]pages[.]dev/
-hxxp://2vsed-p6z-xf0k-qokok-06-10-2026-hh[.]pages[.]dev/
-hxxp://356388405719-psxvpdwgo-phnbyixmao-761841372[.]pages[.]dev/
-hxxp://41470670517-lnhtddqcqpi-2484411833-bu8acecesqs[.]pages[.]dev/
-hxxp://4d7t7-m4v-wrht-5k5f3-09-10-2026-hh[.]pages[.]dev/
-hxxp://4s3se-ldb-3y07-igtrt-20-11-2026-aa[.]pages[.]dev/
-hxxp://50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde[.]pages[.]dev/
-hxxp://5321w-2su-dy9h-20hht-17-11-2026-aa[.]pages[.]dev/
-hxxp://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q[.]pages[.]dev/
+hxxp://3nmfx-5p9-p4xz-k2t30-06-10-2026-aa[.]pages[.]dev/
+hxxp://5klec-mcw-vir7-ntlit-13-11-2026-aa[.]pages[.]dev/
+hxxp://6ky11-qsm-iohe-4ubti-13-11-2026-aa[.]pages[.]dev/
+hxxp://8n1si-64m-qeyp-8b7l5-26-09-2026-aa[.]pages[.]dev/
+hxxp://account-pxo4[.]vercel[.]app/
+hxxp://afd-mujin-prod-f5f0cwamevcwdycy[.]a03[.]azurefd[.]net/
+hxxp://allegrolokalnie[.]oferta2568902[.]top/xbox-series-x-1tb-z-padem/k31rko7
+hxxp://bet-365-world[.]com/
+hxxp://blue-checkmark[.]pages[.]dev/
+hxxp://blue-tick-center[.]pages[.]dev/
+hxxp://bradesco[.]especialistajuridico[.]digital/
+hxxp://bucolic-empanada-56167f[.]netlify[.]app/login/login[.]html
 
 
 # Auto-Fetch-ThreatIntel
@@ -69,4 +65,32 @@ hxxp://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q[.]pages[.]dev/
 # 2026-10-29
 
 23[.]254[.]226[.]103
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-27
+
+101[.]133[.]229[.]117
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-25
+
+111[.]170[.]148[.]141
 
