@@ -11,14 +11,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--f98fb9f5-5dae-4584-974e-75330c7c0bd5",
+  "id": "indicator--629684c2-c66b-45a4-ac8a-b29303d32317",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://3nmfx-5p9-p4xz-k2t30-06-10-2026-aa.pages.dev/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -29,14 +29,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--be2cca8e-5938-48a4-bdd7-edc16c989419",
+  "id": "indicator--cc4e87c6-3302-416e-97d8-0efff5df0a92",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://5klec-mcw-vir7-ntlit-13-11-2026-aa.pages.dev/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -47,14 +47,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--89e306d3-9014-4f5d-8ca4-8a9f2560dae2",
+  "id": "indicator--09d17c88-8b4c-435c-8be9-244eb7031f46",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://6ky11-qsm-iohe-4ubti-13-11-2026-aa.pages.dev/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -65,14 +65,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--c587eba3-9b15-4538-a54d-846e03579bdd",
+  "id": "indicator--abf026cf-e850-4538-bc7f-8212092b88fc",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://8n1si-64m-qeyp-8b7l5-26-09-2026-aa.pages.dev/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -83,14 +83,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--023c6cb1-d68f-4c4f-b7b0-3d5084302309",
+  "id": "indicator--c614bc0f-75e6-4cfa-bd7d-b3284d5b5b76",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://account-pxo4.vercel.app/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -101,14 +101,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--4f2ec226-4739-476d-9c01-fe6ad59afdff",
+  "id": "indicator--cdd8999e-84ca-4637-84a4-7169de88c9bf",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://afd-mujin-prod-f5f0cwamevcwdycy.a03.azurefd.net/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -119,14 +119,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--f96b0988-a2ea-4653-b862-15af08f5f1bd",
+  "id": "indicator--b7341593-7b46-4656-b5a3-ef612e4e0503",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://allegrolokalnie.oferta2568902.top/xbox-series-x-1tb-z-padem/k31rko7']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -137,14 +137,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--464c00a3-beeb-44e4-9b57-47ed0723a19a",
+  "id": "indicator--7dc2801d-a1c2-418e-ba68-3a46af876fab",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://bet-365-world.com/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -155,14 +155,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--88c6601e-9107-4f9f-a452-865b2f847970",
+  "id": "indicator--03ef393f-0d9b-46ac-a2e5-c87372ee5386",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://blue-checkmark.pages.dev/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -173,14 +173,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--c5fb0913-ec51-47ed-9ea2-f4a10a8274c0",
+  "id": "indicator--7faade5b-af84-40bd-90b0-45408582e857",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://blue-tick-center.pages.dev/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -191,14 +191,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--33681397-5f41-4fb3-ab5d-b9057fa00fba",
+  "id": "indicator--5a37d124-d9b2-49d5-9e7d-71abb780a447",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://bradesco.especialistajuridico.digital/']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -209,14 +209,14 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--901df398-71b0-49fa-8c31-493c79757ba7",
+  "id": "indicator--ccc353b2-7ffa-4a87-832c-1b2f337f067f",
   "created": "2026-11-29T12:50:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "phishing url",
   "pattern": "[url:value = 'http://bucolic-empanada-56167f.netlify.app/login/login.html']",
   "pattern_type": "stix",
   "valid_from": "2026-11-29T12:50:00.000Z",
-  "confidence": 60,
+  "confidence": 54,
   "labels": [
    "phishing",
    "band:medium"
@@ -227,9 +227,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--33b77d8a-9b56-448e-840c-02dcd37ccdd6",
+  "id": "indicator--f927519d-0f9b-4f65-88ab-ed0fbb6a7a60",
   "created": "2026-11-04T06:25:00.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '47.239.109.26']",
   "pattern_type": "stix",
@@ -245,9 +245,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--7acf729c-08df-4e1c-bfed-372ed048c095",
+  "id": "indicator--0bf1e704-7b04-46bd-b9ae-9cfb38fa84cd",
   "created": "2026-11-03T21:06:11.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '157.137.227.61']",
   "pattern_type": "stix",
@@ -263,9 +263,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--be1d2b52-3425-4a43-8510-2d359fdb85dd",
+  "id": "indicator--027ba63c-af5d-4fb9-87ac-e068653e1bf8",
   "created": "2026-11-03T08:57:32.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '68.183.236.229']",
   "pattern_type": "stix",
@@ -281,9 +281,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--fc42c091-5530-42da-9495-abbb7f2cd155",
+  "id": "indicator--ee3914fd-618e-4bb6-809b-2dace09e8b3c",
   "created": "2026-11-02T05:22:13.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '8.160.165.56']",
   "pattern_type": "stix",
@@ -299,9 +299,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--515fd905-b13a-45a6-aa23-baecb0030cc5",
+  "id": "indicator--045d7f7b-14b1-4bd3-b827-0238ec5f03b9",
   "created": "2026-11-01T07:40:38.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '101.42.49.202']",
   "pattern_type": "stix",
@@ -317,9 +317,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--cd0cf95d-0f8a-4925-96a1-70e2babf5e00",
+  "id": "indicator--d1a19b94-612b-4b92-8cc7-e72c3bb31564",
   "created": "2026-11-01T07:40:38.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '177.5.76.21']",
   "pattern_type": "stix",
@@ -335,9 +335,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--b5d02bb8-8a5f-4d0a-b0ee-93088c413c11",
+  "id": "indicator--937cb364-c6f8-4604-b3a2-798e821b8e14",
   "created": "2026-11-01T00:11:13.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '64.118.128.131']",
   "pattern_type": "stix",
@@ -353,9 +353,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--4af80cd7-310f-4ebb-8ac3-1ba4452cbe3d",
+  "id": "indicator--3eeb4749-061c-485a-9bca-da7e4d906c7b",
   "created": "2026-10-29T10:02:58.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '23.254.226.103']",
   "pattern_type": "stix",
@@ -371,9 +371,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--bc65764e-12bf-4052-8770-6ff5656c9df6",
+  "id": "indicator--53984a87-8ecd-4b5e-b7d8-0cf9625bd6dc",
   "created": "2026-10-28T06:05:17.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '122.51.179.8']",
   "pattern_type": "stix",
@@ -389,9 +389,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--26aed92f-fb32-4366-a231-0ce2ede39eb8",
+  "id": "indicator--a2390843-d5ee-4b83-8caf-98e30d97b5b3",
   "created": "2026-10-26T21:22:53.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '39.96.78.162']",
   "pattern_type": "stix",
@@ -407,9 +407,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--60c1c4de-247b-4a41-990b-72c57c08d403",
+  "id": "indicator--50f85b36-965d-4f8c-b8dc-532f99142e19",
   "created": "2026-10-25T20:22:44.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '111.170.148.141']",
   "pattern_type": "stix",
@@ -425,9 +425,9 @@
  {
   "type": "indicator",
   "spec_version": "2.1",
-  "id": "indicator--2abadd88-fa2c-4651-976f-2b482d3c94eb",
+  "id": "indicator--d99ccf29-7fb0-4815-a272-7558e774af93",
   "created": "2026-10-24T18:53:10.000Z",
-  "modified": "2026-11-29T18:10:05.000Z",
+  "modified": "2026-11-29T23:09:25.000Z",
   "name": "Cobaltstrike ip",
   "pattern": "[ipv4-addr:value = '176.121.51.1']",
   "pattern_type": "stix",

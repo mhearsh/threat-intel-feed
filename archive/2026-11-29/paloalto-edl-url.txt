@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-11-29 18:10 UTC   Count: 1165   Expiry: 30 days              #
+#  Updated: 2026-11-29 23:09 UTC   Count: 1146   Expiry: 30 days              #
 #                                                                             #
 ###############################################################################
 
@@ -1400,17 +1400,6 @@ z4.afktogel.org
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-10-30
 
-b6.akasia988.net/b0
-b6.akasia988.net/bq4
-b6.akasia988.net/bz
-b6.akasia988.net/chb
-b6.akasia988.net/cv
-b6.akasia988.net/k
-b6.akasia988.net/lke
-b6.akasia988.net/nj
-b6.akasia988.net/wy
-b6.akasia988.net/yb
-balladquartz.com/curl/ajb6hflv17/7z625q0ah02v5qzgs17eri.dat
 s4.afktogel.org/ig/gate
 
 
@@ -1438,22 +1427,16 @@ barbarabonomiromagnoli.com
 benu.com.br
 blackmusic.com.br
 blog.anjobi.at
-bossbeyalpha.click
 bossbeyanadolu.store
 bossbeyavrupa.store
 branthtech.com.br
 camelinksolutions.com
 catalinaconsultant.com
-chiru.upper.jp
 clarorecargas.online
 cm.afktogel.org
 cnit.com.br
-cognituslifesciences.com
-coloradomarketingresources.com
 concretecuttingae.com
 concretehomesaruba.lat
-coursepulse.sitasys.in
-curseddark.co.uk
 cvbmynpm.bittu.store
 cvya.com
 d.bb69.org
@@ -1504,9 +1487,7 @@ yjhxyhjj.bossbey15.click
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-29
 
-c.bb69.org
 crackedkrypton.xyz
-f0qnr43h.epexecutivecoaching.com
 gutmann.lol
 
 

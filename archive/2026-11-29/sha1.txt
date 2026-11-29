@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious file hash collection                              #
 #  Format:  one SHA1 (40 hex) per line; '#' = comment                         #
 #  Usage:   EDR / AV block lists, hunting                                     #
-#  Updated: 2026-11-29 18:10 UTC   Count: 388   Expiry: 30 days               #
+#  Updated: 2026-11-29 23:09 UTC   Count: 388   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 

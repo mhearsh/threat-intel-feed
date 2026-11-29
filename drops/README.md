@@ -60,3 +60,4 @@ License: see [LICENSE](../LICENSE).
 | 2026-11-27 | #34 | 24 | Cobalt Strike, phishing | [CSV](2026/11/2026-11-27-drop-34.csv) | [summary](2026/11/2026-11-27-drop-34.png) · [list](2026/11/2026-11-27-drop-34-list.png) |
 | 2026-11-28 | #35 | 24 | phishing, Cobalt Strike | [CSV](2026/11/2026-11-28-drop-35.csv) | [summary](2026/11/2026-11-28-drop-35.png) · [list](2026/11/2026-11-28-drop-35-list.png) |
 | 2026-11-29 | #36 | 24 | phishing, Cobalt Strike, multi-blocklist | [CSV](2026/11/2026-11-29-drop-36.csv) | [summary](2026/11/2026-11-29-drop-36.png) · [list](2026/11/2026-11-29-drop-36-list.png) |
+| 2026-11-30 | #37 | 24 | phishing, Cobalt Strike | [CSV](2026/11/2026-11-30-drop-37.csv) | [summary](2026/11/2026-11-30-drop-37.png) · [list](2026/11/2026-11-30-drop-37-list.png) |

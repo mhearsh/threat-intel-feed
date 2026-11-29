@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-11-29 18:10 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 3083 SHA-256 · 388 SHA-1 · 388 MD5._
+_Last update: 2026-11-29 23:09 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 3033 SHA-256 · 388 SHA-1 · 388 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://3nmfx-5p9-p4xz-k2t30-06-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://5klec-mcw-vir7-ntlit-13-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://6ky11-qsm-iohe-4ubti-13-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://8n1si-64m-qeyp-8b7l5-26-09-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://account-pxo4[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://afd-mujin-prod-f5f0cwamevcwdycy[.]a03[.]azurefd[.]net` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://allegrolokalnie[.]oferta2568902[.]top/xbox-series-x-1` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://bet-365-world[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://blue-checkmark[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://blue-tick-center[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://bradesco[.]especialistajuridico[.]digital/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://bucolic-empanada-56167f[.]netlify[.]app/login/login[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://3nmfx-5p9-p4xz-k2t30-06-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://5klec-mcw-vir7-ntlit-13-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://6ky11-qsm-iohe-4ubti-13-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://8n1si-64m-qeyp-8b7l5-26-09-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://account-pxo4[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://afd-mujin-prod-f5f0cwamevcwdycy[.]a03[.]azurefd[.]net` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://allegrolokalnie[.]oferta2568902[.]top/xbox-series-x-1` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://bet-365-world[.]com/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://blue-checkmark[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://blue-tick-center[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://bradesco[.]especialistajuridico[.]digital/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://bucolic-empanada-56167f[.]netlify[.]app/login/login[.` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 | 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
