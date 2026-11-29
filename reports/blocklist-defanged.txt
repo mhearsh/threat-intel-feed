@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-11-29 05:40 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-11-29 09:03 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -31,13 +31,6 @@ hxxp://4s3se-ldb-3y07-igtrt-20-11-2026-aa[.]pages[.]dev/
 hxxp://50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde[.]pages[.]dev/
 hxxp://5321w-2su-dy9h-20hht-17-11-2026-aa[.]pages[.]dev/
 hxxp://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q[.]pages[.]dev/
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-26
-
-85[.]11[.]167[.]63
 
 
 # Auto-Fetch-ThreatIntel
@@ -69,4 +62,11 @@ hxxp://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q[.]pages[.]dev/
 101[.]42[.]49[.]202
 177[.]5[.]76[.]21
 64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-29
+
+23[.]254[.]226[.]103
 

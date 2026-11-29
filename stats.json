@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 05:40 UTC",
+ "updated": "2026-11-29 09:03 UTC",
  "count": 24,
  "score_scale": "0-100",
  "bands": {
@@ -9,11 +9,11 @@
  },
  "fresh_6h": 16,
  "hashes": {
-  "sha256": 3317,
+  "sha256": 3278,
   "sha1": 476,
   "md5": 476
  },
- "hash_count": 4269,
+ "hash_count": 4230,
  "types": {
   "url": 12,
   "ip": 12
@@ -26,8 +26,8 @@
  "sources": {
   "OpenPhish": 12,
   "IPsum-L5": 4,
-  "Spamhaus-DROP": 5,
+  "Spamhaus-DROP": 4,
   "C2IntelFeeds": 8,
-  "ThreatFox": 7
+  "ThreatFox": 8
  }
 }
