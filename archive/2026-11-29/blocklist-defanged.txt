@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-11-29 12:50 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-11-29 18:10 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -76,13 +76,6 @@ hxxp://bucolic-empanada-56167f[.]netlify[.]app/login/login[.]html
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-101[.]133[.]229[.]117
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-10-26
 
 39[.]96[.]78[.]162
@@ -93,4 +86,11 @@ hxxp://bucolic-empanada-56167f[.]netlify[.]app/login/login[.]html
 # 2026-10-25
 
 111[.]170[.]148[.]141
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+176[.]121[.]51[.]1
 

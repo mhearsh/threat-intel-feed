@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-11-29 12:50 UTC   Count: 1196   Expiry: 30 days              #
+#  Updated: 2026-11-29 18:10 UTC   Count: 1165   Expiry: 30 days              #
 #                                                                             #
 ###############################################################################
 
@@ -1400,18 +1400,6 @@ z4.afktogel.org
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-10-30
 
-ai.akantoto.com/f3
-ai.akantoto.com/gn
-ai.akantoto.com/hw
-ai.akantoto.com/ir
-ai.akantoto.com/nj
-ai.akantoto.com/no
-ai.akantoto.com/ny
-ai.akantoto.com/p2
-ai.akantoto.com/sy
-ai.akantoto.com/ta
-ai.akantoto.com/xc
-ai.akantoto.com/yh
 b6.akasia988.net/b0
 b6.akasia988.net/bq4
 b6.akasia988.net/bz
@@ -1423,7 +1411,6 @@ b6.akasia988.net/nj
 b6.akasia988.net/wy
 b6.akasia988.net/yb
 balladquartz.com/curl/ajb6hflv17/7z625q0ah02v5qzgs17eri.dat
-p.au338.org/y
 s4.afktogel.org/ig/gate
 
 
@@ -1508,7 +1495,6 @@ realestate.financialhouse.gr
 s4.afktogel.org
 sometimes-i-fuck-a.baby
 va9ucaqk.bossbey13.click
-vazsilvaconstruction.com
 vt0potv8.bossbey1.click
 y6auq3j5.forgestudios.co
 yjhxyhjj.bossbey15.click
@@ -1518,27 +1504,10 @@ yjhxyhjj.bossbey15.click
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-29
 
-71vu88ey.bossbeyagency.click
-ac5qz4t1.urgentblue.com
-arrtofphotography.com
-artkoruna.ru
-ayuow0q7.bossbey71.click
-bossbey71.click
-bossbeyagency.click
 c.bb69.org
 crackedkrypton.xyz
 f0qnr43h.epexecutivecoaching.com
-fileagreement.xyz
-flv.aeoncash.org
-greatwivesforme.wifenet.lol
 gutmann.lol
-k1.bb69.org
-namecheat.niggerservers.xyz
-nossaestante.com.br
-q.aeoncash.org
-travertinekurgans.info
-vmi3703999.contaboserver.net
-yrayg0ro.sleavepiker.com
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox

@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-11-29 12:50 UTC   Count: 244   Expiry: 30 days               #
+#  Updated: 2026-11-29 18:10 UTC   Count: 231   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -378,18 +378,6 @@ redjaxfire.com/nfront.php
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-10-30
 
-ai.akantoto.com/f3
-ai.akantoto.com/gn
-ai.akantoto.com/hw
-ai.akantoto.com/ir
-ai.akantoto.com/nj
-ai.akantoto.com/no
-ai.akantoto.com/ny
-ai.akantoto.com/p2
-ai.akantoto.com/sy
-ai.akantoto.com/ta
-ai.akantoto.com/xc
-ai.akantoto.com/yh
 b6.akasia988.net/b0
 b6.akasia988.net/bq4
 b6.akasia988.net/bz
@@ -401,6 +389,5 @@ b6.akasia988.net/nj
 b6.akasia988.net/wy
 b6.akasia988.net/yb
 balladquartz.com/curl/ajb6hflv17/7z625q0ah02v5qzgs17eri.dat
-p.au338.org/y
 s4.afktogel.org/ig/gate
 

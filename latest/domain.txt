@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-11-29 12:50 UTC   Count: 952   Expiry: 30 days               #
+#  Updated: 2026-11-29 18:10 UTC   Count: 934   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -1114,7 +1114,6 @@ realestate.financialhouse.gr
 s4.afktogel.org
 sometimes-i-fuck-a.baby
 va9ucaqk.bossbey13.click
-vazsilvaconstruction.com
 vt0potv8.bossbey1.click
 y6auq3j5.forgestudios.co
 yjhxyhjj.bossbey15.click
@@ -1124,27 +1123,10 @@ yjhxyhjj.bossbey15.click
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-29
 
-71vu88ey.bossbeyagency.click
-ac5qz4t1.urgentblue.com
-arrtofphotography.com
-artkoruna.ru
-ayuow0q7.bossbey71.click
-bossbey71.click
-bossbeyagency.click
 c.bb69.org
 crackedkrypton.xyz
 f0qnr43h.epexecutivecoaching.com
-fileagreement.xyz
-flv.aeoncash.org
-greatwivesforme.wifenet.lol
 gutmann.lol
-k1.bb69.org
-namecheat.niggerservers.xyz
-nossaestante.com.br
-q.aeoncash.org
-travertinekurgans.info
-vmi3703999.contaboserver.net
-yrayg0ro.sleavepiker.com
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox
