@@ -6,27 +6,31 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-11-28 09:32 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-11-29 05:40 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-28
+# 2026-11-29
 
-hxxp://0lrb8-aj7-rjp5-d3t08-04-10-2026-aa[.]pages[.]dev/
-hxxp://0qfr4-j0z-korr-mcql0-05-10-2026-hh[.]pages[.]dev/
-hxxp://1-b0q[.]pages[.]dev/
-hxxp://1l523-ktu-nwao-6u75c-08-11-2026-aa[.]pages[.]dev/
-hxxp://1xe7x-92n-fl89-0w1l1-06-11-2026-aa[.]pages[.]dev/
-hxxp://37imz-5q3-gl6e-p1zk9-06-11-2026-aa[.]pages[.]dev/
-hxxp://394tl-30p-kwdg-f6v4w-05-11-2026-aa[.]pages[.]dev/
-hxxp://3g8sz-yd4-6zy9-k4ji3-06-11-2026-aa[.]pages[.]dev/
-hxxp://5fbd3-4pl-ih6s-05yzn-20-10-2026-aa[.]pages[.]dev/
-hxxp://6jidk-zzt-6z15-mn1z4-04-10-2026-hh[.]pages[.]dev/
-hxxp://6jyzm-kwz-ja07-ri59y-10-10-2026-aa[.]pages[.]dev/
-hxxp://6ybma-noj-5ome-06mjb-05-10-2026-aa[.]pages[.]dev/
+102[.]220[.]163[.]39
+109[.]160[.]32[.]123
+62[.]60[.]134[.]100
+62[.]60[.]134[.]103
+hxxp://12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-662061[.]pages[.]dev/
+hxxp://13n6e-ihp-8ewf-quiys-06-10-2026-hh[.]pages[.]dev/
+hxxp://1weu0-o1c-xztw-kjuxp-06-10-2026-hh[.]pages[.]dev/
+hxxp://2gp8e-lr0-10d2-gr5hf-20-09-2026-hh[.]pages[.]dev/
+hxxp://2vsed-p6z-xf0k-qokok-06-10-2026-hh[.]pages[.]dev/
+hxxp://356388405719-psxvpdwgo-phnbyixmao-761841372[.]pages[.]dev/
+hxxp://41470670517-lnhtddqcqpi-2484411833-bu8acecesqs[.]pages[.]dev/
+hxxp://4d7t7-m4v-wrht-5k5f3-09-10-2026-hh[.]pages[.]dev/
+hxxp://4s3se-ldb-3y07-igtrt-20-11-2026-aa[.]pages[.]dev/
+hxxp://50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde[.]pages[.]dev/
+hxxp://5321w-2su-dy9h-20hht-17-11-2026-aa[.]pages[.]dev/
+hxxp://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -65,32 +69,4 @@ hxxp://6ybma-noj-5ome-06mjb-05-10-2026-aa[.]pages[.]dev/
 101[.]42[.]49[.]202
 177[.]5[.]76[.]21
 64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-29
-
-23[.]254[.]226[.]103
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-101[.]133[.]229[.]117
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
 

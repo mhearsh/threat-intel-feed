@@ -6,9 +6,27 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-11-28 09:32 UTC   Count: 1325   Expiry: 30 days              #
+#  Updated: 2026-11-29 05:40 UTC   Count: 1221   Expiry: 30 days              #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-29
+
+12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-662061.pages.dev
+13n6e-ihp-8ewf-quiys-06-10-2026-hh.pages.dev
+1weu0-o1c-xztw-kjuxp-06-10-2026-hh.pages.dev
+2gp8e-lr0-10d2-gr5hf-20-09-2026-hh.pages.dev
+2vsed-p6z-xf0k-qokok-06-10-2026-hh.pages.dev
+356388405719-psxvpdwgo-phnbyixmao-761841372.pages.dev
+41470670517-lnhtddqcqpi-2484411833-bu8acecesqs.pages.dev
+4d7t7-m4v-wrht-5k5f3-09-10-2026-hh.pages.dev
+4s3se-ldb-3y07-igtrt-20-11-2026-aa.pages.dev
+50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde.pages.dev
+5321w-2su-dy9h-20hht-17-11-2026-aa.pages.dev
+9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -1392,22 +1410,10 @@ b6.akasia988.net/nj
 b6.akasia988.net/wy
 b6.akasia988.net/yb
 balladquartz.com/curl/ajb6hflv17/7z625q0ah02v5qzgs17eri.dat
-c.bb69.org/d
-c.bb69.org/f
-c.bb69.org/m
-c.bb69.org/o
-c.bb69.org/q
-c.bb69.org/y
 d.bb69.org/b
 d.bb69.org/c
 d.bb69.org/q
 d.bb69.org/u
-d5.ajuna88.org/b1
-d5.ajuna88.org/bp
-d5.ajuna88.org/bv
-d5.ajuna88.org/ek
-d5.ajuna88.org/m
-d5.ajuna88.org/nv
 dk.ajuna88.org/b
 dk.ajuna88.org/ct
 dk.ajuna88.org/cz
@@ -1513,64 +1519,11 @@ yjhxyhjj.bossbey15.click
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-10-29
-
-a.ajo889.org/ai
-a.ajo889.org/e0c
-a.ajo889.org/f
-a.ajo889.org/gk
-a.ajo889.org/h6
-a.ajo889.org/i08
-a.ajo889.org/kea
-a.ajo889.org/o
-a.ajo889.org/od
-a.ajo889.org/u
-a.ajo889.org/u3
-a.ajo889.org/wfs
-ag.aira99.org/c
-ag.aira99.org/e
-ag.aira99.org/h6
-ag.aira99.org/ia
-ag.aira99.org/jd
-ag.aira99.org/kb
-ag.aira99.org/n
-ag.aira99.org/q4
-ag.aira99.org/rb
-ag.aira99.org/sm
-ag.aira99.org/tu
-ag.aira99.org/z9
-ak.airbet.org/bx
-ak.airbet.org/c6
-ak.airbet.org/cc
-ak.airbet.org/fi
-ak.airbet.org/fpp
-ak.airbet.org/hi
-ak.airbet.org/jp
-ak.airbet.org/ko
-ak.airbet.org/ro
-m.ajo889.org/b2
-m.ajo889.org/dy
-m.ajo889.org/ge
-m.ajo889.org/hh
-m.ajo889.org/ip
-m.ajo889.org/l7
-m.ajo889.org/n0
-m.ajo889.org/or
-m.ajo889.org/os
-m.ajo889.org/p9
-m.ajo889.org/t6
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-29
 
-0dd93xws.bossbey20.click
-1xlbkrp4.bossbey1.click
 71vu88ey.bossbeyagency.click
 7vpwppvd.bossbey31.click
-960gz3a6.bossbeycity.click
 abreuquimica.com.br
 ac5qz4t1.urgentblue.com
 arrtofphotography.com
@@ -1579,44 +1532,27 @@ ayuow0q7.bossbey71.click
 b8ecrz1g.yellohotelsharmoni.com
 blbekcpc.bossbey69.click
 bloom-88.com
-bossbey1.click
-bossbey20.click
-bossbey30.click
 bossbey31.click
 bossbey69.click
 bossbey71.click
 bossbeyagency.click
-bryan.dvrcam.info
 c.bb69.org
-chrisrico.picklescoop.com
-coffiimg.beer
 crackedkrypton.xyz
 f0qnr43h.epexecutivecoaching.com
-f6mnq0ep.bossbey13.click
 fbcx5nas.bossbey15.click
-fh8bjwfs.bossbey30.click
 fileagreement.xyz
 flv.aeoncash.org
 genovaorobotic.com
-glcdn.githack.com
 greatwivesforme.wifenet.lol
 gutmann.lol
-if.aeoncash.org
-jifepzmu.bossbey12.click
-jq.aeoncash.org
 k1.bb69.org
 kfsesbn5.paars.poker
 ksm.aeoncash.org
-losaguilera-izaguirre.com
 lvtraveladventures.com
-m0.aeoncash.org
-magicalplanet.4nmn.com
-n.bamto.org
 namecheat.niggerservers.xyz
 nossaestante.com.br
 nvprofessional.com
 oi.bb69.org
-patriothousinggroup.com
 q.aeoncash.org
 t750k3kz.enfejar.casino
 travertinekurgans.info
@@ -1628,46 +1564,6 @@ yrayg0ro.sleavepiker.com
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-28
 
-0a07hpvb.georgelounge.com
-10buigpz.bossbey19.click
-1a6m3e8e.ased.store
-6os989ve.avako.store
-7n1cvrut.fazbet1.app
-a2rf9er0.bossbaba.store
-bossbey19.click
-c.bamto.org
-cw.aeon888link.org
-ek.aeoncash.org
-fazbet1.app
-g41nxq8p.bonolo.store
-georgelounge.com
-j3y2klex.bossbey11.click
-k.bala7.org
-klt.frontio.net
-kunaltailor.com
-lb.heronpull.cc
-lift50.com
-montanari.lol
-os.aeon888link.org
-otlosushi.com
-paringenieria.es
-q.bamto.org
-r.bamto.org
-rj9fhzwl.antava.store
-sail91.com
-sassafrastell.org
-sguf571h.bossbeyburda.xyz
-t-smc.top
-thetrendygalblog.com
-tufacrannog.info
 ubbrobccheck20.cc
-v9157o6o.bossbeybrk.store
 verifyidentrob01.cc
-wp.ttsc.tw
-wu517q9x.bossbeycenter.click
-www.backup.masjidulemaan.com
-www.ecopestcontrolperth.com.au
-www.k-diaspora.biz
-www.karagkiozis-chatzianagnostou.gr
-www.lirosseafood.gr
 

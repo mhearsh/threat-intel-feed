@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-11-28 09:32 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 3907 SHA-256 · 555 SHA-1 · 555 MD5._
+_Last update: 2026-11-29 05:40 UTC. 24 IOCs (url: 12, ip: 12); 16 first seen under 6h ago. File-hash feed: 3317 SHA-256 · 476 SHA-1 · 476 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://0lrb8-aj7-rjp5-d3t08-04-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://0qfr4-j0z-korr-mcql0-05-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://1-b0q[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://1l523-ktu-nwao-6u75c-08-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://1xe7x-92n-fl89-0w1l1-06-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://37imz-5q3-gl6e-p1zk9-06-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://394tl-30p-kwdg-f6v4w-05-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://3g8sz-yd4-6zy9-k4ji3-06-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://5fbd3-4pl-ih6s-05yzn-20-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://6jidk-zzt-6z15-mn1z4-04-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://6jyzm-kwz-ja07-ri59y-10-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://6ybma-noj-5ome-06mjb-05-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 13 | `85[.]11[.]167[.]63` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `hxxp://12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-66206` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://13n6e-ihp-8ewf-quiys-06-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://1weu0-o1c-xztw-kjuxp-06-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://2gp8e-lr0-10d2-gr5hf-20-09-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://2vsed-p6z-xf0k-qokok-06-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://356388405719-psxvpdwgo-phnbyixmao-761841372[.]pages[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://41470670517-lnhtddqcqpi-2484411833-bu8acecesqs[.]page` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://4d7t7-m4v-wrht-5k5f3-09-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://4s3se-ldb-3y07-igtrt-20-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde[.]pa` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://5321w-2su-dy9h-20hht-17-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `102[.]220[.]163[.]39` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 14 | `109[.]160[.]32[.]123` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 15 | `62[.]60[.]134[.]100` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

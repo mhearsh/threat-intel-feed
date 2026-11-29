@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-662061.pages.dev/,hxxp://12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-662061[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://13n6e-ihp-8ewf-quiys-06-10-2026-hh.pages.dev/,hxxp://13n6e-ihp-8ewf-quiys-06-10-2026-hh[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://1weu0-o1c-xztw-kjuxp-06-10-2026-hh.pages.dev/,hxxp://1weu0-o1c-xztw-kjuxp-06-10-2026-hh[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://2gp8e-lr0-10d2-gr5hf-20-09-2026-hh.pages.dev/,hxxp://2gp8e-lr0-10d2-gr5hf-20-09-2026-hh[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://2vsed-p6z-xf0k-qokok-06-10-2026-hh.pages.dev/,hxxp://2vsed-p6z-xf0k-qokok-06-10-2026-hh[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://356388405719-psxvpdwgo-phnbyixmao-761841372.pages.dev/,hxxp://356388405719-psxvpdwgo-phnbyixmao-761841372[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://41470670517-lnhtddqcqpi-2484411833-bu8acecesqs.pages.dev/,hxxp://41470670517-lnhtddqcqpi-2484411833-bu8acecesqs[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://4d7t7-m4v-wrht-5k5f3-09-10-2026-hh.pages.dev/,hxxp://4d7t7-m4v-wrht-5k5f3-09-10-2026-hh[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://4s3se-ldb-3y07-igtrt-20-11-2026-aa.pages.dev/,hxxp://4s3se-ldb-3y07-igtrt-20-11-2026-aa[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde.pages.dev/,hxxp://50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://5321w-2su-dy9h-20hht-17-11-2026-aa.pages.dev/,hxxp://5321w-2su-dy9h-20hht-17-11-2026-aa[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+http://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q.pages.dev/,hxxp://9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q[.]pages[.]dev/,url,phishing,60,2026-11-29T05:40Z,phishing;url;T1566.002;T1056.003,2026-11-29T05:40:37Z
+102.220.163.39,102[.]220[.]163[.]39,ip,multi-blocklist,54,2026-11-29T05:40Z,multi-blocklist;ip;T1595;T1110,2026-11-29T05:40:37Z
+109.160.32.123,109[.]160[.]32[.]123,ip,multi-blocklist,54,2026-11-29T05:40Z,multi-blocklist;ip;T1595;T1110,2026-11-29T05:40:37Z
+62.60.134.100,62[.]60[.]134[.]100,ip,multi-blocklist,54,2026-11-29T05:40Z,multi-blocklist;ip;T1595;T1110,2026-11-29T05:40:37Z
+62.60.134.103,62[.]60[.]134[.]103,ip,multi-blocklist,54,2026-11-29T05:40Z,multi-blocklist;ip;T1595;T1110,2026-11-29T05:40:37Z
+85.11.167.63,85[.]11[.]167[.]63,ip,Cobalt Strike,54,2026-11-26T05:46Z,cobalt-strike;ip;T1071;T1105,2026-11-26T05:48:46Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:22Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:04Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:58Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:22Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+101.42.49.202,101[.]42[.]49[.]202,ip,Cobalt Strike,54,2026-11-01T07:40Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+177.5.76.21,177[.]5[.]76[.]21,ip,Cobalt Strike,54,2026-11-01T07:40Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:10Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
