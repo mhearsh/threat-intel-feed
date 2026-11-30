@@ -1,0 +1,487 @@
+{
+ "type": "bundle",
+ "id": "bundle--f35b2a5d-7aac-47ef-a713-7768413ddd84",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0",
+   "created": "2026-11-30T00:00:00.000Z",
+   "modified": "2026-11-30T00:00:00.000Z",
+   "name": "threat-intel-feed",
+   "identity_class": "system"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f97968e3-f181-4127-a6cc-faf21904c9a7",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://515zq-pke-mazj-ifkke-16-11-2026-aa.pages.dev/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d5185d0e-4276-4553-ba1c-533185b99935",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://5veya-zg6-bavw-ei20y-16-11-2026-aa.pages.dev/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c1e82b38-4d44-4d66-a8b7-bf58eaa5cf84",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://app-suit-trezer.pages.dev/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0cff7bd9-a112-42b1-9aff-cd5cbcfa19c7",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://app-suit-trrzor.pages.dev/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ce44c3bb-feb0-4365-b04a-3f21e6f5d39b",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://att-1079.weeblysite.com/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ddd11d60-35f9-4efe-b29b-79eacede22f7",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://cf.780411.xyz/accessibility/microsoft-365']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--aaccf40a-a972-43db-8fee-ff2736fa071d",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://connect-104741.square.site/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8e40c97c-53a4-4c84-be07-8b85e0842f68",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://dvffv.blogspot.com/?m=1']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a9f5d515-ab52-4f82-b9ac-5259ae752bae",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://e10fq-wlx-38zb-8jj6q-16-11-2026-aa.pages.dev/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f424b25e-36e5-47fb-a1af-ca1ce73dfa9f",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://e9tli-yl0-vstw-40nv0-23-11-2026-aa.pages.dev/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5fcfe5fe-9aa2-4ddc-adc4-cddd7011f3fa",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://gotkgo.l.cd/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c88264b7-5ac6-4569-bbb1-719f6e4819ec",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "phishing url",
+   "pattern": "[url:value = 'http://ksm0o-ixd-sfkn-xlbta-26-09-2026-hh.pages.dev/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 60,
+   "labels": [
+    "phishing",
+    "band:medium"
+   ],
+   "description": "Credential-harvesting page | ATT&CK T1566.002, T1056.003 | sources: OpenPhish",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--70954a34-bc3a-447d-9e94-b6c85f28b07e",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "multi-blocklist ip",
+   "pattern": "[ipv4-addr:value = '109.160.32.113']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 54,
+   "labels": [
+    "multi-blocklist",
+    "band:medium"
+   ],
+   "description": "Flagged by 5+ independent blocklists (IPsum) | ATT&CK T1595, T1110 | sources: IPsum-L5,Spamhaus-DROP",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4f9ebfa5-2763-4243-a6ac-8e93695723ba",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "multi-blocklist ip",
+   "pattern": "[ipv4-addr:value = '109.160.32.36']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 54,
+   "labels": [
+    "multi-blocklist",
+    "band:medium"
+   ],
+   "description": "Flagged by 5+ independent blocklists (IPsum) | ATT&CK T1595, T1110 | sources: IPsum-L5,Spamhaus-DROP",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4e79e16b-cf7c-4d2d-9da7-7ab44935ccc2",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "multi-blocklist ip",
+   "pattern": "[ipv4-addr:value = '209.99.185.118']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 54,
+   "labels": [
+    "multi-blocklist",
+    "band:medium"
+   ],
+   "description": "Flagged by 5+ independent blocklists (IPsum) | ATT&CK T1595, T1110 | sources: IPsum-L5,Spamhaus-DROP",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9c6f0970-1d04-42c2-892e-375229e06a7e",
+   "created": "2026-11-30T03:01:46.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "multi-blocklist ip",
+   "pattern": "[ipv4-addr:value = '45.138.12.168']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-30T03:01:46.000Z",
+   "confidence": 54,
+   "labels": [
+    "multi-blocklist",
+    "band:medium"
+   ],
+   "description": "Flagged by 5+ independent blocklists (IPsum) | ATT&CK T1595, T1110 | sources: IPsum-L5,Spamhaus-DROP",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6d237d83-8da4-4f27-8f0a-a10791752095",
+   "created": "2026-11-04T06:25:00.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '47.239.109.26']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T06:25:00.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--10a68d7f-3c7d-4b6d-8502-414c01779831",
+   "created": "2026-11-03T21:06:11.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '157.137.227.61']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-03T21:06:11.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--43e62d7e-1f30-4525-9024-7864d67df94a",
+   "created": "2026-11-03T08:57:32.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '68.183.236.229']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-03T08:57:32.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1a1fa320-012d-45ce-8af8-b25f6020ccd7",
+   "created": "2026-11-02T05:22:13.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '8.160.165.56']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-02T05:22:13.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6e4c20e5-0adf-4113-bba3-ae66c246f349",
+   "created": "2026-11-01T07:40:38.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '101.42.49.202']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-01T07:40:38.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e93889ca-4a97-4bd5-bd35-e1ed56cc3caf",
+   "created": "2026-11-01T07:40:38.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '177.5.76.21']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-01T07:40:38.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ae65613c-d91d-4db4-ad7b-9dad13cd28da",
+   "created": "2026-11-01T00:11:13.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '64.118.128.131']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-01T00:11:13.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2cb9dc92-9ef7-4586-9ab1-145e36256a99",
+   "created": "2026-10-29T10:02:58.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "Cobaltstrike ip",
+   "pattern": "[ipv4-addr:value = '23.254.226.103']",
+   "pattern_type": "stix",
+   "valid_from": "2026-10-29T10:02:58.000Z",
+   "confidence": 54,
+   "labels": [
+    "Cobaltstrike",
+    "band:medium"
+   ],
+   "description": "Malware infrastructure (ThreatFox-reported) | ATT&CK T1071, T1105 | sources: C2IntelFeeds,ThreatFox",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--a0977735-858b-4d93-a40b-2c652243f914",
+   "created": "2026-11-30T03:01:50.000Z",
+   "modified": "2026-11-30T03:01:50.000Z",
+   "name": "threat-intel-feed IOC bundle 2026-11-30",
+   "published": "2026-11-30T03:01:50.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "threat-intel-feed: curated high-confidence IOCs (score >= 50), TLP:CLEAR. Updated 2026-11-30 03:01 UTC. Count: 24. Each indicator's created/valid_from is the date it first entered the feed.",
+   "created_by_ref": "identity--3238f2ba-6d62-56c4-a7c5-05c6ccafaef0",
+   "object_refs": [
+    "indicator--f97968e3-f181-4127-a6cc-faf21904c9a7",
+    "indicator--d5185d0e-4276-4553-ba1c-533185b99935",
+    "indicator--c1e82b38-4d44-4d66-a8b7-bf58eaa5cf84",
+    "indicator--0cff7bd9-a112-42b1-9aff-cd5cbcfa19c7",
+    "indicator--ce44c3bb-feb0-4365-b04a-3f21e6f5d39b",
+    "indicator--ddd11d60-35f9-4efe-b29b-79eacede22f7",
+    "indicator--aaccf40a-a972-43db-8fee-ff2736fa071d",
+    "indicator--8e40c97c-53a4-4c84-be07-8b85e0842f68",
+    "indicator--a9f5d515-ab52-4f82-b9ac-5259ae752bae",
+    "indicator--f424b25e-36e5-47fb-a1af-ca1ce73dfa9f",
+    "indicator--5fcfe5fe-9aa2-4ddc-adc4-cddd7011f3fa",
+    "indicator--c88264b7-5ac6-4569-bbb1-719f6e4819ec",
+    "indicator--70954a34-bc3a-447d-9e94-b6c85f28b07e",
+    "indicator--4f9ebfa5-2763-4243-a6ac-8e93695723ba",
+    "indicator--4e79e16b-cf7c-4d2d-9da7-7ab44935ccc2",
+    "indicator--9c6f0970-1d04-42c2-892e-375229e06a7e",
+    "indicator--6d237d83-8da4-4f27-8f0a-a10791752095",
+    "indicator--10a68d7f-3c7d-4b6d-8502-414c01779831",
+    "indicator--43e62d7e-1f30-4525-9024-7864d67df94a",
+    "indicator--1a1fa320-012d-45ce-8af8-b25f6020ccd7",
+    "indicator--6e4c20e5-0adf-4113-bba3-ae66c246f349",
+    "indicator--e93889ca-4a97-4bd5-bd35-e1ed56cc3caf",
+    "indicator--ae65613c-d91d-4db4-ad7b-9dad13cd28da",
+    "indicator--2cb9dc92-9ef7-4586-9ab1-145e36256a99"
+   ]
+  }
+ ]
+}

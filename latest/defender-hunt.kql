@@ -1,10 +1,14 @@
 // ============================================================================
 //  THREAT-INTEL-FEED - DAILY TOP IOCs HUNT (Defender XDR / Microsoft Sentinel)
 //  Purpose: hunt the top network IOCs (IPs, domains) over the last 7 days
-//  Updated: 2026-11-29 23:09 UTC   Count: 12   TLP:CLEAR
+//  Updated: 2026-11-30 03:01 UTC   Count: 12   TLP:CLEAR
 //  FirstPublished = date the IOC first entered the feed (newest first)
 // ============================================================================
 let iocs = datatable(Indicator:string, Type:string, Family:string, FirstPublished:datetime) [
+    "109.160.32.113", "ip", "multi-blocklist", datetime(2026-11-30T03:01:46Z),
+    "109.160.32.36", "ip", "multi-blocklist", datetime(2026-11-30T03:01:46Z),
+    "209.99.185.118", "ip", "multi-blocklist", datetime(2026-11-30T03:01:46Z),
+    "45.138.12.168", "ip", "multi-blocklist", datetime(2026-11-30T03:01:46Z),
     "47.239.109.26", "ip", "Cobaltstrike", datetime(2026-11-04T06:25:00Z),
     "157.137.227.61", "ip", "Cobaltstrike", datetime(2026-11-03T21:06:11Z),
     "68.183.236.229", "ip", "Cobaltstrike", datetime(2026-11-03T08:57:32Z),
@@ -12,11 +16,7 @@ let iocs = datatable(Indicator:string, Type:string, Family:string, FirstPublishe
     "101.42.49.202", "ip", "Cobaltstrike", datetime(2026-11-01T07:40:38Z),
     "177.5.76.21", "ip", "Cobaltstrike", datetime(2026-11-01T07:40:38Z),
     "64.118.128.131", "ip", "Cobaltstrike", datetime(2026-11-01T00:11:13Z),
-    "23.254.226.103", "ip", "Cobaltstrike", datetime(2026-10-29T10:02:58Z),
-    "122.51.179.8", "ip", "Cobaltstrike", datetime(2026-10-28T06:05:17Z),
-    "39.96.78.162", "ip", "Cobaltstrike", datetime(2026-10-26T21:22:53Z),
-    "111.170.148.141", "ip", "Cobaltstrike", datetime(2026-10-25T20:22:44Z),
-    "176.121.51.1", "ip", "Cobaltstrike", datetime(2026-10-24T18:53:10Z)
+    "23.254.226.103", "ip", "Cobaltstrike", datetime(2026-10-29T10:02:58Z)
 ];
 let ips = iocs | where Type == "ip" | project Indicator;
 let doms = iocs | where Type == "domain" | project Indicator;

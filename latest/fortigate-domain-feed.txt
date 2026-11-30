@@ -6,9 +6,25 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-11-29 23:09 UTC   Count: 926   Expiry: 30 days               #
+#  Updated: 2026-11-30 03:01 UTC   Count: 924   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-30
+
+515zq-pke-mazj-ifkke-16-11-2026-aa.pages.dev
+5veya-zg6-bavw-ei20y-16-11-2026-aa.pages.dev
+app-suit-trezer.pages.dev
+app-suit-trrzor.pages.dev
+att-1079.weeblysite.com
+connect-104741.square.site
+e10fq-wlx-38zb-8jj6q-16-11-2026-aa.pages.dev
+e9tli-yl0-vstw-40nv0-23-11-2026-aa.pages.dev
+gotkgo.l.cd
+ksm0o-ixd-sfkn-xlbta-26-09-2026-hh.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -1037,13 +1053,11 @@ z4.afktogel.org
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-30
 
-22ed84bl.georgelounge.bar
 2rzkuxmn.verticalrewards.com
 34234342342rerr.beer
 3bn9xbsj.bodes.store
 5obvjtqm.bossbey20.click
 9bumokde.yellohotelsharmoni.com
-9e9tjipz.bossbeyavrupa.store
 abmarketingstudio.co.uk
 alkausarpharma.com
 amati.org.uk
@@ -1057,22 +1071,15 @@ barbarabonomiromagnoli.com
 benu.com.br
 blackmusic.com.br
 blog.anjobi.at
-bossbeyanadolu.store
-bossbeyavrupa.store
-branthtech.com.br
 camelinksolutions.com
 catalinaconsultant.com
-clarorecargas.online
-cm.afktogel.org
 cnit.com.br
 concretecuttingae.com
 concretehomesaruba.lat
 cvbmynpm.bittu.store
-cvya.com
 d.bb69.org
 en9rg9th.avako.store
 events.mirthfield.cc
-farenaw.cc
 fm.afktogel.org
 gjuqlcwh.bossbey71.click
 hgtankkv.worknernorgram.rest
@@ -1108,17 +1115,8 @@ realestate.financialhouse.gr
 s4.afktogel.org
 sometimes-i-fuck-a.baby
 va9ucaqk.bossbey13.click
-vt0potv8.bossbey1.click
 y6auq3j5.forgestudios.co
 yjhxyhjj.bossbey15.click
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-10-29
-
-crackedkrypton.xyz
-gutmann.lol
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox

@@ -6,27 +6,31 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-11-29 23:09 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-11-30 03:01 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-29
+# 2026-11-30
 
-hxxp://3nmfx-5p9-p4xz-k2t30-06-10-2026-aa[.]pages[.]dev/
-hxxp://5klec-mcw-vir7-ntlit-13-11-2026-aa[.]pages[.]dev/
-hxxp://6ky11-qsm-iohe-4ubti-13-11-2026-aa[.]pages[.]dev/
-hxxp://8n1si-64m-qeyp-8b7l5-26-09-2026-aa[.]pages[.]dev/
-hxxp://account-pxo4[.]vercel[.]app/
-hxxp://afd-mujin-prod-f5f0cwamevcwdycy[.]a03[.]azurefd[.]net/
-hxxp://allegrolokalnie[.]oferta2568902[.]top/xbox-series-x-1tb-z-padem/k31rko7
-hxxp://bet-365-world[.]com/
-hxxp://blue-checkmark[.]pages[.]dev/
-hxxp://blue-tick-center[.]pages[.]dev/
-hxxp://bradesco[.]especialistajuridico[.]digital/
-hxxp://bucolic-empanada-56167f[.]netlify[.]app/login/login[.]html
+109[.]160[.]32[.]113
+109[.]160[.]32[.]36
+209[.]99[.]185[.]118
+45[.]138[.]12[.]168
+hxxp://515zq-pke-mazj-ifkke-16-11-2026-aa[.]pages[.]dev/
+hxxp://5veya-zg6-bavw-ei20y-16-11-2026-aa[.]pages[.]dev/
+hxxp://app-suit-trezer[.]pages[.]dev/
+hxxp://app-suit-trrzor[.]pages[.]dev/
+hxxp://att-1079[.]weeblysite[.]com/
+hxxp://cf[.]780411[.]xyz/accessibility/microsoft-365
+hxxp://connect-104741[.]square[.]site/
+hxxp://dvffv[.]blogspot[.]com/?m=1
+hxxp://e10fq-wlx-38zb-8jj6q-16-11-2026-aa[.]pages[.]dev/
+hxxp://e9tli-yl0-vstw-40nv0-23-11-2026-aa[.]pages[.]dev/
+hxxp://gotkgo[.]l[.]cd/
+hxxp://ksm0o-ixd-sfkn-xlbta-26-09-2026-hh[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -65,32 +69,4 @@ hxxp://bucolic-empanada-56167f[.]netlify[.]app/login/login[.]html
 # 2026-10-29
 
 23[.]254[.]226[.]103
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-25
-
-111[.]170[.]148[.]141
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-176[.]121[.]51[.]1
 
