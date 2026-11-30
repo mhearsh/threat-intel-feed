@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-11-30 07:19 UTC   Count: 924   Expiry: 30 days               #
+#  Updated: 2026-11-30 15:05 UTC   Count: 894   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,11 +15,21 @@
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-30
 
+01ff3-tpn-9ch9-2v6vc-23-11-2026-aa.pages.dev
+225q-ns24g-t2ns-60rom-kxmx83.pages.dev
+37q28w-ca2oh-3yjrqn-daxl.pages.dev
 515zq-pke-mazj-ifkke-16-11-2026-aa.pages.dev
 5veya-zg6-bavw-ei20y-16-11-2026-aa.pages.dev
+61ik-t3fxm-demb3-187o-bkck.pages.dev
+9h0c-w1ri-nqm5me-qma-npcct.pages.dev
+a-clone.netlify.app
+amazone-clone-by-lalit.netlify.app
+ameha-amazon-clone.netlify.app
+american-luxury.vercel.app
 app-suit-trezer.pages.dev
 app-suit-trrzor.pages.dev
 att-1079.weeblysite.com
+bjsc2-2qy-bu5x-5e7vw-22-11-2026-aa.pages.dev
 connect-104741.square.site
 e10fq-wlx-38zb-8jj6q-16-11-2026-aa.pages.dev
 e9tli-yl0-vstw-40nv0-23-11-2026-aa.pages.dev
@@ -974,11 +984,9 @@ x.aksara44d.org
 49crrg0d.bossbeynova.click
 49vcy2na.verticalrewards.com
 9win.world
-ac251.club
 ad-bear.net
 adnanpersiankitten.in
 anarivasfisioterapia.com
-boardmantra.in
 bookalookalike.co.uk
 bossbeybrk.store
 bossbeycenter.click
@@ -986,13 +994,10 @@ bossbeycity.click
 bossbeycrown.click
 cd.afktogel.org
 closestnum20.com
-clothes4work.co.uk
 compassagreement.cfd
 cxjtcyym.bossbeyagency.click
 d2jlyc6m.bossbeyhouse.click
-dagatructiep.digital
 devicelogin.neuidmsso.com
-devicelogin.utoronnto.ca
 dimatrust.com
 dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
 environmentchallenge.org
@@ -1009,24 +1014,18 @@ iantfoto.com
 ikikk2j7.sleavepiker.com
 imap.hazelmoss.cc
 incubateurdelafranchise.co
-inmemoriam.in
 irzl46yh.bossbaba.store
 j1uz3zee.bonolo.store
 kdtvl3x7.enfejar.casino
-kordramas.co
 l83i8m5k.bossbeyhouse.click
 lagogo.net
 login.sorrelglen.cc
-mu88a2.com
-mu88vuive.com
 pk69slot.vip
 r.au338.org
 r1.akasia988.net
 royalkiss.store
 rp.afktogel.org
 securetds.beer
-slotslotbentley.cc
-soicaurongbachkimmb.com
 sorrelglen.cc
 talentidea-sa.com
 thestephotel.com
@@ -1053,8 +1052,6 @@ z4.afktogel.org
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-30
 
-2rzkuxmn.verticalrewards.com
-34234342342rerr.beer
 3bn9xbsj.bodes.store
 5obvjtqm.bossbey20.click
 9bumokde.yellohotelsharmoni.com
@@ -1064,42 +1061,19 @@ amati.org.uk
 ashwinbk.com
 atozservies.com
 ava88t.work
-avisee.com
-b0silg64.bossbey12.click
-balladquartz.com
 barbarabonomiromagnoli.com
 benu.com.br
 blackmusic.com.br
-blog.anjobi.at
 camelinksolutions.com
-catalinaconsultant.com
 cnit.com.br
 concretecuttingae.com
-concretehomesaruba.lat
-cvbmynpm.bittu.store
-d.bb69.org
-en9rg9th.avako.store
-events.mirthfield.cc
-fm.afktogel.org
 gjuqlcwh.bossbey71.click
 hgtankkv.worknernorgram.rest
-hjazfioe.surf
-ikhsanjauhari.com
 iqv.sonicretroworld.cfd
-j0uxrx2g.paars.poker
-jaymarsh.4masgrooming.com
-l.bb69.org
-lahvidovre.dk
-mail.holzbrenzii.com
-melo.rs
 mns6fyl1.bossbey69.click
-mydiaperisfull.baby
-newhomebuildingservice.co.uk
 oceancoastshipping.ph
 originalotranto.it
-pawpawrath.org
 poollessons.net
-poopflavored.beer
 portfolio.prismscale.com
 pos-marine.com
 prairiedesk.cfd
@@ -1112,10 +1086,6 @@ quaseartistas.com.br
 rafastandfurious.es
 raybake.com
 realestate.financialhouse.gr
-s4.afktogel.org
-sometimes-i-fuck-a.baby
-va9ucaqk.bossbey13.click
-y6auq3j5.forgestudios.co
 yjhxyhjj.bossbey15.click
 
 
