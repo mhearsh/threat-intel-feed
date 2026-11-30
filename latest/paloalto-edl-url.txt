@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-11-30 18:02 UTC   Count: 1071   Expiry: 30 days              #
+#  Updated: 2026-11-30 23:03 UTC   Count: 1063   Expiry: 30 days              #
 #                                                                             #
 ###############################################################################
 
@@ -1332,7 +1332,6 @@ x.aksara44d.org
 193.148.56.77:8093/chunks/p_230c267932c77a53/manifest.json
 193.148.56.77:8093/files/bld_4Aj52lBKdt6aPc06eCeFHbos.exe
 193.148.56.77:8093/files/hb
-45.91.226.119/getinstall64
 r1.akasia988.net/m4/gate
 
 
@@ -1358,14 +1357,10 @@ cxjtcyym.bossbeyagency.click
 d2jlyc6m.bossbeyhouse.click
 dimatrust.com
 dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
-environmentchallenge.org
 f.au338.org
-fastcrimescenecleanupchicago.com
 fj8yfdpr.bossbey12.click
 gol1111.store
 gopotatomusic.com
-growingtogether.club
-gulfcoastgardenclub.org
 h7iarqsz.bossbeycrown.click
 hazelmoss.cc
 iantfoto.com
@@ -1410,9 +1405,6 @@ z4.afktogel.org
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-30
 
-5obvjtqm.bossbey20.click
-9bumokde.yellohotelsharmoni.com
-abmarketingstudio.co.uk
 iqv.sonicretroworld.cfd
 
 
