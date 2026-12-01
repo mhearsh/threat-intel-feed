@@ -1,0 +1,25 @@
+rank,ioc_defanged,type,family,score,band,sources,age_h,context,mitre,first_published
+1,hxxp://121hiu[.]senes[.]at/stakings/?b=YTo0OntzOjU6ImxhYmVsIjtzOjA6IiI7czozOiJ1c3IiO2k6NDY3O3M6NDoibm9wZCI7czoxNDoicnNzMi5zYXlsZXIuYXQiO3M6MToibyI7aToxMTM2O30=,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+2,hxxp://1fi07-a4c-67gc-5185l-23-11-2026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+3,hxxp://1vhgk-lag-olsp-eztva-21-11-2026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+4,hxxp://31ncv-mfg-fkz2-38w0b-14-09-2026-hh[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+5,hxxp://40hvg-fw6-uny9-hff13-26-09-2026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+6,hxxp://4106m-12i-dapv-crzf0-23-11-2026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+7,hxxp://7whi5-r7j-1fb2-f1tko-23-11-2026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+8,hxxp://adobe-booking-documents[.]strictly-by-invitation[.]workers[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+9,hxxp://avafj-57w-huqy-h8cts-28-09-2026-hh[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+10,hxxp://burfazi-mpt-qelvuro-p8d5ka91[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+11,hxxp://burzelo-mpt-fanquri-p6d9ka834[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+12,hxxp://bzkdjgz0w1iv-125460890570-ofc6dcsx20-xdmmapvetz-86724973[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.7,Credential-harvesting page,"T1566.002, T1056.003",2026-12-01T07:23:21Z
+13,101[.]36[.]110[.]162,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+14,102[.]220[.]161[.]248,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+15,104[.]152[.]52[.]204,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+16,104[.]152[.]52[.]210,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+17,104[.]152[.]52[.]214,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+18,46[.]151[.]182[.]82,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+19,77[.]239[.]124[.]192,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+20,85[.]155[.]15[.]188,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.7,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-01T07:23:21Z
+21,47[.]239[.]109[.]26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,649.7,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-04T06:25:00Z
+22,157[.]137[.]227[.]61,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,659.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T21:06:11Z
+23,68[.]183[.]236[.]229,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,671.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T08:57:32Z
+24,8[.]160[.]165[.]56,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,698.7,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-02T05:22:13Z

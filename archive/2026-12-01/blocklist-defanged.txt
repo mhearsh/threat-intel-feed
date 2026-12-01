@@ -1,0 +1,60 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-01 08:06 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-01
+
+101[.]36[.]110[.]162
+102[.]220[.]161[.]248
+104[.]152[.]52[.]204
+104[.]152[.]52[.]210
+104[.]152[.]52[.]214
+46[.]151[.]182[.]82
+77[.]239[.]124[.]192
+85[.]155[.]15[.]188
+hxxp://121hiu[.]senes[.]at/stakings/?b=YTo0OntzOjU6ImxhYmVsIjtzOjA6IiI7czozOiJ1c3IiO2k6NDY3O3M6NDoibm9wZCI7czoxNDoicnNzMi5zYXlsZXIuYXQiO3M6MToibyI7aToxMTM2O30=
+hxxp://1fi07-a4c-67gc-5185l-23-11-2026-aa[.]pages[.]dev/
+hxxp://1vhgk-lag-olsp-eztva-21-11-2026-aa[.]pages[.]dev/
+hxxp://31ncv-mfg-fkz2-38w0b-14-09-2026-hh[.]pages[.]dev/
+hxxp://40hvg-fw6-uny9-hff13-26-09-2026-aa[.]pages[.]dev/
+hxxp://4106m-12i-dapv-crzf0-23-11-2026-aa[.]pages[.]dev/
+hxxp://7whi5-r7j-1fb2-f1tko-23-11-2026-aa[.]pages[.]dev/
+hxxp://adobe-booking-documents[.]strictly-by-invitation[.]workers[.]dev/
+hxxp://avafj-57w-huqy-h8cts-28-09-2026-hh[.]pages[.]dev/
+hxxp://burfazi-mpt-qelvuro-p8d5ka91[.]pages[.]dev/
+hxxp://burzelo-mpt-fanquri-p6d9ka834[.]pages[.]dev/
+hxxp://bzkdjgz0w1iv-125460890570-ofc6dcsx20-xdmmapvetz-86724973[.]pages[.]dev/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+

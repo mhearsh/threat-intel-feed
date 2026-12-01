@@ -6,9 +6,33 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-11-30 23:03 UTC   Count: 1063   Expiry: 30 days              #
+#  Updated: 2026-12-01 08:06 UTC   Count: 1047   Expiry: 30 days              #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-01
+
+121hiu.senes.at/stakings/?b=YTo0OntzOjU6ImxhYmVsIjtzOjA6IiI7czozOiJ1c3IiO2k6NDY3O3M6NDoibm9wZCI7czoxNDoicnNzMi5zYXlsZXIuYXQiO3M6MToibyI7aToxMTM2O30=
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-01
+
+1fi07-a4c-67gc-5185l-23-11-2026-aa.pages.dev
+1vhgk-lag-olsp-eztva-21-11-2026-aa.pages.dev
+31ncv-mfg-fkz2-38w0b-14-09-2026-hh.pages.dev
+40hvg-fw6-uny9-hff13-26-09-2026-aa.pages.dev
+4106m-12i-dapv-crzf0-23-11-2026-aa.pages.dev
+7whi5-r7j-1fb2-f1tko-23-11-2026-aa.pages.dev
+adobe-booking-documents.strictly-by-invitation.workers.dev
+avafj-57w-huqy-h8cts-28-09-2026-hh.pages.dev
+burfazi-mpt-qelvuro-p8d5ka91.pages.dev
+burzelo-mpt-fanquri-p6d9ka834.pages.dev
+bzkdjgz0w1iv-125460890570-ofc6dcsx20-xdmmapvetz-86724973.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -1238,7 +1262,6 @@ yg26btqm.bodes.store
 74.0.48.128/api/ingest/session
 78.159.131.254/281
 78.159.131.254/yrjrs/ver.pa
-h.au338.org/a
 pu.aksara87.org/zm/gate
 x.aksara44d.org/km/gate
 
@@ -1326,67 +1349,36 @@ x.aksara44d.org
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-10-31
-
-193.148.56.77:8093/chunks/p_230c267932c77a53/manifest.json
-193.148.56.77:8093/files/bld_4Aj52lBKdt6aPc06eCeFHbos.exe
-193.148.56.77:8093/files/hb
-r1.akasia988.net/m4/gate
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-31
 
 49crrg0d.bossbeynova.click
-49vcy2na.verticalrewards.com
 9win.world
 ad-bear.net
 adnanpersiankitten.in
 anarivasfisioterapia.com
-bookalookalike.co.uk
-bossbeybrk.store
-bossbeycenter.click
-bossbeycity.click
 bossbeycrown.click
 cd.afktogel.org
-closestnum20.com
-compassagreement.cfd
-cxjtcyym.bossbeyagency.click
 d2jlyc6m.bossbeyhouse.click
 dimatrust.com
-dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
 f.au338.org
 fj8yfdpr.bossbey12.click
 gol1111.store
-gopotatomusic.com
 h7iarqsz.bossbeycrown.click
-hazelmoss.cc
 iantfoto.com
-ikikk2j7.sleavepiker.com
-imap.hazelmoss.cc
-incubateurdelafranchise.co
-irzl46yh.bossbaba.store
-j1uz3zee.bonolo.store
 kdtvl3x7.enfejar.casino
 l83i8m5k.bossbeyhouse.click
 lagogo.net
-login.sorrelglen.cc
 pk69slot.vip
 r.au338.org
 r1.akasia988.net
-royalkiss.store
 rp.afktogel.org
 securetds.beer
-sorrelglen.cc
 talentidea-sa.com
 thestephotel.com
-tuby27nu.paars.poker
 walshtimberflooring.com
 ws.designband.org
 wwc.co.za
-www.coralpalmprojects.com
 www.huzungozlum.com
 www.iceal.com.br
 www.jancorinnecross.com
@@ -1397,15 +1389,7 @@ www.lastronauta.it
 www.new-age-bookstore.amanamission.com
 www.ntokozoyingwana.com
 www.phuthotech.vn
-z.bet688.co
 z4.afktogel.org
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-10-30
-
-iqv.sonicretroworld.cfd
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox

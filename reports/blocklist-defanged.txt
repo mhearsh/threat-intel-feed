@@ -6,27 +6,35 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-11-30 23:03 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-01 08:06 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-30
+# 2026-12-01
 
-hxxp://01ff3-tpn-9ch9-2v6vc-23-11-2026-aa[.]pages[.]dev/
-hxxp://127ky[.]com/index[.]html
-hxxp://225q-ns24g-t2ns-60rom-kxmx83[.]pages[.]dev/
-hxxp://37q28w-ca2oh-3yjrqn-daxl[.]pages[.]dev/
-hxxp://61ik-t3fxm-demb3-187o-bkck[.]pages[.]dev/
-hxxp://9h0c-w1ri-nqm5me-qma-npcct[.]pages[.]dev/
-hxxp://a-clone[.]netlify[.]app/
-hxxp://adbodocxonpdffilleessdmbnoiunvsewaonvsazxm[.]pages[.]dev/iindex/
-hxxp://amazone-clone-by-lalit[.]netlify[.]app/
-hxxp://ameha-amazon-clone[.]netlify[.]app/
-hxxp://american-luxury[.]vercel[.]app/
-hxxp://bjsc2-2qy-bu5x-5e7vw-22-11-2026-aa[.]pages[.]dev/
+101[.]36[.]110[.]162
+102[.]220[.]161[.]248
+104[.]152[.]52[.]204
+104[.]152[.]52[.]210
+104[.]152[.]52[.]214
+46[.]151[.]182[.]82
+77[.]239[.]124[.]192
+85[.]155[.]15[.]188
+hxxp://121hiu[.]senes[.]at/stakings/?b=YTo0OntzOjU6ImxhYmVsIjtzOjA6IiI7czozOiJ1c3IiO2k6NDY3O3M6NDoibm9wZCI7czoxNDoicnNzMi5zYXlsZXIuYXQiO3M6MToibyI7aToxMTM2O30=
+hxxp://1fi07-a4c-67gc-5185l-23-11-2026-aa[.]pages[.]dev/
+hxxp://1vhgk-lag-olsp-eztva-21-11-2026-aa[.]pages[.]dev/
+hxxp://31ncv-mfg-fkz2-38w0b-14-09-2026-hh[.]pages[.]dev/
+hxxp://40hvg-fw6-uny9-hff13-26-09-2026-aa[.]pages[.]dev/
+hxxp://4106m-12i-dapv-crzf0-23-11-2026-aa[.]pages[.]dev/
+hxxp://7whi5-r7j-1fb2-f1tko-23-11-2026-aa[.]pages[.]dev/
+hxxp://adobe-booking-documents[.]strictly-by-invitation[.]workers[.]dev/
+hxxp://avafj-57w-huqy-h8cts-28-09-2026-hh[.]pages[.]dev/
+hxxp://burfazi-mpt-qelvuro-p8d5ka91[.]pages[.]dev/
+hxxp://burzelo-mpt-fanquri-p6d9ka834[.]pages[.]dev/
+hxxp://bzkdjgz0w1iv-125460890570-ofc6dcsx20-xdmmapvetz-86724973[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -49,48 +57,4 @@ hxxp://bjsc2-2qy-bu5x-5e7vw-22-11-2026-aa[.]pages[.]dev/
 # 2026-11-02
 
 8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-101[.]42[.]49[.]202
-177[.]5[.]76[.]21
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-29
-
-23[.]254[.]226[.]103
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-25
-
-111[.]170[.]148[.]141
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-176[.]121[.]51[.]1
 
