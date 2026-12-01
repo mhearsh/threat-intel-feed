@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-01 13:05 UTC   Count: 840   Expiry: 30 days               #
+#  Updated: 2026-12-01 21:49 UTC   Count: 819   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -1010,29 +1010,8 @@ x.aksara44d.org
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-31
 
-9win.world
-ad-bear.net
-adnanpersiankitten.in
-anarivasfisioterapia.com
-d2jlyc6m.bossbeyhouse.click
-gol1111.store
-lagogo.net
 pk69slot.vip
 r1.akasia988.net
-rp.afktogel.org
-talentidea-sa.com
-thestephotel.com
-walshtimberflooring.com
-ws.designband.org
-wwc.co.za
-www.iceal.com.br
-www.jasarootsurabaya.com
-www.jenniferaron.com
-www.keatscollege.com
-www.lastronauta.it
-www.new-age-bookstore.amanamission.com
-www.ntokozoyingwana.com
-www.phuthotech.vn
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox

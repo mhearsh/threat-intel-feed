@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-01 13:05 UTC. 24 IOCs (url: 12, ip: 12); 20 first seen under 6h ago. File-hash feed: 2328 SHA-256 · 388 SHA-1 · 388 MD5._
+_Last update: 2026-12-01 21:49 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 2215 SHA-256 · 311 SHA-1 · 311 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://00f2v-fss-wkvu-4557k-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://01tpm-lsv-i0et-r2vt1-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://11gw4-72y-sfi8-170r7-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://138-124-62-174[.]sslip[.]io/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://2suf5-li7-qed0-uhiea-22-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://3mlzl-nxe-x8ka-wecht-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://3s21a-aqt-pxpv-rbtt5-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://508bd-yq6-8n85-v7n1t-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://5un9b-u1q-56sf-xn9l5-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://6dor6-wa0-9mwh-uwhy5-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://9jicq-thx-nb4k-qq5xt-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `101[.]36[.]110[.]162` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `102[.]220[.]161[.]248` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `104[.]152[.]52[.]204` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `hxxp://00f2v-fss-wkvu-4557k-01122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://01tpm-lsv-i0et-r2vt1-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://11gw4-72y-sfi8-170r7-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://138-124-62-174[.]sslip[.]io/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://2suf5-li7-qed0-uhiea-22-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://3mlzl-nxe-x8ka-wecht-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://3s21a-aqt-pxpv-rbtt5-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://508bd-yq6-8n85-v7n1t-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://5un9b-u1q-56sf-xn9l5-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://6dor6-wa0-9mwh-uwhy5-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://9jicq-thx-nb4k-qq5xt-12-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

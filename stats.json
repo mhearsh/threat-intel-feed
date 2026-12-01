@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 13:05 UTC",
+ "updated": "2026-12-01 21:49 UTC",
  "count": 24,
  "score_scale": "0-100",
  "bands": {
@@ -7,27 +7,24 @@
   "high": 0,
   "medium": 24
  },
- "fresh_6h": 20,
+ "fresh_6h": 0,
  "hashes": {
-  "sha256": 2328,
-  "sha1": 388,
-  "md5": 388
+  "sha256": 2215,
+  "sha1": 311,
+  "md5": 311
  },
- "hash_count": 3104,
+ "hash_count": 2837,
  "types": {
   "url": 12,
   "ip": 12
  },
  "families": {
   "phishing": 12,
-  "multi-blocklist": 8,
-  "Cobaltstrike": 4
+  "Cobaltstrike": 12
  },
  "sources": {
   "OpenPhish": 12,
-  "IPsum-L5": 8,
-  "Spamhaus-DROP": 8,
-  "C2IntelFeeds": 4,
-  "ThreatFox": 4
+  "C2IntelFeeds": 12,
+  "ThreatFox": 12
  }
 }
