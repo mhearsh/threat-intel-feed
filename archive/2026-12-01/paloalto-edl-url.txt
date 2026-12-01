@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-01 08:06 UTC   Count: 1047   Expiry: 30 days              #
+#  Updated: 2026-12-01 13:05 UTC   Count: 1044   Expiry: 30 days              #
 #                                                                             #
 ###############################################################################
 
@@ -22,12 +22,24 @@
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-12-01
 
+00f2v-fss-wkvu-4557k-01122026-aa.pages.dev
+01tpm-lsv-i0et-r2vt1-21-11-2026-aa.pages.dev
+11gw4-72y-sfi8-170r7-21-11-2026-aa.pages.dev
+138-124-62-174.sslip.io
 1fi07-a4c-67gc-5185l-23-11-2026-aa.pages.dev
 1vhgk-lag-olsp-eztva-21-11-2026-aa.pages.dev
+2suf5-li7-qed0-uhiea-22-11-2026-aa.pages.dev
 31ncv-mfg-fkz2-38w0b-14-09-2026-hh.pages.dev
+3mlzl-nxe-x8ka-wecht-21-11-2026-aa.pages.dev
+3s21a-aqt-pxpv-rbtt5-12-10-2026-hh.pages.dev
 40hvg-fw6-uny9-hff13-26-09-2026-aa.pages.dev
 4106m-12i-dapv-crzf0-23-11-2026-aa.pages.dev
+4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh.pages.dev
+508bd-yq6-8n85-v7n1t-12-10-2026-hh.pages.dev
+5un9b-u1q-56sf-xn9l5-12-10-2026-hh.pages.dev
+6dor6-wa0-9mwh-uwhy5-21-11-2026-aa.pages.dev
 7whi5-r7j-1fb2-f1tko-23-11-2026-aa.pages.dev
+9jicq-thx-nb4k-qq5xt-12-10-2026-hh.pages.dev
 adobe-booking-documents.strictly-by-invitation.workers.dev
 avafj-57w-huqy-h8cts-28-09-2026-hh.pages.dev
 burfazi-mpt-qelvuro-p8d5ka91.pages.dev
@@ -1352,36 +1364,22 @@ x.aksara44d.org
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-10-31
 
-49crrg0d.bossbeynova.click
 9win.world
 ad-bear.net
 adnanpersiankitten.in
 anarivasfisioterapia.com
-bossbeycrown.click
-cd.afktogel.org
 d2jlyc6m.bossbeyhouse.click
-dimatrust.com
-f.au338.org
-fj8yfdpr.bossbey12.click
 gol1111.store
-h7iarqsz.bossbeycrown.click
-iantfoto.com
-kdtvl3x7.enfejar.casino
-l83i8m5k.bossbeyhouse.click
 lagogo.net
 pk69slot.vip
-r.au338.org
 r1.akasia988.net
 rp.afktogel.org
-securetds.beer
 talentidea-sa.com
 thestephotel.com
 walshtimberflooring.com
 ws.designband.org
 wwc.co.za
-www.huzungozlum.com
 www.iceal.com.br
-www.jancorinnecross.com
 www.jasarootsurabaya.com
 www.jenniferaron.com
 www.keatscollege.com
@@ -1389,7 +1387,6 @@ www.lastronauta.it
 www.new-age-bookstore.amanamission.com
 www.ntokozoyingwana.com
 www.phuthotech.vn
-z4.afktogel.org
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox
