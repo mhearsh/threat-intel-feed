@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-02 15:00 UTC   Count: 974   Expiry: 30 days               #
+#  Updated: 2026-12-02 18:38 UTC   Count: 963   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -1202,13 +1202,11 @@ www.cinzek.hr
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-11-02
 
-2.27.154.146/bins/kla.sh
 45.207.196.67:8443/api/v1/collect/screenshot
 45.207.196.67:8443/api/v1/heartbeat
 45.207.196.67:8443/api/v1/register
 gneisskeep.info/trace/middleware-pipeline
 gneisskeep.info/trace/session-script.js
-x.bok13.org/d
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox
@@ -1291,13 +1289,8 @@ yg26btqm.bodes.store
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-01
 
-1marsh.com
-592ee2j0.forgestudios.co
-5jtq1o90.bossbeylegend.click
 aerrecens.lol
 aerrecens.online
-affordalift.com.au
-ajkerkagojbd.com
 aksara87.org
 altrevon.com
 apapg.com
@@ -1306,14 +1299,10 @@ auth-confirm-seven.vercel.app
 auth-rho-dun.vercel.app
 brickfi.vip
 bs-production.up.railway.app
-c.afterbet88.org
 dev-vic.vercel.app
 developer.office365api.com
-fuja2ejs.bossbeyplus.click
-itlu.xyz
 oq9ed7lg.exploreargentina.tours
 pu.aksara87.org
-sharkmba.in
 u40jfumq.bossbeypoint.click
 
 

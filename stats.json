@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 15:00 UTC",
+ "updated": "2026-12-02 18:38 UTC",
  "count": 24,
  "score_scale": "0-100",
  "bands": {
@@ -9,11 +9,11 @@
  },
  "fresh_6h": 12,
  "hashes": {
-  "sha256": 1788,
+  "sha256": 1741,
   "sha1": 228,
   "md5": 228
  },
- "hash_count": 2244,
+ "hash_count": 2197,
  "types": {
   "url": 12,
   "ip": 12

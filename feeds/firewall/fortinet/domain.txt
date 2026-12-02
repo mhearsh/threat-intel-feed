@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-02 15:00 UTC   Count: 787   Expiry: 30 days               #
+#  Updated: 2026-12-02 18:38 UTC   Count: 778   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -954,13 +954,8 @@ yg26btqm.bodes.store
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-01
 
-1marsh.com
-592ee2j0.forgestudios.co
-5jtq1o90.bossbeylegend.click
 aerrecens.lol
 aerrecens.online
-affordalift.com.au
-ajkerkagojbd.com
 aksara87.org
 altrevon.com
 apapg.com
@@ -969,14 +964,10 @@ auth-confirm-seven.vercel.app
 auth-rho-dun.vercel.app
 brickfi.vip
 bs-production.up.railway.app
-c.afterbet88.org
 dev-vic.vercel.app
 developer.office365api.com
-fuja2ejs.bossbeyplus.click
-itlu.xyz
 oq9ed7lg.exploreargentina.tours
 pu.aksara87.org
-sharkmba.in
 u40jfumq.bossbeypoint.click
 
 

@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-02 15:00 UTC   Count: 187   Expiry: 30 days               #
+#  Updated: 2026-12-02 18:38 UTC   Count: 185   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -339,11 +339,9 @@ travertinekurgans.info/signin/reset-thread.js
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-11-02
 
-2.27.154.146/bins/kla.sh
 45.207.196.67:8443/api/v1/collect/screenshot
 45.207.196.67:8443/api/v1/heartbeat
 45.207.196.67:8443/api/v1/register
 gneisskeep.info/trace/middleware-pipeline
 gneisskeep.info/trace/session-script.js
-x.bok13.org/d
 
