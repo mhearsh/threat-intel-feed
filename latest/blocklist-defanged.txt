@@ -6,27 +6,27 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-01 21:49 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-02 01:09 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-01
+# 2026-12-02
 
-hxxp://00f2v-fss-wkvu-4557k-01122026-aa[.]pages[.]dev/
-hxxp://01tpm-lsv-i0et-r2vt1-21-11-2026-aa[.]pages[.]dev/
-hxxp://11gw4-72y-sfi8-170r7-21-11-2026-aa[.]pages[.]dev/
-hxxp://138-124-62-174[.]sslip[.]io/
-hxxp://2suf5-li7-qed0-uhiea-22-11-2026-aa[.]pages[.]dev/
-hxxp://3mlzl-nxe-x8ka-wecht-21-11-2026-aa[.]pages[.]dev/
-hxxp://3s21a-aqt-pxpv-rbtt5-12-10-2026-hh[.]pages[.]dev/
-hxxp://4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh[.]pages[.]dev/
-hxxp://508bd-yq6-8n85-v7n1t-12-10-2026-hh[.]pages[.]dev/
-hxxp://5un9b-u1q-56sf-xn9l5-12-10-2026-hh[.]pages[.]dev/
-hxxp://6dor6-wa0-9mwh-uwhy5-21-11-2026-aa[.]pages[.]dev/
-hxxp://9jicq-thx-nb4k-qq5xt-12-10-2026-hh[.]pages[.]dev/
+hxxp://2167t-57y-q0mo-cy98i-18-11-2026-aa[.]pages[.]dev/
+hxxp://262y8-b0d-3bd8-vm6br-20-11-2026-aa[.]pages[.]dev/
+hxxp://2808k-k59-ii88-nft7v-12-10-2026-hh[.]pages[.]dev/
+hxxp://2q3ou-oka-kqsk-ybuyi-20-11-2026-aa[.]pages[.]dev/
+hxxp://3j0dx4d4-97378678-hcashcf-mkqatefcp[.]pages[.]dev/
+hxxp://3vjpe-1pr-imm0-jxnxy-18-11-2026-aa[.]pages[.]dev/
+hxxp://46519321054-4s7qbln85i-ffv8zd7j-inmtuogquxmo[.]pages[.]dev/
+hxxp://4d6hg-rk2-jh8m-ons4q-01122026-hh[.]pages[.]dev/
+hxxp://4kqrpb-pomg57-7ag-zdj-g83[.]pages[.]dev/
+hxxp://54983472-uziieiu2-vaddnnhptge-obefgdecsxn-wbhimsv[.]pages[.]dev/
+hxxp://5l0bt-s8v-2umj-x1jlb-01122026-hh[.]pages[.]dev/
+hxxp://5nyvp-9os-o32u-ga03c-26-09-2026-hh[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
