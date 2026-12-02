@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-02 01:09 UTC   Count: 1001   Expiry: 30 days              #
+#  Updated: 2026-12-02 08:05 UTC   Count: 980   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -1275,21 +1275,11 @@ yau.aksara87.org
 yg26btqm.bodes.store
 
 
-# Auto-Fetch-ThreatIntel: ThreatFox
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-01
-
-158.94.209.8/data
-78.159.131.254/281
-78.159.131.254/yrjrs/ver.pa
-
-
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-01
 
 1marsh.com
-333propertiesofthesmokies.com
 45x6vzup.bossbeyplace.click
 592ee2j0.forgestudios.co
 5jtq1o90.bossbeylegend.click
@@ -1297,50 +1287,33 @@ aerrecens.lol
 aerrecens.online
 affordalift.com.au
 ajkerkagojbd.com
-aksara44d.org
 aksara87.org
 altrevon.com
-antava.store
 apapg.com
 aq04chzm.bossbeyline.click
 auk1vbv8.slavyera.com
 auth-confirm-seven.vercel.app
 auth-rho-dun.vercel.app
-bh.majobeautyclub.com.br
-birch-nuiis-d9q37.xyz
-bnn69.org
 bostaxservice.com
 brickfi.vip
 bs-production.up.railway.app
 c.afterbet88.org
 c.bok13.org
 carritosnutri.in
-data.wickenhollow.cc
 dev-vic.vercel.app
 developer.office365api.com
 ev.afterbet88.org
 f2.afterbet88.org
 fuja2ejs.bossbeyplus.click
-g9.afterbet88.org
-h9aj92v3.bossbeyonline.click
-hdwirguz.bossbeyhub.click
 hiddentreasurelodge.co.ke
-img.tallowfetch.cc
 itlu.xyz
 j.bok13.org
 jujupuluz.icu
 kroezenbv.nl
-mysterygaming.de
-nzrah.com
 oq9ed7lg.exploreargentina.tours
 pu.aksara87.org
-s6mdlbay.antava.store
 sharkmba.in
-shinohara-shinichi.com
-tallowfetch.cc
-u.bok13.org
 u40jfumq.bossbeypoint.click
-wickenhollow.cc
 wiro88.it.com
 
 
