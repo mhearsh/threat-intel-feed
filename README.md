@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-02 18:38 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 1741 SHA-256 · 228 SHA-1 · 228 MD5._
+_Last update: 2026-12-02 22:57 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 1696 SHA-256 · 228 SHA-1 · 228 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://05jas-j9h-llh8-8s55o-20-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://27ab-4c29-5133-c0inbase-list[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://2873864079789840413[.]alertas-de-viaje[.]mx/2513501[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://3476419080589785658[.]allaccess[.]xyz/2513501[.]doc/1` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://4k9bn-oxy-tc63-j53sq-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://4sset-ydi-inxw-1lrkb-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://5rn3f-9ew-2n2f-ftcwg-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://6z3jn-iyo-msfj-w381j-10-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://78fd-67ae-colnbase-listings[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://8qi2m-75r-8k1n-3807h-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://8ulgg-1lx-mact-ftvfy-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://alertas-de-viaje[.]mx/2513501[.]doc/18a80a/fad0f483-8` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://05jas-j9h-llh8-8s55o-20-11-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://27ab-4c29-5133-c0inbase-list[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://2873864079789840413[.]alertas-de-viaje[.]mx/2513501[.` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://3476419080589785658[.]allaccess[.]xyz/2513501[.]doc/1` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://4k9bn-oxy-tc63-j53sq-01122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://4sset-ydi-inxw-1lrkb-01122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://5rn3f-9ew-2n2f-ftcwg-01122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://6z3jn-iyo-msfj-w381j-10-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://78fd-67ae-colnbase-listings[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://8qi2m-75r-8k1n-3807h-01122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://8ulgg-1lx-mact-ftvfy-01122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://alertas-de-viaje[.]mx/2513501[.]doc/18a80a/fad0f483-8` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 | 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |

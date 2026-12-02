@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-02 18:38 UTC   Count: 963   Expiry: 30 days               #
+#  Updated: 2026-12-02 22:57 UTC   Count: 953   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -1199,17 +1199,6 @@ www.cinzek.hr
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-02
-
-45.207.196.67:8443/api/v1/collect/screenshot
-45.207.196.67:8443/api/v1/heartbeat
-45.207.196.67:8443/api/v1/register
-gneisskeep.info/trace/middleware-pipeline
-gneisskeep.info/trace/session-script.js
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-02
 
@@ -1253,7 +1242,6 @@ gneisskeep.info
 hchjcc.bumbleshrimp.com
 henhouseandco.com
 hetlogopedischcentrum.be
-hi.afterbet88.org
 huy-bridge.be
 internet-freedom-in-south-korea.lol
 jutabhjba45.shop
@@ -1274,7 +1262,6 @@ onebox63.vip
 raquelasensi.com
 raquellecorazza.com
 rock.chloemullaney.com
-s.bok13.org
 spamhaus.help
 tifa984a.antava.store
 ui.akuatoto.net
@@ -1294,16 +1281,13 @@ aerrecens.online
 aksara87.org
 altrevon.com
 apapg.com
-aq04chzm.bossbeyline.click
 auth-confirm-seven.vercel.app
 auth-rho-dun.vercel.app
 brickfi.vip
 bs-production.up.railway.app
 dev-vic.vercel.app
 developer.office365api.com
-oq9ed7lg.exploreargentina.tours
 pu.aksara87.org
-u40jfumq.bossbeypoint.click
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox

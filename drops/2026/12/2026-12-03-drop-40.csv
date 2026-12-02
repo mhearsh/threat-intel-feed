@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://05jas-j9h-llh8-8s55o-20-11-2026-aa.pages.dev/,hxxp://05jas-j9h-llh8-8s55o-20-11-2026-aa[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://27ab-4c29-5133-c0inbase-list.pages.dev/,hxxp://27ab-4c29-5133-c0inbase-list[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://2873864079789840413.alertas-de-viaje.mx/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6,hxxp://2873864079789840413[.]alertas-de-viaje[.]mx/2513501[.]doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://3476419080589785658.allaccess.xyz/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6,hxxp://3476419080589785658[.]allaccess[.]xyz/2513501[.]doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://4k9bn-oxy-tc63-j53sq-01122026-aa.pages.dev/,hxxp://4k9bn-oxy-tc63-j53sq-01122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://4sset-ydi-inxw-1lrkb-01122026-aa.pages.dev/,hxxp://4sset-ydi-inxw-1lrkb-01122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://5rn3f-9ew-2n2f-ftcwg-01122026-aa.pages.dev/,hxxp://5rn3f-9ew-2n2f-ftcwg-01122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://6z3jn-iyo-msfj-w381j-10-10-2026-aa.pages.dev/,hxxp://6z3jn-iyo-msfj-w381j-10-10-2026-aa[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://78fd-67ae-colnbase-listings.pages.dev/,hxxp://78fd-67ae-colnbase-listings[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://8qi2m-75r-8k1n-3807h-01122026-aa.pages.dev/,hxxp://8qi2m-75r-8k1n-3807h-01122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://8ulgg-1lx-mact-ftvfy-01122026-aa.pages.dev/,hxxp://8ulgg-1lx-mact-ftvfy-01122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+http://alertas-de-viaje.mx/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6,hxxp://alertas-de-viaje[.]mx/2513501[.]doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6,url,phishing,54,2026-12-02T15:03Z,phishing;url;T1566.002;T1056.003,2026-12-02T15:00:37Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:27Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:03Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:57Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:21Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+101.42.49.202,101[.]42[.]49[.]202,ip,Cobalt Strike,54,2026-11-01T07:39Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+177.5.76.21,177[.]5[.]76[.]21,ip,Cobalt Strike,54,2026-11-01T07:39Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:09Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+23.254.226.103,23[.]254[.]226[.]103,ip,Cobalt Strike,54,2026-10-29T10:03Z,cobalt-strike;ip;T1071;T1105,2026-10-29T10:02:58Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:03Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:21Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+111.170.148.141,111[.]170[.]148[.]141,ip,Cobalt Strike,54,2026-10-25T20:21Z,cobalt-strike;ip;T1071;T1105,2026-10-25T20:22:44Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:51Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
