@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-03 07:13 UTC   Count: 749   Expiry: 30 days               #
+#  Updated: 2026-12-03 09:22 UTC   Count: 743   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -914,10 +914,6 @@ fox.chloemullaney.com
 freiaag.lol
 gneisskeep.info
 hchjcc.bumbleshrimp.com
-henhouseandco.com
-hetlogopedischcentrum.be
-huy-bridge.be
-jutabhjba45.shop
 l.bola7.net
 lamp.chloemullaney.com
 livingspaze.com
@@ -935,9 +931,7 @@ rock.chloemullaney.com
 tifa984a.antava.store
 ui.akuatoto.net
 v.akuatoto.net
-xoq1wp6c.bossbeynova.click
 yau.aksara87.org
-yg26btqm.bodes.store
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

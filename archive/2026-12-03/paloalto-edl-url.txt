@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-03 07:13 UTC   Count: 925   Expiry: 30 days               #
+#  Updated: 2026-12-03 09:22 UTC   Count: 907   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -1122,17 +1122,6 @@ a4.aldoku77.org/qa
 a4.aldoku77.org/rs
 a4.aldoku77.org/u
 a4.aldoku77.org/u7
-an.aldoku77.org/b
-an.aldoku77.org/g0
-an.aldoku77.org/g41
-an.aldoku77.org/h4
-an.aldoku77.org/hz
-an.aldoku77.org/mg
-an.aldoku77.org/n
-an.aldoku77.org/nl
-an.aldoku77.org/o0
-an.aldoku77.org/ou
-an.aldoku77.org/td
 gx.alien203.org/u1
 n.alexsi4d.org/an
 n.alexsi4d.org/av
@@ -1145,7 +1134,6 @@ n.alexsi4d.org/ln
 n.alexsi4d.org/m
 n.alexsi4d.org/m1
 n.alexsi4d.org/m8
-o.bob78.org/b
 
 
 # Auto-Fetch-ThreatIntel: ThreatFox
@@ -1240,10 +1228,6 @@ fox.chloemullaney.com
 freiaag.lol
 gneisskeep.info
 hchjcc.bumbleshrimp.com
-henhouseandco.com
-hetlogopedischcentrum.be
-huy-bridge.be
-jutabhjba45.shop
 l.bola7.net
 lamp.chloemullaney.com
 livingspaze.com
@@ -1261,9 +1245,7 @@ rock.chloemullaney.com
 tifa984a.antava.store
 ui.akuatoto.net
 v.akuatoto.net
-xoq1wp6c.bossbeynova.click
 yau.aksara87.org
-yg26btqm.bodes.store
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
