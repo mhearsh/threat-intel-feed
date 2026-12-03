@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-03 09:22 UTC   Count: 743   Expiry: 30 days               #
+#  Updated: 2026-12-03 14:23 UTC   Count: 720   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,11 +15,22 @@
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-12-03
 
+02fcw-9ws-qzkz-e3nea-02122026-aa.pages.dev
+06edr-jro-v3uf-f6ur0-02122026-aa.pages.dev
 088460590510-ctf7932-qjyiuuhnozu-kvx7extyxse134g.pages.dev
+1x9do-1d4-xfwf-trnr2-02122026-aa.pages.dev
 2zc0h-57v-f8r4-63tno-01122026-aa.pages.dev
+46lk4-ok2-olt5-u58j4-02122026-aa.pages.dev
+4x007-vdw-bmzm-2t52z-02122026-aa.pages.dev
+58y3k-b4m-9ayw-cvwi7-02122026-aa.pages.dev
+5c3r2-1l5-33ei-n5dca-02122026-aa.pages.dev
+675nc-nay-zr2d-3cbaw-02122026-aa.pages.dev
 6p76f-cl0-sbku-8k07s-01122026-aa.pages.dev
 7312211422245222224552245593.xyz
 737fi-opt-qsbq-aay7r-01122026-hh.pages.dev
+7h43r-5sh-xhn9-b7ru9-02122026-aa.pages.dev
+8f2jh-pmg-zu8e-apb8n-02122026-aa.pages.dev
+8rzni-z13-def8-tpj4x-02122026-aa.pages.dev
 9cv3c-txi-xttp-djx05-01122026-hh.pages.dev
 aekfo-job-oxqi-nipxx-02122026-hh.pages.dev
 badgefreegethereapply.surge.sh
@@ -894,43 +905,9 @@ www.cinzek.hr
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-02
 
-2atl6z0g.bossbeylord.click
-45b54h98.bossbeyonline.click
-99gzswfk.bossbeylink.click
-9tsv6sqb.bossbeyhub.click
-atl-ut.cannabisrootshub.com
-boekenpapier.nl
-bossbeylink.click
-bossbeylord.click
-bossbeylux.click
-byjalexander.com
 coihstats.com
-customdnaconstructs.com
-daydu-monheim.com
-djbandcamp.com
-dog.decarbonisesa.com
-earthelectric.net
-fox.chloemullaney.com
-freiaag.lol
-gneisskeep.info
 hchjcc.bumbleshrimp.com
-l.bola7.net
-lamp.chloemullaney.com
 livingspaze.com
-love.district7pho.com
-milk.chloemullaney.com
-monk.chloemullaney.com
-n.akuatoto.net
-n.bola7.net
-nourescu.ro
-nvbaeuyzskimpgqxhjdt.is-a-rockstar.com
-o.bola7.net
-raquelasensi.com
-raquellecorazza.com
-rock.chloemullaney.com
-tifa984a.antava.store
-ui.akuatoto.net
-v.akuatoto.net
 yau.aksara87.org
 
 

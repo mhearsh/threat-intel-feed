@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-03 09:22 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-03 14:23 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,26 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-03
 
-103[.]47[.]145[.]145
-103[.]47[.]145[.]206
-104[.]152[.]52[.]108
-104[.]152[.]52[.]207
-45[.]138[.]12[.]6
-45[.]198[.]224[.]185
-45[.]198[.]224[.]189
-45[.]198[.]224[.]192
-hxxp://088460590510-ctf7932-qjyiuuhnozu-kvx7extyxse134g[.]pages[.]dev/
-hxxp://2zc0h-57v-f8r4-63tno-01122026-aa[.]pages[.]dev/
-hxxp://6p76f-cl0-sbku-8k07s-01122026-aa[.]pages[.]dev/
-hxxp://7312211422245222224552245593[.]xyz/
-hxxp://737fi-opt-qsbq-aay7r-01122026-hh[.]pages[.]dev/
-hxxp://9cv3c-txi-xttp-djx05-01122026-hh[.]pages[.]dev/
-hxxp://aekfo-job-oxqi-nipxx-02122026-hh[.]pages[.]dev/
-hxxp://app-trezor-starts[.]pages[.]dev/robots[.]txt/
-hxxp://authorized-partner-number41[.]netlify[.]app/privacy-center/
-hxxp://badgefreegethereapply[.]surge[.]sh/
-hxxp://binance-register[.]blogspot[.]com/
-hxxp://bralxaventhorius-morquazendrium-zunplavexolium-qeldrath[.]pages[.]dev/
+hxxp://02fcw-9ws-qzkz-e3nea-02122026-aa[.]pages[.]dev/
+hxxp://06edr-jro-v3uf-f6ur0-02122026-aa[.]pages[.]dev/
+hxxp://1x9do-1d4-xfwf-trnr2-02122026-aa[.]pages[.]dev/
+hxxp://24sibas[.]ru/assets/images/MM/general[.]html
+hxxp://46lk4-ok2-olt5-u58j4-02122026-aa[.]pages[.]dev/
+hxxp://4x007-vdw-bmzm-2t52z-02122026-aa[.]pages[.]dev/
+hxxp://58y3k-b4m-9ayw-cvwi7-02122026-aa[.]pages[.]dev/
+hxxp://5c3r2-1l5-33ei-n5dca-02122026-aa[.]pages[.]dev/
+hxxp://675nc-nay-zr2d-3cbaw-02122026-aa[.]pages[.]dev/
+hxxp://7h43r-5sh-xhn9-b7ru9-02122026-aa[.]pages[.]dev/
+hxxp://8f2jh-pmg-zu8e-apb8n-02122026-aa[.]pages[.]dev/
+hxxp://8rzni-z13-def8-tpj4x-02122026-aa[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -57,4 +49,48 @@ hxxp://bralxaventhorius-morquazendrium-zunplavexolium-qeldrath[.]pages[.]dev/
 # 2026-11-02
 
 8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+101[.]42[.]49[.]202
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-29
+
+23[.]254[.]226[.]103
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-25
+
+111[.]170[.]148[.]141
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+176[.]121[.]51[.]1
+8[.]160[.]179[.]57
 
