@@ -1,0 +1,25 @@
+Indicator,Type,Family,Score,Band,Mitre,FirstPublished
+http://088460590510-ctf7932-qjyiuuhnozu-kvx7extyxse134g.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://2zc0h-57v-f8r4-63tno-01122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://6p76f-cl0-sbku-8k07s-01122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://7312211422245222224552245593.xyz/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://737fi-opt-qsbq-aay7r-01122026-hh.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://9cv3c-txi-xttp-djx05-01122026-hh.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://aekfo-job-oxqi-nipxx-02122026-hh.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://app-trezor-starts.pages.dev/robots.txt/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://authorized-partner-number41.netlify.app/privacy-center/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://badgefreegethereapply.surge.sh/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://binance-register.blogspot.com/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+http://bralxaventhorius-morquazendrium-zunplavexolium-qeldrath.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-03T05:12:59Z
+103.47.145.145,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+103.47.145.206,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+104.152.52.108,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+104.152.52.207,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+45.138.12.6,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+45.198.224.185,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+45.198.224.189,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+45.198.224.192,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-03T05:12:59Z
+47.239.109.26,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-04T06:25:00Z
+157.137.227.61,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T21:06:11Z
+68.183.236.229,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T08:57:32Z
+8.160.165.56,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-02T05:22:13Z

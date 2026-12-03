@@ -1,0 +1,60 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-03 05:13 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-03
+
+103[.]47[.]145[.]145
+103[.]47[.]145[.]206
+104[.]152[.]52[.]108
+104[.]152[.]52[.]207
+45[.]138[.]12[.]6
+45[.]198[.]224[.]185
+45[.]198[.]224[.]189
+45[.]198[.]224[.]192
+hxxp://088460590510-ctf7932-qjyiuuhnozu-kvx7extyxse134g[.]pages[.]dev/
+hxxp://2zc0h-57v-f8r4-63tno-01122026-aa[.]pages[.]dev/
+hxxp://6p76f-cl0-sbku-8k07s-01122026-aa[.]pages[.]dev/
+hxxp://7312211422245222224552245593[.]xyz/
+hxxp://737fi-opt-qsbq-aay7r-01122026-hh[.]pages[.]dev/
+hxxp://9cv3c-txi-xttp-djx05-01122026-hh[.]pages[.]dev/
+hxxp://aekfo-job-oxqi-nipxx-02122026-hh[.]pages[.]dev/
+hxxp://app-trezor-starts[.]pages[.]dev/robots[.]txt/
+hxxp://authorized-partner-number41[.]netlify[.]app/privacy-center/
+hxxp://badgefreegethereapply[.]surge[.]sh/
+hxxp://binance-register[.]blogspot[.]com/
+hxxp://bralxaventhorius-morquazendrium-zunplavexolium-qeldrath[.]pages[.]dev/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
