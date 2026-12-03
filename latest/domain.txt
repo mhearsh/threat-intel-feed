@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-03 05:13 UTC   Count: 756   Expiry: 30 days               #
+#  Updated: 2026-12-03 07:13 UTC   Count: 749   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -899,7 +899,6 @@ www.cinzek.hr
 99gzswfk.bossbeylink.click
 9tsv6sqb.bossbeyhub.click
 atl-ut.cannabisrootshub.com
-birchcore.cc
 boekenpapier.nl
 bossbeylink.click
 bossbeylord.click
@@ -908,11 +907,9 @@ byjalexander.com
 coihstats.com
 customdnaconstructs.com
 daydu-monheim.com
-dg058uew.epexecutivecoaching.com
 djbandcamp.com
 dog.decarbonisesa.com
 earthelectric.net
-foodiebunked.com
 fox.chloemullaney.com
 freiaag.lol
 gneisskeep.info
@@ -920,11 +917,9 @@ hchjcc.bumbleshrimp.com
 henhouseandco.com
 hetlogopedischcentrum.be
 huy-bridge.be
-internet-freedom-in-south-korea.lol
 jutabhjba45.shop
 l.bola7.net
 lamp.chloemullaney.com
-lb.birchcore.cc
 livingspaze.com
 love.district7pho.com
 milk.chloemullaney.com
@@ -937,11 +932,9 @@ o.bola7.net
 raquelasensi.com
 raquellecorazza.com
 rock.chloemullaney.com
-spamhaus.help
 tifa984a.antava.store
 ui.akuatoto.net
 v.akuatoto.net
-wvw.akuatoto.net
 xoq1wp6c.bossbeynova.click
 yau.aksara87.org
 yg26btqm.bodes.store
