@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-04 08:25 UTC   Count: 797   Expiry: 30 days               #
+#  Updated: 2026-12-04 11:32 UTC   Count: 780   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -979,13 +979,8 @@ rx.aloytoto.org
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-11-04
 
-b.coy9.com/i
-b.coy9.com/m
-ci797165.tw1.ru/L1nc0In.php
 cube-60.com/curl/f39ks7h9j63/dcz317k2f1l85zbtwoe271.json
 cube-60.com/f/3ouaaio6tobacvyfqoejza/sul9ec1i
-fern46.com/curl/1to6141b0p/lgk1rfayfis7z0qtqtrp.json
-fern46.com/f/vrhqljbnscwhbyhltuwmsq/t2990cmj
 garcon.wtf/L1nc0In.php
 medlarportcullis.org/proxy/beta-schema
 medlarportcullis.org/proxy/token-response.js
@@ -1110,31 +1105,19 @@ z4d0x58u.bossbeypro.click
 151dmnyj.bossbeyprimehub.click
 173ye7va.bossbeyprimezone.click
 8katifmu.bossbeyprimenetwork.click
-8qja8038.bossbeyprimegroup.click
 atttowing.com.au
 bada9b8l.bossbeyvip.click
-bossbeynetwork.click
-bossbeyprimeplace.click
 bossbeyprimeteam.click
 bossbeyprimeworld.click
 bossbeyprimezone.click
-caveat.com.br
-checkogosdfg33.cc
 cr1ymiykt1zwu345wf.pages.dev
 evu.akun258.org
 gabbrobarbican.info
 gate-air.com
 gq5pyt40.bossbeyvipclub.click
-hoppeebrouwer.lol
 hotel.wildhorsehotnet.net
 kul2gqhg.bossbeyprimeworld.click
-lord.ducks-food.com
-raft.ducks-food.com
-serf.ducks-food.com
-susanne-scholz.com
-trinacria.hr
 ve.akun258.org
-www.cinzek.hr
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

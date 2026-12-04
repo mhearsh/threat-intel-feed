@@ -109,7 +109,7 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-04 08:25 UTC. 24 IOCs (url: 12, ip: 12); 23 first seen under 6h ago. File-hash feed: 1095 SHA-256 · 161 SHA-1 · 161 MD5._
+_Last update: 2026-12-04 11:32 UTC. 24 IOCs (url: 12, ip: 12); 23 first seen under 6h ago. File-hash feed: 961 SHA-256 · 161 SHA-1 · 161 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 

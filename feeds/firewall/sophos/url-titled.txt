@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-04 08:25 UTC   Count: 109   Expiry: 30 days               #
+#  Updated: 2026-12-04 11:32 UTC   Count: 104   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -246,13 +246,8 @@ dncx-ld.xonexe.biz.id/x/p5/login.php
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-11-04
 
-b.coy9.com/i
-b.coy9.com/m
-ci797165.tw1.ru/L1nc0In.php
 cube-60.com/curl/f39ks7h9j63/dcz317k2f1l85zbtwoe271.json
 cube-60.com/f/3ouaaio6tobacvyfqoejza/sul9ec1i
-fern46.com/curl/1to6141b0p/lgk1rfayfis7z0qtqtrp.json
-fern46.com/f/vrhqljbnscwhbyhltuwmsq/t2990cmj
 garcon.wtf/L1nc0In.php
 medlarportcullis.org/proxy/beta-schema
 medlarportcullis.org/proxy/token-response.js

@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-04 08:25 UTC   Count: 688   Expiry: 30 days               #
+#  Updated: 2026-12-04 11:32 UTC   Count: 676   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -857,31 +857,19 @@ z4d0x58u.bossbeypro.click
 151dmnyj.bossbeyprimehub.click
 173ye7va.bossbeyprimezone.click
 8katifmu.bossbeyprimenetwork.click
-8qja8038.bossbeyprimegroup.click
 atttowing.com.au
 bada9b8l.bossbeyvip.click
-bossbeynetwork.click
-bossbeyprimeplace.click
 bossbeyprimeteam.click
 bossbeyprimeworld.click
 bossbeyprimezone.click
-caveat.com.br
-checkogosdfg33.cc
 cr1ymiykt1zwu345wf.pages.dev
 evu.akun258.org
 gabbrobarbican.info
 gate-air.com
 gq5pyt40.bossbeyvipclub.click
-hoppeebrouwer.lol
 hotel.wildhorsehotnet.net
 kul2gqhg.bossbeyprimeworld.click
-lord.ducks-food.com
-raft.ducks-food.com
-serf.ducks-food.com
-susanne-scholz.com
-trinacria.hr
 ve.akun258.org
-www.cinzek.hr
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
