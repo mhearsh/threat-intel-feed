@@ -1,13 +1,13 @@
 indicator,type,severity,expiration_date,comment,reputation,reliability
-47.239.109.26,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-11-04,BAD,C
-157.137.227.61,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-11-03,BAD,C
-68.183.236.229,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-11-03,BAD,C
-8.160.165.56,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-11-02,BAD,C
-101.42.49.202,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-11-01,BAD,C
-64.118.128.131,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-11-01,BAD,C
-23.254.226.103,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-10-29,BAD,C
-122.51.179.8,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-10-28,BAD,C
-39.96.78.162,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-10-26,BAD,C
-111.170.148.141,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-10-25,BAD,C
-176.121.51.1,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-10-24,BAD,C
-8.160.179.57,IP,MEDIUM,1798921027130,Cobaltstrike score 54 (medium) added 2026-10-24,BAD,C
+141.98.10.199,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+196.251.102.210,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+2.57.122.113,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+213.177.179.91,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+45.138.12.172,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+45.144.212.160,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+77.239.124.210,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+77.239.124.215,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+77.239.124.220,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+77.239.124.222,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+77.239.124.225,IP,MEDIUM,1798957219498,multi-blocklist score 54 (medium) added 2026-12-04,BAD,C
+47.239.109.26,IP,MEDIUM,1798957219498,Cobaltstrike score 54 (medium) added 2026-11-04,BAD,C

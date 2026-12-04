@@ -1,0 +1,48 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-04 06:20 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-04
+
+141[.]98[.]10[.]199
+196[.]251[.]102[.]210
+213[.]177[.]179[.]91
+2[.]57[.]122[.]113
+45[.]138[.]12[.]172
+45[.]144[.]212[.]160
+77[.]239[.]124[.]210
+77[.]239[.]124[.]215
+77[.]239[.]124[.]220
+77[.]239[.]124[.]222
+77[.]239[.]124[.]225
+hxxp://0su86-bho-oud3-nid3j-02122026-aa[.]pages[.]dev/
+hxxp://0xm24-a1u-7srg-5evly-02-10-2026-hh[.]pages[.]dev/
+hxxp://148161763-80857667629-adeg4rpm0z-554200154[.]pages[.]dev/
+hxxp://1577668364-jmhdtqoxn-775894855-745223910016-odrnohbcxwo[.]pages[.]dev/
+hxxp://1am1k2amaa[.]pages[.]dev/
+hxxp://24ga4-mkb-edjn-vwa7z-27-09-2026-hh[.]pages[.]dev/
+hxxp://261yt-811-wnrh-s0o26-02122026-aa[.]pages[.]dev/
+hxxp://2704853[.]cc/
+hxxp://3elf6-fca-cbxe-ddh6u-07-09-2026-hh[.]pages[.]dev/
+hxxp://5610538-10501898-p582f9yv-m075n26-9etaur4lh4z8[.]pages[.]dev/
+hxxp://5616917-elr6c846t6ox-669192781-h62kf3j-41doj4sxysn4[.]pages[.]dev/
+hxxp://6z32z-not-raax-zkzh5-21-11-2026-aa[.]pages[.]dev/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
