@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-04 06:20 UTC   Count: 698   Expiry: 30 days               #
+#  Updated: 2026-12-04 08:25 UTC   Count: 688   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -793,7 +793,6 @@ d.bosmj.org
 daraleilm.com
 distrohaven.xyz
 docsign.blog
-dpjju.in
 dy-adstats.net
 dy-applog.net
 e5a1y56u.leyka.store
@@ -855,16 +854,12 @@ z4d0x58u.bossbeypro.click
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-03
 
-0a2ha8e6.bossbeymega.click
 151dmnyj.bossbeyprimehub.click
 173ye7va.bossbeyprimezone.click
-4jw9mmho.bossbeyvip4.xyz
-4z51u17u.bossbeyprimeclub.click
 8katifmu.bossbeyprimenetwork.click
 8qja8038.bossbeyprimegroup.click
 atttowing.com.au
 bada9b8l.bossbeyvip.click
-bossbeymega.click
 bossbeynetwork.click
 bossbeyprimeplace.click
 bossbeyprimeteam.click
@@ -872,9 +867,7 @@ bossbeyprimeworld.click
 bossbeyprimezone.click
 caveat.com.br
 checkogosdfg33.cc
-conxu.eu
 cr1ymiykt1zwu345wf.pages.dev
-daffe2.xyz
 evu.akun258.org
 gabbrobarbican.info
 gate-air.com
@@ -896,19 +889,4 @@ www.cinzek.hr
 # 2026-11-01
 
 developer.office365api.com
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-10-31
-
-pk69slot.vip
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-10-28
-
-ubbrobccheck20.cc
-verifyidentrob01.cc
 

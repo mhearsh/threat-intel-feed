@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-04 06:20 UTC   Count: 119   Expiry: 30 days               #
+#  Updated: 2026-12-04 08:25 UTC   Count: 109   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -248,16 +248,6 @@ dncx-ld.xonexe.biz.id/x/p5/login.php
 
 b.coy9.com/i
 b.coy9.com/m
-bio.alien203.org/ah
-bio.alien203.org/at
-bio.alien203.org/b6
-bio.alien203.org/d
-bio.alien203.org/gf
-bio.alien203.org/hv
-bio.alien203.org/p
-bio.alien203.org/sm
-bio.alien203.org/tz
-bio.alien203.org/vd
 ci797165.tw1.ru/L1nc0In.php
 cube-60.com/curl/f39ks7h9j63/dcz317k2f1l85zbtwoe271.json
 cube-60.com/f/3ouaaio6tobacvyfqoejza/sul9ec1i

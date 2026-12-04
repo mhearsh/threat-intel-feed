@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-04 06:20 UTC   Count: 817   Expiry: 30 days               #
+#  Updated: 2026-12-04 08:25 UTC   Count: 797   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -981,16 +981,6 @@ rx.aloytoto.org
 
 b.coy9.com/i
 b.coy9.com/m
-bio.alien203.org/ah
-bio.alien203.org/at
-bio.alien203.org/b6
-bio.alien203.org/d
-bio.alien203.org/gf
-bio.alien203.org/hv
-bio.alien203.org/p
-bio.alien203.org/sm
-bio.alien203.org/tz
-bio.alien203.org/vd
 ci797165.tw1.ru/L1nc0In.php
 cube-60.com/curl/f39ks7h9j63/dcz317k2f1l85zbtwoe271.json
 cube-60.com/f/3ouaaio6tobacvyfqoejza/sul9ec1i
@@ -1056,7 +1046,6 @@ d.bosmj.org
 daraleilm.com
 distrohaven.xyz
 docsign.blog
-dpjju.in
 dy-adstats.net
 dy-applog.net
 e5a1y56u.leyka.store
@@ -1118,16 +1107,12 @@ z4d0x58u.bossbeypro.click
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-03
 
-0a2ha8e6.bossbeymega.click
 151dmnyj.bossbeyprimehub.click
 173ye7va.bossbeyprimezone.click
-4jw9mmho.bossbeyvip4.xyz
-4z51u17u.bossbeyprimeclub.click
 8katifmu.bossbeyprimenetwork.click
 8qja8038.bossbeyprimegroup.click
 atttowing.com.au
 bada9b8l.bossbeyvip.click
-bossbeymega.click
 bossbeynetwork.click
 bossbeyprimeplace.click
 bossbeyprimeteam.click
@@ -1135,9 +1120,7 @@ bossbeyprimeworld.click
 bossbeyprimezone.click
 caveat.com.br
 checkogosdfg33.cc
-conxu.eu
 cr1ymiykt1zwu345wf.pages.dev
-daffe2.xyz
 evu.akun258.org
 gabbrobarbican.info
 gate-air.com
@@ -1159,19 +1142,4 @@ www.cinzek.hr
 # 2026-11-01
 
 developer.office365api.com
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-10-31
-
-pk69slot.vip
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-10-28
-
-ubbrobccheck20.cc
-verifyidentrob01.cc
 
