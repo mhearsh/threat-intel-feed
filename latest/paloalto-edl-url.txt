@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-05 10:52 UTC   Count: 623   Expiry: 30 days               #
+#  Updated: 2026-12-05 14:13 UTC   Count: 635   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -16,23 +16,35 @@
 # 2026-12-05
 
 0365dd.com/sport/174
+365.qwe123-asd456-zxc789.365601.top/m/home
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-12-05
 
+02og9-m26-vocq-ga4qa-03122026-aa.pages.dev
+123dsa23df.netlify.app
 143054351787-te8u89fyu8-46976330302-97im76ho-n6d74oqm1.pages.dev
 176160338524-72ko8qg18pqd-u8kf9p2-752947748.pages.dev
 1ywik-7lm-zlv1-8lain-02122026-aa.pages.dev
 2295979.cc
 29324956909-znmxojqvzpfp-r5a6on5x06i-1yubb83uw7.pages.dev
 2bgph-g9x-aulx-dkska-02122026-aa.pages.dev
+2lp6t-0zo-9j28-d7j2u-04122026-hh.pages.dev
 2mb7l-die-brsn-ou5tw-01122026-aa.pages.dev
 2s5cl-v8m-4y7a-kdpyx-05122026-aa.pages.dev
+3888y-use-92zd-9f5vd-20-11-2026-aa.pages.dev
+3uaic-tz6-chcv-buzvf-22-11-2026-aa.pages.dev
 3zmkp-srl-lhet-37xg1-05122026-aa.pages.dev
+4f8mi-wkf-7qtr-yww4o-02122026-aa.pages.dev
 4kgh4y3eux3f-542945288503-5xov7gap-7h9h6rx4u.pages.dev
+4p5jv-kut-ytf6-ds3ne-18-11-2026-aa.pages.dev
+5ydfz-qja-y0hh-1xohk-24-11-2026-aa.pages.dev
+64xxw-wtf-3pth-eu79d-20-11-2026-aa.pages.dev
 666948440372-4fpw63eob-nbjv0d4b-fx67re83gb.pages.dev
+6fu2g-2mek3-n5f3-p6y-ojwj55.pages.dev
+6ksfs-bmd-5e36-9bncm-05122026-aa.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

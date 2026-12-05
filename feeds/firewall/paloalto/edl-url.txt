@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-05 10:52 UTC   Count: 88   Expiry: 30 days                #
+#  Updated: 2026-12-05 14:13 UTC   Count: 89   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -16,6 +16,7 @@
 # 2026-12-05
 
 0365dd.com/sport/174
+365.qwe123-asd456-zxc789.365601.top/m/home
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
