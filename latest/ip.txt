@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious IPv4 collection (score >= 50)                     #
 #  Format:  one IPv4 per line, not defanged; '#' = comment                    #
 #  Usage:   Firewall EDL (Palo Alto / FortiGate), SIEM                        #
-#  Updated: 2026-12-05 05:38 UTC   Count: 321   Expiry: 30 days               #
+#  Updated: 2026-12-05 10:52 UTC   Count: 274   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -413,73 +413,27 @@
 92.255.57.7
 
 
-# Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP + ThreatFox
-# C2 & malware infrastructure / TLP:CLEAR - Threat Level: High
+# Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
+# C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
 # 2026-11-05
 
-101.42.47.73
-107.172.15.180
-107.173.254.7
 109.160.32.111
 109.160.32.160
 109.160.32.164
-111.177.63.33
-111.228.25.143
-117.72.206.105
 130.12.181.21
-130.94.32.239
-132.226.105.237
-139.84.215.68
-144.172.118.80
-144.172.91.133
-152.53.129.174
-154.80.128.137
-162.55.91.69
 176.120.22.179
-186.246.17.208
-202.6.205.18
-23.94.252.99
-31.56.53.146
 43.228.157.234
 45.138.12.15
-46.8.70.157
-47.97.197.89
 62.60.134.150
-8.138.194.14
 85.11.167.204
 
 
-# Auto-Fetch-ThreatIntel: C2IntelFeeds + Spamhaus-DROP + ThreatFox
+# Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
 # C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
 # 2026-11-04
 
-103.167.65.157
-106.13.176.233
-107.173.21.218
-144.31.166.182
-159.69.176.1
-172.233.1.13
-172.233.14.200
-172.233.47.155
-185.241.208.53
-188.42.122.12
-188.42.122.68
-188.42.94.132
-188.42.94.28
-193.187.91.224
-2.29.145.248
-2.29.151.245
-2.29.152.8
-2.29.157.217
-2.29.159.106
-212.74.20.102
-212.74.20.97
-31.59.137.16
-36.255.97.22
 43.136.174.17
-46.246.6.6
 47.239.109.26
-95.216.197.0
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
@@ -544,7 +498,6 @@
 # 2026-10-25
 
 111.170.148.141
-112.213.123.38
 130.94.75.105
 
 

@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-05 05:38 UTC   Count: 642   Expiry: 30 days               #
+#  Updated: 2026-12-05 10:52 UTC   Count: 535   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -707,141 +707,22 @@ dfjhdfjhdf.weebly.com
 dron-fzap-skil-423-vruk-trandis-vuk-891.pages.dev
 
 
-# Auto-Fetch-ThreatIntel: OpenPhish + ThreatFox
+# Auto-Fetch-ThreatIntel: OpenPhish
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-05
 
 21a1a1s2.pages.dev
 2s8q1g-qw111c84y-9z8p1k2m4s-fsgc.pages.dev
-2z2z32z.pages.dev
 3e78eh-d3e-ydz-zrmb4n-o3m8.pages.dev
-3jbhn5gsv7yd22n7yasftjab2aystm7mw2x3cvonzipsrnxpjqufmgyd.onion
 3r8p1e-qw111c14y-mbtz9p8m1z2-2s8max.pages.dev
 3u1m8c-2v9m8p1a-2p8z1k9m4s-qwxk.pages.dev
 3u9m8c-qw888c14y-mbtz1k8p9m2-qwxk.pages.dev
-45w62lk5.bossbeymega.click
-49wo5-bob-ee7d-n9rh2-07-09-2026-aa.pages.dev
-686-i7pw-4u2-uof-d9it-a2t1.pages.dev
-7dfw4p3pzo3zlcy5hzm7y43z3kfke2rhd3eudncmvknwhsqqvseadkad.onion
 7vsac-fm3-5cyu-of6he-07-09-2026-aa.pages.dev
 8s1q2g-2v8m9p1a-mbtz8p2m1z9-fsgc.pages.dev
 8s1q8g-2v2m8p9a-9m1zp8k2s4-fsgc.pages.dev
 8s2q1g-qw333a-mbtz1p8m9z2-fsgcyyhy.pages.dev
 8s8q1g-qw444agreg-mbtz1x2p8m9-fsgc.pages.dev
 911rx-81d-dzq6-4jx9b-07-09-2026-aa.pages.dev
-alphaslot677.org
-ashfold.cc
-barbuddi.com
-bellwick.cc
-borieshanae022.net
-briardell.cc
-bro50.org
-bxzgc61lkwg-swnvdpli-5ln64d-bxz22c.pages.dev
-bydamdancetok.click
-cgqy.gdmaoka.com
-cindermoor.cc
-codes.browse-cdn.beer
-cove-taee-tmx4z.pro
-coveglen.cc
-dhfgy05lkwg-vnxkppli-6uy75d-dhf66c.pages.dev
-dlcps.gdmaoka.com
-dpf.gdmaoka.com
-dskrp5eqzgo-mbjlsi-3x2v6b-dskps23c.pages.dev
-duskglen.cc
-ea52lfk4w6dza6hmmb4o6ndef7ep45wkkjxuo7sfzkyqt7rplyph3zyd.onion
-h7.aloytoto.org
-jv.aloytoto.org
-kanis.store
-kevg.store
-ms-telemetry.us
-rcs.browse-cdn.beer
-rkovldqn.kanis.store
-rx.aloytoto.org
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-04
-
-5pbqe4a7.bossbeyteam.click
-61tbj2c7.levoya.store
-a8.coy9.com
-a9y70wox.haysam.store
-agreement-rc.com
-akun269.org
-ali-logtrace.net
-allbaslot.org
-alloha4d.org
-aloytoto.org
-b0.alloha4d.org
-battaglia.lol
-bb001.bd-devmetrics.net
-bb001.tx-devmetrics.net
-bigriemp.com
-bossbeyservice.click
-bossbeyspace.click
-bossbeyspot.click
-bossbeystar.click
-bossbeyteam.click
-brasswindow.xyz
-bu.allbaslot.org
-c.bosmj.org
-captch.online
-co.alloha4d.org
-cube-60.com
-cuit8.org
-cuq.alloha4d.org
-distrohaven.xyz
-docsign.blog
-dy-adstats.net
-dy-applog.net
-e5a1y56u.leyka.store
-efev6d2j.bossbeyvip3.xyz
-esyscozo.bossbeyservice.click
-f6.alloha4d.org
-fern46.com
-fudcomcheck.art
-funrat.top
-g7.akun258.org
-h.bosmj.org
-hh002.tx-logtrace.net
-hn.coy9.com
-ho.allbaslot.org
-i1l77lh7.bossbeyspot.click
-i3.aloytoto.org
-i8.akun269.org
-img3.centovinipolska.com
-j1ll6l7c.marya.store
-jellyfishparty.info
-kidsmoralstory.in
-kingdomcaster.com
-krerger.lol
-kt.allbaslot.org
-medlarportcullis.org
-microsofttelemetryservices.st
-mm.allbaslot.org
-nimbus-58.com
-onchaindocfile.com
-pnsjbb2f.idaf.store
-r.bosmj.org
-robsnson.lol
-s.cuit8.org
-s8.akun258.org
-ss.akun269.org
-synnfjellporten.no.datasenter.no
-t1.allbaslot.org
-ttjs9qkl.bossbeymax.click
-tu.aloytoto.org
-xix.allbaslot.org
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-03
-
-atttowing.com.au
-cr1ymiykt1zwu345wf.pages.dev
-gate-air.com
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
