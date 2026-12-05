@@ -1,0 +1,248 @@
+###############################################################################
+#                                                                             #
+#                              MALICIOUS URL FEED                             #
+#             Phishing / Malware Delivery URLs (threat-intel-feed)            #
+#                                                                             #
+#  Purpose: IOC - Malicious URL collection (score >= 50)                      #
+#  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
+#  Usage:   Web proxy / firewall URL EDL                                      #
+#  Updated: 2026-12-05 05:38 UTC   Count: 92   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-05
+
+0365dd.com/sport/174
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-03
+
+24sibas.ru/assets/images/MM/general.html
+app-trezor-starts.pages.dev/robots.txt
+authorized-partner-number41.netlify.app/privacy-center
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-02
+
+2873864079789840413.alertas-de-viaje.mx/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6
+3476419080589785658.allaccess.xyz/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6
+alertas-de-viaje.mx/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-01
+
+121hiu.senes.at/stakings/?b=YTo0OntzOjU6ImxhYmVsIjtzOjA6IiI7czozOiJ1c3IiO2k6NDY3O3M6NDoibm9wZCI7czoxNDoicnNzMi5zYXlsZXIuYXQiO3M6MToibyI7aToxMTM2O30=
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-30
+
+127ky.com/index.html
+adbodocxonpdffilleessdmbnoiunvsewaonvsazxm.pages.dev/iindex
+cf.780411.xyz/accessibility/microsoft-365
+dvffv.blogspot.com/?m=1
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-29
+
+allegrolokalnie.oferta2568902.top/xbox-series-x-1tb-z-padem/k31rko7
+bucolic-empanada-56167f.netlify.app/login/login.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-26
+
+allegrolokalnie.pl-oferta-0731-3941-2931.sbs/playstation-portable/m8ujba1
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-23
+
+1xbetind.in/en/block-ie
+appiosmapsfind.rest/isignesp.php
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-22
+
+app-kleinanzeigen.de/login.php?state=zcbj6I2k31dKKgrAsLVBwIVFufHtbl4d8Sxs0WIfQo
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-20
+
+135461223.site/ru/398/65a9aee1-0f61-481c-84b6-9e33e820c828/67958
+135461223.site/ru/398/65a9aee1-0f61-481c-84b6-9e33e820c828/67958/x
+135461223.site/sv/398/27993601225059050-47757452063036/57884
+304838.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380
+304838.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380
+a.073202.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380
+a.073202.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380
+ahv3ctpms4e.breakingnewsbroadcast.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380
+app-conbase.pro/login/exchange/index.php
+caliginous.shop/uadpgjtc
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-19
+
+0121z3.ralind.at/trs
+9u1m2c-qw333agreg-mbtz1z2p8m9-qwxk.pages.dev/appeals/submit-appeal-form/return
+abnamro.mitarbeitervorteile.de/login.action
+agenciaricco.com/lang
+allegrolokalnie.pl-oferta789618732.cfd/oferta/playstation-5-pro-2tb-12717a38
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-18
+
+claimyourrbux24kkofficial.blogspot.com/?m=1
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-17
+
+acessapp.vercel.app/confirmar-saque
+admin.foroshgahma.com/rfp/proposal/shared/microsoft_passwordless_1787664630667.html
+basketbackup.com/bb-w/?sid=33293346&uid=456b232b-1ca8-435c-9653-743efa3222e6&eid=0
+conatem.com/adobeStudio.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-16
+
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/Best-Sellers-Sports-Outdoors-Sports-Fan-Sweaters/zgbs/sporting-goods/3204003011/ref=zg_bs_nav_sporting-goods_3_3204005011
+abnamro.mitarbeitervorteile.de/login-input.action
+agenciaricco.com/flosafeconsulting
+attractive-brown-b1zuhydo.edgeone.dev/home
+auth-metamask.pages.dev/appeals/submit-appeal-form/return
+crsorg.us.cc/crs/verifycertificate.php
+cybergo24.com/eg/index.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-15
+
+allegrolokalnie.pl49850.cfd/oferta/id-j9pd7s-konsola-xbox-series-x-1tb
+bloglinklist.com/ISjpHRqDIIknTSqNEy1O.html
+bradsaidso.com/wp-includes/indcx.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-14
+
+365.qwe123-asd456-zxc789.365627.top/m
+anotherlife.net.au/Storage/Quo/Latest2025.html
+bd-jh-ledger-laern.typedream.app/en-us
+binance-com-0i.bonu.workers.dev/en/agentic-hub?chain=bsc
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-13
+
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B0FTD6SQQN/ref=zg_bs_g_5782436011_d_sccl_18_cr/132-7081483-3716722
+365.qwe123-asd456-zxc789.365667.top/m/home
+808.top-qwe123-asd456-zxc789.365664.top/m
+account-restriction-1000967754.web.app/help/contact/10045873236587345
+airbnb.frngrgqb46.workers.dev/help/article/1320
+allegrolokalnie.pl903901.top/oferta/id-3re0ck-dji-mini-5-pro-fly-more-combo-dji-rc-2-jak-nowy---w-zestawie-dji-care
+angela-bruno.com/wp-includes/ID3/multi
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-12
+
+146a2.clatex.at/kraken/regis.php
+activity.micsoft-teams.com/0fwmeffav3133asw
+adspageactiveaccount.pages.dev/creators/appeals/submit-appeal-form/return
+allegrolokalnie.kkupteraz.cfd/oferta/id-3cfw6oqry5-nowa-pamiec-ram-corsair-vengeance-rgb-ddr5-32gb-ram-6000mhz
+allegrolokalnie.okazje43241156.shop/oferta/microsoft-xbox-series-x-1tb-35f29630
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-11
+
+braslectra.com.br/bigrfp/01222794306183433.html
+cloud.iat.lat/j/YEYOgp2VcFT5caaPQ34oDvU3BTtTuY22?r=1
+cloud.iat.lat/j/_ESdzEJuMxiQUW1SnwAioosDSp0vrsJI
+companyrewards.net/concluded.php?k=65b9810a915d33bdc8a1289d7dbf3dceb36e875b
+employeecenters.com/concluded.php?k=2cc703c14f9b2454ca84a31e6d4024786d6a15d7
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-10
+
+arbetsorder.sollander.se/frmLogin.aspx?ReturnUrl=%2f
+b41737238-855a-48a4-afa1-e7b09fe779a3.netlify.app/protect
+cheersagar.digitalrefreshnetworks.com/wp-admin/edoc/e-file.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-09
+
+allegrolokalnie.pl-oferta723106578.sbs/oferta/aparat-sony-zv-e10-16-50mm-smallrig-akcesoria-ba982370
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-07
+
+146a3.nikens.at/kraken
+22111565.com/m
+22331565.com/nosupportie.html
+22551565.com/m
+22771565.com/m
+22881565.com/nosupportie.html
+22991565.com/m
+33111565.com/m
+33221565.com/nosupportie.html
+33661565.com/m
+33771565.com/m
+33771565.com/nosupportie.html
+33881565.com/m
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-06
+
+arnmanpharrna.com/Alldomain/fitsaldomain.html?eta=a.b@c
+dayoadeyemo.com/wp-content/uploads/e1tyxmv/dwlqv1x/ubmqvdy/new/outlook.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish + ThreatFox
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-05
+
+acesscassh.netlify.app/resgatar
+digitjet.top/postback
+digitjet.top/report
+dncx-ld.xonexe.biz.id/x/p5/login.php
+

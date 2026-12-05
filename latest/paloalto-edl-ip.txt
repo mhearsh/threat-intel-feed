@@ -6,9 +6,23 @@
 #  Purpose: IOC - Malicious IPv4 collection (score >= 50)                     #
 #  Format:  one IPv4 per line, not defanged; '#' = comment                    #
 #  Usage:   Firewall EDL (Palo Alto / FortiGate), SIEM                        #
-#  Updated: 2026-12-04 11:32 UTC   Count: 330   Expiry: 30 days               #
+#  Updated: 2026-12-05 05:38 UTC   Count: 321   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
+# C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
+# 2026-12-05
+
+103.47.145.221
+104.152.52.206
+104.152.52.209
+45.198.224.191
+77.239.124.115
+77.239.124.214
+91.92.47.45
+92.118.39.145
 
 
 # Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
@@ -404,7 +418,6 @@
 # 2026-11-05
 
 101.42.47.73
-104.194.141.26
 107.172.15.180
 107.173.254.7
 109.160.32.111
@@ -437,19 +450,14 @@
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + Spamhaus-DROP + ThreatFox
-# C2 & malware infrastructure / TLP:CLEAR - Threat Level: High
+# C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
 # 2026-11-04
 
-101.34.218.233
 103.167.65.157
 106.13.176.233
 107.173.21.218
-112.213.110.225
-124.221.142.210
 144.31.166.182
-156.238.237.103
 159.69.176.1
-159.75.91.47
 172.233.1.13
 172.233.14.200
 172.233.47.155
@@ -464,10 +472,8 @@
 2.29.152.8
 2.29.157.217
 2.29.159.106
-202.95.13.142
 212.74.20.102
 212.74.20.97
-217.60.102.78
 31.59.137.16
 36.255.97.22
 43.136.174.17
@@ -476,20 +482,15 @@
 95.216.197.0
 
 
-# Auto-Fetch-ThreatIntel: C2IntelFeeds + Spamhaus-DROP + ThreatFox
-# C2 & malware infrastructure / TLP:CLEAR - Threat Level: High
+# Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
+# C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
 # 2026-11-03
 
 129.211.213.240
 157.137.227.61
 195.86.147.250
 222.255.215.127
-45.154.98.118
-45.83.31.203
 68.183.236.229
-85.11.167.41
-91.92.42.84
-91.92.47.220
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
@@ -506,13 +507,6 @@
 101.42.49.202
 177.5.76.21
 64.118.128.131
-
-
-# Auto-Fetch-ThreatIntel: ThreatFox
-# C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
-# 2026-10-31
-
-45.195.76.159
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
@@ -552,9 +546,6 @@
 111.170.148.141
 112.213.123.38
 130.94.75.105
-154.222.16.220
-156.238.245.115
-191.217.250.228
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
