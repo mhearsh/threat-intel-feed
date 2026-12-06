@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-06 12:00 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-06 14:00 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://2h2lw-jgz-gd6r-cj1nt-22-09-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://365[.]505-606-707-808-909[.]365965[.]top/m` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://3dswv-d7c-6hqs-nwj15-01122026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://5i53b-kfi-hgvl-pj5hi-22-09-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://aaa-105662[.]square[.]site/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://adfccc[.]blogspot[.]com/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://aged-bush-8daf[.]eeoaeibsjrrgs4220[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://att-101447-104689[.]square[.]site/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://att-106856-109469[.]square[.]site/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://auth-io-netcoins-netcoins[.]square[.]site/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://bofn-105761[.]square[.]site/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://bytrade[.]finance/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://0x9bc-djc-3plm-6ayiu-05122026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://43acr-eo8-o89t-gk9pz-05122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://5l5on-r5o-9izm-sqcbw-01122026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://5tn75-epk-af9g-46t62-05122026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://99n-oc7l-lwnj5u-ag72-7ndf6b[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://9edvi-ngm-qmp1-rgi37-05122026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://ahga4-1o7-j3tq-5h5jv-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://ar3it-20[.]alanachampagne614336gw2bt4xa[.]workers[.]d` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://attmailerupdate-108544[.]square[.]site/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://ayz97-bfy-hqmf-f9flm-21-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://bet365-giochi[.]it/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://bet365bonus[.]it/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 | 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
