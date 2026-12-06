@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://0x9bc-djc-3plm-6ayiu-05122026-hh.pages.dev/,hxxp://0x9bc-djc-3plm-6ayiu-05122026-hh[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://43acr-eo8-o89t-gk9pz-05122026-aa.pages.dev/,hxxp://43acr-eo8-o89t-gk9pz-05122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://5l5on-r5o-9izm-sqcbw-01122026-hh.pages.dev/,hxxp://5l5on-r5o-9izm-sqcbw-01122026-hh[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://5tn75-epk-af9g-46t62-05122026-hh.pages.dev/,hxxp://5tn75-epk-af9g-46t62-05122026-hh[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://99n-oc7l-lwnj5u-ag72-7ndf6b.pages.dev/,hxxp://99n-oc7l-lwnj5u-ag72-7ndf6b[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://9edvi-ngm-qmp1-rgi37-05122026-hh.pages.dev/,hxxp://9edvi-ngm-qmp1-rgi37-05122026-hh[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://ahga4-1o7-j3tq-5h5jv-01122026-aa.pages.dev/,hxxp://ahga4-1o7-j3tq-5h5jv-01122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://ar3it-20.alanachampagne614336gw2bt4xa.workers.dev/,hxxp://ar3it-20[.]alanachampagne614336gw2bt4xa[.]workers[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://attmailerupdate-108544.square.site/,hxxp://attmailerupdate-108544[.]square[.]site/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://ayz97-bfy-hqmf-f9flm-21-11-2026-aa.pages.dev/,hxxp://ayz97-bfy-hqmf-f9flm-21-11-2026-aa[.]pages[.]dev/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://bet365-giochi.it/,hxxp://bet365-giochi[.]it/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+http://bet365bonus.it/,hxxp://bet365bonus[.]it/,url,phishing,54,2026-12-06T13:57Z,phishing;url;T1566.002;T1056.003,2026-12-06T14:00:06Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:27Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:03Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:57Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:21Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+101.42.49.202,101[.]42[.]49[.]202,ip,Cobalt Strike,54,2026-11-01T07:39Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:09Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:03Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:21Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+111.170.148.141,111[.]170[.]148[.]141,ip,Cobalt Strike,54,2026-10-25T20:21Z,cobalt-strike;ip;T1071;T1105,2026-10-25T20:22:44Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:51Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
+8.160.179.57,8[.]160[.]179[.]57,ip,Cobalt Strike,54,2026-10-24T06:39Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:42:09Z
+101.42.255.92,101[.]42[.]255[.]92,ip,Cobalt Strike,54,2026-10-24T06:33Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
