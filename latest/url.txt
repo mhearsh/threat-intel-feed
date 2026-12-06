@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-06 09:46 UTC   Count: 90   Expiry: 30 days                #
+#  Updated: 2026-12-06 12:00 UTC   Count: 88   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -235,12 +235,4 @@ allegrolokalnie.pl-oferta723106578.sbs/oferta/aparat-sony-zv-e10-16-50mm-smallri
 33771565.com/m
 33771565.com/nosupportie.html
 33881565.com/m
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-06
-
-arnmanpharrna.com/Alldomain/fitsaldomain.html?eta=a.b@c
-dayoadeyemo.com/wp-content/uploads/e1tyxmv/dwlqv1x/ubmqvdy/new/outlook.html
 
