@@ -6,27 +6,32 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-05 20:16 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-06 04:20 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-05
+# 2026-12-06
 
-hxxp://02og9-m26-vocq-ga4qa-03122026-aa[.]pages[.]dev/
-hxxp://123dsa23df[.]netlify[.]app/
-hxxp://2lp6t-0zo-9j28-d7j2u-04122026-hh[.]pages[.]dev/
-hxxp://365[.]qwe123-asd456-zxc789[.]365601[.]top/m/home
-hxxp://3888y-use-92zd-9f5vd-20-11-2026-aa[.]pages[.]dev/
-hxxp://3uaic-tz6-chcv-buzvf-22-11-2026-aa[.]pages[.]dev/
-hxxp://4f8mi-wkf-7qtr-yww4o-02122026-aa[.]pages[.]dev/
-hxxp://4p5jv-kut-ytf6-ds3ne-18-11-2026-aa[.]pages[.]dev/
-hxxp://5ydfz-qja-y0hh-1xohk-24-11-2026-aa[.]pages[.]dev/
-hxxp://64xxw-wtf-3pth-eu79d-20-11-2026-aa[.]pages[.]dev/
-hxxp://6fu2g-2mek3-n5f3-p6y-ojwj55[.]pages[.]dev/
-hxxp://6ksfs-bmd-5e36-9bncm-05122026-aa[.]pages[.]dev/
+102[.]220[.]160[.]117
+2[.]57[.]122[.]15
+45[.]194[.]92[.]46
+45[.]198[.]224[.]70
+80[.]94[.]92[.]72
+hxxp://2h2lw-jgz-gd6r-cj1nt-22-09-2026-hh[.]pages[.]dev/
+hxxp://365[.]505-606-707-808-909[.]365965[.]top/m
+hxxp://3dswv-d7c-6hqs-nwj15-01122026-hh[.]pages[.]dev/
+hxxp://5i53b-kfi-hgvl-pj5hi-22-09-2026-hh[.]pages[.]dev/
+hxxp://aaa-105662[.]square[.]site/
+hxxp://adfccc[.]blogspot[.]com/
+hxxp://aged-bush-8daf[.]eeoaeibsjrrgs4220[.]workers[.]dev/
+hxxp://att-101447-104689[.]square[.]site/
+hxxp://att-106856-109469[.]square[.]site/
+hxxp://auth-io-netcoins-netcoins[.]square[.]site/
+hxxp://bofn-105761[.]square[.]site/
+hxxp://bytrade[.]finance/
 
 
 # Auto-Fetch-ThreatIntel
@@ -64,33 +69,4 @@ hxxp://6ksfs-bmd-5e36-9bncm-05122026-aa[.]pages[.]dev/
 # 2026-10-29
 
 23[.]254[.]226[.]103
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-25
-
-111[.]170[.]148[.]141
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-176[.]121[.]51[.]1
-8[.]160[.]179[.]57
 

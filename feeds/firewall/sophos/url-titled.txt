@@ -6,9 +6,16 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-05 20:16 UTC   Count: 89   Expiry: 30 days                #
+#  Updated: 2026-12-06 04:20 UTC   Count: 90   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-06
+
+365.505-606-707-808-909.365965.top/m
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

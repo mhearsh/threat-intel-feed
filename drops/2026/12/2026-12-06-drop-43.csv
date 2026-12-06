@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://2h2lw-jgz-gd6r-cj1nt-22-09-2026-hh.pages.dev/,hxxp://2h2lw-jgz-gd6r-cj1nt-22-09-2026-hh[.]pages[.]dev/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://365.505-606-707-808-909.365965.top/m,hxxp://365[.]505-606-707-808-909[.]365965[.]top/m,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://3dswv-d7c-6hqs-nwj15-01122026-hh.pages.dev/,hxxp://3dswv-d7c-6hqs-nwj15-01122026-hh[.]pages[.]dev/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://5i53b-kfi-hgvl-pj5hi-22-09-2026-hh.pages.dev/,hxxp://5i53b-kfi-hgvl-pj5hi-22-09-2026-hh[.]pages[.]dev/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://aaa-105662.square.site/,hxxp://aaa-105662[.]square[.]site/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://adfccc.blogspot.com/,hxxp://adfccc[.]blogspot[.]com/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://aged-bush-8daf.eeoaeibsjrrgs4220.workers.dev/,hxxp://aged-bush-8daf[.]eeoaeibsjrrgs4220[.]workers[.]dev/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://att-101447-104689.square.site/,hxxp://att-101447-104689[.]square[.]site/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://att-106856-109469.square.site/,hxxp://att-106856-109469[.]square[.]site/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://auth-io-netcoins-netcoins.square.site/,hxxp://auth-io-netcoins-netcoins[.]square[.]site/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://bofn-105761.square.site/,hxxp://bofn-105761[.]square[.]site/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+http://bytrade.finance/,hxxp://bytrade[.]finance/,url,phishing,60,2026-12-06T04:20Z,phishing;url;T1566.002;T1056.003,2026-12-06T04:20:33Z
+102.220.160.117,102[.]220[.]160[.]117,ip,multi-blocklist,54,2026-12-06T04:20Z,multi-blocklist;ip;T1595;T1110,2026-12-06T04:20:33Z
+2.57.122.15,2[.]57[.]122[.]15,ip,multi-blocklist,54,2026-12-06T04:20Z,multi-blocklist;ip;T1595;T1110,2026-12-06T04:20:33Z
+45.194.92.46,45[.]194[.]92[.]46,ip,multi-blocklist,54,2026-12-06T04:20Z,multi-blocklist;ip;T1595;T1110,2026-12-06T04:20:33Z
+45.198.224.70,45[.]198[.]224[.]70,ip,multi-blocklist,54,2026-12-06T04:20Z,multi-blocklist;ip;T1595;T1110,2026-12-06T04:20:33Z
+80.94.92.72,80[.]94[.]92[.]72,ip,multi-blocklist,54,2026-12-06T04:20Z,multi-blocklist;ip;T1595;T1110,2026-12-06T04:20:33Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:26Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:08Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:56Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:20Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+101.42.49.202,101[.]42[.]49[.]202,ip,Cobalt Strike,54,2026-11-01T07:38Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:08Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+23.254.226.103,23[.]254[.]226[.]103,ip,Cobalt Strike,54,2026-10-29T10:02Z,cobalt-strike;ip;T1071;T1105,2026-10-29T10:02:58Z
