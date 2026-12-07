@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-07 07:14 UTC   Count: 559   Expiry: 30 days               #
+#  Updated: 2026-12-07 12:50 UTC   Count: 565   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,13 +15,24 @@
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-12-07
 
+2023-charter-communications-all-rights-reserved.square.site
+5petl-y6j-ulec-yhl6b-05122026-hh.pages.dev
+6jc03-uqi-d9ip-vqfhz-05122026-hh.pages.dev
+7c6bo-cvc6u-ald8u-jg57ju.pages.dev
 808.top-qwe123-asd456-zxc789.365655.top
 8312211422245222224552245597.biz
+8fejt-g3z-upvt-3ngf2-05122026-aa.pages.dev
 aktifkann-paylater.bvv.my.id
 amazon-clone07.netlify.app
+aske321s.netlify.app
 asterion-legacy-ed8f.s2506085.workers.dev
+berquna-zxt-zanveta-a6x9hk74.pages.dev
 brelvask-bizz-skandul-tromvex.pages.dev
 bridge-trezo-cdnn.onrender.com
+burzelo-mpt-namqeri-v6x5pa39.pages.dev
+byu3i-4xq-oja0-f3ynu-05122026-hh.pages.dev
+coinbase-109015.square.site
+coinbase-btc-15m-demo.pages.dev
 digital-leger-login.pages.dev
 en-bridge-trezo-cdn.onrender.com
 facebook-login-facebook.blogspot.com
@@ -742,11 +753,6 @@ blog.ihlnmap.cn
 1xggx-lwf-9sqc-bxi2k-08-09-2026-hh.pages.dev
 30jgl-xoa-hssy-dhcqh-08-09-2026-hh.pages.dev
 618kc-1em-hf9z-5uqgl-09-09-2026-aa.pages.dev
-61aes-m3m-pr7u-dbvmn-08-09-2026-hh.pages.dev
-7jiw7b-devtb-i29br-4jfa-bllc4.pages.dev
-87ie6-rt6-fg7e-k0ls1-08-09-2026-hh.pages.dev
-_bimi.goofy-cray.87-106-236-104.plesk.page
-_domainkey.goofy-cray.87-106-236-104.plesk.page
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

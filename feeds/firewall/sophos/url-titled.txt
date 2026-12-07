@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-07 07:14 UTC   Count: 89   Expiry: 30 days                #
+#  Updated: 2026-12-07 12:50 UTC   Count: 84   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,7 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-07
 
+adbdocsmzxfilesaxxczsaepdfdocxanma.pages.dev/iindex
 click.carlowork.com/midmodmn
 
 
@@ -229,17 +230,11 @@ allegrolokalnie.pl-oferta723106578.sbs/oferta/aparat-sony-zv-e10-16-50mm-smallri
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-11-07
 
-146a3.nikens.at/kraken
-22111565.com/m
-22331565.com/nosupportie.html
 22551565.com/m
 22771565.com/m
-22881565.com/nosupportie.html
 22991565.com/m
 33111565.com/m
 33221565.com/nosupportie.html
 33661565.com/m
-33771565.com/m
-33771565.com/nosupportie.html
 33881565.com/m
 
