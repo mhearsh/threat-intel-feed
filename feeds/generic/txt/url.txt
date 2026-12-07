@@ -6,9 +6,16 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-06 22:27 UTC   Count: 88   Expiry: 30 days                #
+#  Updated: 2026-12-07 00:29 UTC   Count: 89   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-07
+
+click.carlowork.com/midmodmn
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

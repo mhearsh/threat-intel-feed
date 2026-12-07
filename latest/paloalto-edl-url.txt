@@ -6,9 +6,33 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-06 22:27 UTC   Count: 636   Expiry: 30 days               #
+#  Updated: 2026-12-07 00:29 UTC   Count: 648   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-07
+
+click.carlowork.com/midmodmn
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-07
+
+808.top-qwe123-asd456-zxc789.365655.top
+8312211422245222224552245597.biz
+aktifkann-paylater.bvv.my.id
+amazon-clone07.netlify.app
+asterion-legacy-ed8f.s2506085.workers.dev
+brelvask-bizz-skandul-tromvex.pages.dev
+bridge-trezo-cdnn.onrender.com
+digital-leger-login.pages.dev
+en-bridge-trezo-cdn.onrender.com
+facebook-login-facebook.blogspot.com
+fmzoe-k0g-r9am-9ndfz-12-10-2026-hh.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
