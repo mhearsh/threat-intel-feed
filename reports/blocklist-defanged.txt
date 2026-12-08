@@ -6,33 +6,31 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-07 12:50 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-08 06:53 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-07
+# 2026-12-08
 
-102[.]220[.]160[.]153
-109[.]160[.]32[.]138
-192[.]252[.]181[.]101
-2[.]57[.]122[.]111
-45[.]148[.]10[.]74
-45[.]156[.]87[.]26
-hxxp://2023-charter-communications-all-rights-reserved[.]square[.]site/
-hxxp://5petl-y6j-ulec-yhl6b-05122026-hh[.]pages[.]dev/
-hxxp://6jc03-uqi-d9ip-vqfhz-05122026-hh[.]pages[.]dev/
-hxxp://7c6bo-cvc6u-ald8u-jg57ju[.]pages[.]dev/
-hxxp://8fejt-g3z-upvt-3ngf2-05122026-aa[.]pages[.]dev/
-hxxp://adbdocsmzxfilesaxxczsaepdfdocxanma[.]pages[.]dev/iindex/
-hxxp://aske321s[.]netlify[.]app/
-hxxp://berquna-zxt-zanveta-a6x9hk74[.]pages[.]dev/
-hxxp://burzelo-mpt-namqeri-v6x5pa39[.]pages[.]dev/
-hxxp://byu3i-4xq-oja0-f3ynu-05122026-hh[.]pages[.]dev/
-hxxp://coinbase-109015[.]square[.]site/
-hxxp://coinbase-btc-15m-demo[.]pages[.]dev/
+141[.]98[.]11[.]215
+209[.]99[.]185[.]81
+36[.]255[.]97[.]220
+45[.]138[.]12[.]88
+hxxp://55fzvvdd22[.]netlify[.]app/
+hxxp://6k0yc-fyb-knmm-m4mb2-22-11-2026-aa[.]pages[.]dev/
+hxxp://abt3ert-13[.]burdetteskylar557onj2[.]workers[.]dev/
+hxxp://airbnb-clone-nar2[.]vercel[.]app/
+hxxp://aj9af-8kd-uzri-xtsx3-08122026-aa[.]pages[.]dev/
+hxxp://aq1yk-4bfrut-k64px-u0pz3[.]pages[.]dev/
+hxxp://astraeus-aevum-a3ed[.]s2485054[.]workers[.]dev/
+hxxp://astraeus-legacy-8ed7[.]s2485054[.]workers[.]dev/
+hxxp://boa-olive[.]vercel[.]app/
+hxxp://booking-service[.]fr/
+hxxp://check-poins-8[.]daphneyemmaed9359zmd1[.]workers[.]dev/
+hxxp://checkpoins-13[.]arliekhalid81l924uad1[.]workers[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -63,4 +61,18 @@ hxxp://coinbase-btc-15m-demo[.]pages[.]dev/
 
 101[.]42[.]49[.]202
 64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
 

@@ -1,0 +1,78 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-08 06:53 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-08
+
+141[.]98[.]11[.]215
+209[.]99[.]185[.]81
+36[.]255[.]97[.]220
+45[.]138[.]12[.]88
+hxxp://55fzvvdd22[.]netlify[.]app/
+hxxp://6k0yc-fyb-knmm-m4mb2-22-11-2026-aa[.]pages[.]dev/
+hxxp://abt3ert-13[.]burdetteskylar557onj2[.]workers[.]dev/
+hxxp://airbnb-clone-nar2[.]vercel[.]app/
+hxxp://aj9af-8kd-uzri-xtsx3-08122026-aa[.]pages[.]dev/
+hxxp://aq1yk-4bfrut-k64px-u0pz3[.]pages[.]dev/
+hxxp://astraeus-aevum-a3ed[.]s2485054[.]workers[.]dev/
+hxxp://astraeus-legacy-8ed7[.]s2485054[.]workers[.]dev/
+hxxp://boa-olive[.]vercel[.]app/
+hxxp://booking-service[.]fr/
+hxxp://check-poins-8[.]daphneyemmaed9359zmd1[.]workers[.]dev/
+hxxp://checkpoins-13[.]arliekhalid81l924uad1[.]workers[.]dev/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+101[.]42[.]49[.]202
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+

@@ -6,9 +6,27 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-07 12:50 UTC   Count: 649   Expiry: 30 days               #
+#  Updated: 2026-12-08 06:53 UTC   Count: 649   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-08
+
+55fzvvdd22.netlify.app
+6k0yc-fyb-knmm-m4mb2-22-11-2026-aa.pages.dev
+abt3ert-13.burdetteskylar557onj2.workers.dev
+airbnb-clone-nar2.vercel.app
+aj9af-8kd-uzri-xtsx3-08122026-aa.pages.dev
+aq1yk-4bfrut-k64px-u0pz3.pages.dev
+astraeus-aevum-a3ed.s2485054.workers.dev
+astraeus-legacy-8ed7.s2485054.workers.dev
+boa-olive.vercel.app
+booking-service.fr
+check-poins-8.daphneyemmaed9359zmd1.workers.dev
+checkpoins-13.arliekhalid81l924uad1.workers.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -957,30 +975,6 @@ azkpm21cxzv-vyktr84lpw-4k8i2d-nl914m.pages.dev
 azkpm68uiop-vyktr23lpw-9k4i8d-nl271m.pages.dev
 bkstr47klnp-ktpmqskr-9m3h1g-jks71c405.pages.dev
 blog.ihlnmap.cn
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-07
-
-22551565.com/m
-22771565.com/m
-22991565.com/m
-33111565.com/m
-33221565.com/nosupportie.html
-33661565.com/m
-33881565.com/m
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-07
-
-0t0wx-f1b-ls3p-mo720-09-09-2026-aa.pages.dev
-0wyqw-jxn0wr-k90rlc-ckr-89o72.pages.dev
-1xggx-lwf-9sqc-bxi2k-08-09-2026-hh.pages.dev
-30jgl-xoa-hssy-dhcqh-08-09-2026-hh.pages.dev
-618kc-1em-hf9z-5uqgl-09-09-2026-aa.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

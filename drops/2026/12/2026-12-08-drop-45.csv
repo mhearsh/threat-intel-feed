@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://55fzvvdd22.netlify.app/,hxxp://55fzvvdd22[.]netlify[.]app/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://6k0yc-fyb-knmm-m4mb2-22-11-2026-aa.pages.dev/,hxxp://6k0yc-fyb-knmm-m4mb2-22-11-2026-aa[.]pages[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://abt3ert-13.burdetteskylar557onj2.workers.dev/,hxxp://abt3ert-13[.]burdetteskylar557onj2[.]workers[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://airbnb-clone-nar2.vercel.app/,hxxp://airbnb-clone-nar2[.]vercel[.]app/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://aj9af-8kd-uzri-xtsx3-08122026-aa.pages.dev/,hxxp://aj9af-8kd-uzri-xtsx3-08122026-aa[.]pages[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://aq1yk-4bfrut-k64px-u0pz3.pages.dev/,hxxp://aq1yk-4bfrut-k64px-u0pz3[.]pages[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://astraeus-aevum-a3ed.s2485054.workers.dev/,hxxp://astraeus-aevum-a3ed[.]s2485054[.]workers[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://astraeus-legacy-8ed7.s2485054.workers.dev/,hxxp://astraeus-legacy-8ed7[.]s2485054[.]workers[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://boa-olive.vercel.app/,hxxp://boa-olive[.]vercel[.]app/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://booking-service.fr/,hxxp://booking-service[.]fr/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://check-poins-8.daphneyemmaed9359zmd1.workers.dev/,hxxp://check-poins-8[.]daphneyemmaed9359zmd1[.]workers[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+http://checkpoins-13.arliekhalid81l924uad1.workers.dev/,hxxp://checkpoins-13[.]arliekhalid81l924uad1[.]workers[.]dev/,url,phishing,60,2026-12-08T06:53Z,phishing;url;T1566.002;T1056.003,2026-12-08T06:53:15Z
+141.98.11.215,141[.]98[.]11[.]215,ip,multi-blocklist,54,2026-12-08T06:53Z,multi-blocklist;ip;T1595;T1110,2026-12-08T06:53:15Z
+209.99.185.81,209[.]99[.]185[.]81,ip,multi-blocklist,54,2026-12-08T06:53Z,multi-blocklist;ip;T1595;T1110,2026-12-08T06:53:15Z
+36.255.97.220,36[.]255[.]97[.]220,ip,multi-blocklist,54,2026-12-08T06:53Z,multi-blocklist;ip;T1595;T1110,2026-12-08T06:53:15Z
+45.138.12.88,45[.]138[.]12[.]88,ip,multi-blocklist,54,2026-12-08T06:53Z,multi-blocklist;ip;T1595;T1110,2026-12-08T06:53:15Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:23Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:05Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:59Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:23Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+101.42.49.202,101[.]42[.]49[.]202,ip,Cobalt Strike,54,2026-11-01T07:41Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:11Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:05Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:23Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
