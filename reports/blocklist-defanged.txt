@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-08 11:31 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-08 13:37 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,22 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-08
 
-141[.]98[.]11[.]215
-209[.]99[.]185[.]81
-36[.]255[.]97[.]220
-45[.]138[.]12[.]88
-hxxp://55fzvvdd22[.]netlify[.]app/
-hxxp://6k0yc-fyb-knmm-m4mb2-22-11-2026-aa[.]pages[.]dev/
-hxxp://abt3ert-13[.]burdetteskylar557onj2[.]workers[.]dev/
-hxxp://airbnb-clone-nar2[.]vercel[.]app/
-hxxp://aj9af-8kd-uzri-xtsx3-08122026-aa[.]pages[.]dev/
-hxxp://aq1yk-4bfrut-k64px-u0pz3[.]pages[.]dev/
-hxxp://astraeus-aevum-a3ed[.]s2485054[.]workers[.]dev/
-hxxp://astraeus-legacy-8ed7[.]s2485054[.]workers[.]dev/
-hxxp://boa-olive[.]vercel[.]app/
-hxxp://booking-service[.]fr/
-hxxp://check-poins-8[.]daphneyemmaed9359zmd1[.]workers[.]dev/
-hxxp://checkpoins-13[.]arliekhalid81l924uad1[.]workers[.]dev/
+hxxp://0wulj-s0r-zpdt-qcxg2-08-10-2026-hh[.]pages[.]dev/
+hxxp://1141708-lqyraftudatk-oxzbmwkjxuwp-228709917-902530230586[.]pages[.]dev/
+hxxp://1ltsc-tqk-2via-rolvl-06122026-aa[.]pages[.]dev/
+hxxp://3385100820-227184600-icgasrf-mkuzy4lb[.]pages[.]dev/
+hxxp://3725511807-bq3uhfxyd-gqqbjcj-tsovwzhp[.]pages[.]dev/
+hxxp://38wxm-hqq-hg12-803io-07122026-aa[.]pages[.]dev/
+hxxp://3fwft-s8x-1fof-onjc2-07122026-aa[.]pages[.]dev/
+hxxp://4n1sj-hal-bkpf-ntnvv-06122026-aa[.]pages[.]dev/
+hxxp://559891718-fijcnnpxn-7b22arn-27176193[.]pages[.]dev/
+hxxp://628-iiwye-dta9-6nj5l-59r7ws[.]pages[.]dev/
+hxxp://722799882993-2970902596-vyghcgbx-hxykrump[.]pages[.]dev/
+hxxp://8703015402-v23ps7b-8070491640-xhuowkv[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -75,4 +71,14 @@ hxxp://checkpoins-13[.]arliekhalid81l924uad1[.]workers[.]dev/
 # 2026-10-26
 
 39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+156[.]254[.]20[.]47
+176[.]121[.]51[.]1
+8[.]160[.]179[.]57
 

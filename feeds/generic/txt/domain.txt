@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-08 11:31 UTC   Count: 572   Expiry: 30 days               #
+#  Updated: 2026-12-08 13:37 UTC   Count: 584   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,8 +15,20 @@
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-12-08
 
+0wulj-s0r-zpdt-qcxg2-08-10-2026-hh.pages.dev
+1141708-lqyraftudatk-oxzbmwkjxuwp-228709917-902530230586.pages.dev
+1ltsc-tqk-2via-rolvl-06122026-aa.pages.dev
+3385100820-227184600-icgasrf-mkuzy4lb.pages.dev
+3725511807-bq3uhfxyd-gqqbjcj-tsovwzhp.pages.dev
+38wxm-hqq-hg12-803io-07122026-aa.pages.dev
+3fwft-s8x-1fof-onjc2-07122026-aa.pages.dev
+4n1sj-hal-bkpf-ntnvv-06122026-aa.pages.dev
+559891718-fijcnnpxn-7b22arn-27176193.pages.dev
 55fzvvdd22.netlify.app
+628-iiwye-dta9-6nj5l-59r7ws.pages.dev
 6k0yc-fyb-knmm-m4mb2-22-11-2026-aa.pages.dev
+722799882993-2970902596-vyghcgbx-hxykrump.pages.dev
+8703015402-v23ps7b-8070491640-xhuowkv.pages.dev
 abt3ert-13.burdetteskylar557onj2.workers.dev
 airbnb-clone-nar2.vercel.app
 aj9af-8kd-uzri-xtsx3-08122026-aa.pages.dev

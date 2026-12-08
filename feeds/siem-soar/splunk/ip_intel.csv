@@ -1,8 +1,4 @@
 description,ip,weight,first_published
-multi-blocklist score 54 (medium) added 2026-12-08,141.98.11.215,1,2026-12-08
-multi-blocklist score 54 (medium) added 2026-12-08,209.99.185.81,1,2026-12-08
-multi-blocklist score 54 (medium) added 2026-12-08,36.255.97.220,1,2026-12-08
-multi-blocklist score 54 (medium) added 2026-12-08,45.138.12.88,1,2026-12-08
 Cobaltstrike score 54 (medium) added 2026-11-04,47.239.109.26,1,2026-11-04
 Cobaltstrike score 54 (medium) added 2026-11-03,157.137.227.61,1,2026-11-03
 Cobaltstrike score 54 (medium) added 2026-11-03,68.183.236.229,1,2026-11-03
@@ -11,3 +7,7 @@ Cobaltstrike score 54 (medium) added 2026-11-01,101.42.49.202,1,2026-11-01
 Cobaltstrike score 54 (medium) added 2026-11-01,64.118.128.131,1,2026-11-01
 Cobaltstrike score 54 (medium) added 2026-10-28,122.51.179.8,1,2026-10-28
 Cobaltstrike score 54 (medium) added 2026-10-26,39.96.78.162,1,2026-10-26
+Cobaltstrike score 54 (medium) added 2026-10-24,176.121.51.1,1,2026-10-24
+Cobaltstrike score 54 (medium) added 2026-10-24,8.160.179.57,1,2026-10-24
+Cobaltstrike score 54 (medium) added 2026-10-24,101.42.255.92,1,2026-10-24
+Cobaltstrike score 54 (medium) added 2026-10-24,156.254.20.47,1,2026-10-24
