@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-09 04:49 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-09 08:49 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,18 +15,6 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-09
 
-102[.]220[.]163[.]28
-141[.]98[.]9[.]19
-176[.]65[.]149[.]171
-2[.]57[.]122[.]100
-45[.]148[.]10[.]32
-77[.]239[.]124[.]211
-77[.]239[.]124[.]217
-77[.]239[.]124[.]223
-77[.]239[.]124[.]229
-77[.]239[.]124[.]245
-77[.]239[.]124[.]246
-77[.]239[.]124[.]247
 hxxp://1p84l-xp2-5bba-n3y6m-07122026-aa[.]pages[.]dev/
 hxxp://2jvmfarjg-hfxual6-jgitatxk-gceelorxpt[.]pages[.]dev/
 hxxp://2oikm-qky-i816-6dkk2-07122026-aa[.]pages[.]dev/
@@ -39,4 +27,58 @@ hxxp://binance-monitor2[.]pages[.]dev/
 hxxp://ceropais[.]help/
 hxxp://certifying-mastery-86a3[.]s2471-c7b[.]workers[.]dev/
 hxxp://daftloginauth[.]com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypkNW2NRPs1j5MaclW2HZQ7GzuNGuQG
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+101[.]42[.]49[.]202
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+156[.]254[.]20[.]47
+176[.]121[.]51[.]1
+8[.]160[.]179[.]57
 
