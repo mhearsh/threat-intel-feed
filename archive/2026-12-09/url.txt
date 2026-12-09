@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-09 08:49 UTC   Count: 78   Expiry: 30 days                #
+#  Updated: 2026-12-09 16:08 UTC   Count: 79   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,7 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-09
 
+142cee2.xelasiz.at/referal/zipo1hs.php
 daftloginauth.com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypkNW2NRPs1j5MaclW2HZQ7GzuNGuQG
 
 

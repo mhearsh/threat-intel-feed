@@ -1,16 +1,17 @@
 value,type,family,score,band,sources,first_seen,mitre,first_published
-1p84l-xp2-5bba-n3y6m-07122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-2jvmfarjg-hfxual6-jgitatxk-gceelorxpt.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-2oikm-qky-i816-6dkk2-07122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-55vbu-mce-djqp-h1lao-06122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-7fz0a-mm7-91ft-w4i89-06122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-accounts.google.analiseja.site,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-axdus-web-wallet.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-billingcardxfinty.weebly.com,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-binance-monitor2.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-ceropais.help,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-certifying-mastery-86a3.s2471-c7b.workers.dev,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
-daftloginauth.com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypkNW2NRPs1j5MaclW2HZQ7GzuNGuQG,url,phishing,54,medium,OpenPhish,2026-12-09T00:28:42Z,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+149.245.193.114,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,2026-12-09T16:08:08Z,"T1071, T1105",2026-12-09T16:08:08Z
+05056-xti-9vfm-2onmy-02122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+0blr7-d45-sbah-cdulh-07122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+0c9ii-0lc-no5l-jcky8-02122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+142cee2.xelasiz.at/referal/zipo1hs.php,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+1sgff-j19-29bu-9cmob-08122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+3yrxy-h6r-mz8a-40n57-08122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+488872391-8wq8y9e8069w-htgraci2i-plcnrdkzpr.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+4lkni-6i2-y0fw-cls3n-08122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+52lbn-ng4-ua23-8l17f-08122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+59c50-3bd-wdbd-sda6e-07122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+6435j-wsc-si2q-yecqe-02122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
+6r260-kaj-v6mg-9f923-06122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-09T16:08:08Z,"T1566.002, T1056.003",2026-12-09T16:08:08Z
 47.239.109.26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-04T06:25:00Z,"T1071, T1105",2026-11-04T06:25:00Z
 157.137.227.61,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-03T21:06:11Z,"T1071, T1105",2026-11-03T21:06:11Z
 68.183.236.229,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-03T08:57:32Z,"T1071, T1105",2026-11-03T08:57:32Z
@@ -22,4 +23,3 @@ daftloginauth.com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypk
 176.121.51.1,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-24T18:53:10Z,"T1071, T1105",2026-10-24T18:53:10Z
 8.160.179.57,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-24T06:42:09Z,"T1071, T1105",2026-10-24T06:42:09Z
 101.42.255.92,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-24T06:36:27Z,"T1071, T1105",2026-10-24T06:36:27Z
-156.254.20.47,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-24T06:36:27Z,"T1071, T1105",2026-10-24T06:36:27Z
