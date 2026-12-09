@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+149.245.193.114,149[.]245[.]193[.]114,ip,Cobalt Strike,60,2026-12-09T16:05Z,cobalt-strike;ip;T1071;T1105,2026-12-09T16:08:08Z
+http://05056-xti-9vfm-2onmy-02122026-aa.pages.dev/,hxxp://05056-xti-9vfm-2onmy-02122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://0blr7-d45-sbah-cdulh-07122026-aa.pages.dev/,hxxp://0blr7-d45-sbah-cdulh-07122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://0c9ii-0lc-no5l-jcky8-02122026-aa.pages.dev/,hxxp://0c9ii-0lc-no5l-jcky8-02122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://142cee2.xelasiz.at/referal/zipo1hs.php,hxxp://142cee2[.]xelasiz[.]at/referal/zipo1hs[.]php,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://1sgff-j19-29bu-9cmob-08122026-aa.pages.dev/,hxxp://1sgff-j19-29bu-9cmob-08122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://3yrxy-h6r-mz8a-40n57-08122026-aa.pages.dev/,hxxp://3yrxy-h6r-mz8a-40n57-08122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://488872391-8wq8y9e8069w-htgraci2i-plcnrdkzpr.pages.dev/,hxxp://488872391-8wq8y9e8069w-htgraci2i-plcnrdkzpr[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://4lkni-6i2-y0fw-cls3n-08122026-aa.pages.dev/,hxxp://4lkni-6i2-y0fw-cls3n-08122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://52lbn-ng4-ua23-8l17f-08122026-aa.pages.dev/,hxxp://52lbn-ng4-ua23-8l17f-08122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://59c50-3bd-wdbd-sda6e-07122026-aa.pages.dev/,hxxp://59c50-3bd-wdbd-sda6e-07122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://6435j-wsc-si2q-yecqe-02122026-aa.pages.dev/,hxxp://6435j-wsc-si2q-yecqe-02122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+http://6r260-kaj-v6mg-9f923-06122026-aa.pages.dev/,hxxp://6r260-kaj-v6mg-9f923-06122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-09T16:05Z,phishing;url;T1566.002;T1056.003,2026-12-09T16:08:08Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:23Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:05Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:59Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:23Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+101.42.49.202,101[.]42[.]49[.]202,ip,Cobalt Strike,54,2026-11-01T07:41Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:11Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:05Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:23Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:53Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
+8.160.179.57,8[.]160[.]179[.]57,ip,Cobalt Strike,54,2026-10-24T06:41Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:42:09Z
+101.42.255.92,101[.]42[.]255[.]92,ip,Cobalt Strike,54,2026-10-24T06:35Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
