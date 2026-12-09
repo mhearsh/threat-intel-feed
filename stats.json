@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 00:28 UTC",
+ "updated": "2026-12-09 02:32 UTC",
  "count": 24,
  "score_scale": "0-100",
  "bands": {
@@ -7,7 +7,7 @@
   "high": 0,
   "medium": 24
  },
- "fresh_6h": 12,
+ "fresh_6h": 24,
  "hashes": {
   "sha256": 0,
   "sha1": 0,
@@ -20,11 +20,11 @@
  },
  "families": {
   "phishing": 12,
-  "Cobaltstrike": 12
+  "multi-blocklist": 12
  },
  "sources": {
   "OpenPhish": 12,
-  "C2IntelFeeds": 12,
-  "ThreatFox": 12
+  "IPsum-L5": 12,
+  "Spamhaus-DROP": 12
  }
 }
