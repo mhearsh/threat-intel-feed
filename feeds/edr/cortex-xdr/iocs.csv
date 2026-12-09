@@ -1,13 +1,13 @@
 indicator,type,severity,expiration_date,comment,reputation,reliability
-102.220.163.28,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-141.98.9.19,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-176.65.149.171,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-2.57.122.100,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-45.148.10.32,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-77.239.124.211,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-77.239.124.217,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-77.239.124.223,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-77.239.124.229,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-77.239.124.245,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-77.239.124.246,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
-77.239.124.247,IP,MEDIUM,1799375559577,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+102.220.163.28,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+141.98.9.19,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+176.65.149.171,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+2.57.122.100,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+45.148.10.32,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+77.239.124.211,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+77.239.124.217,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+77.239.124.223,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+77.239.124.229,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+77.239.124.245,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+77.239.124.246,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
+77.239.124.247,IP,MEDIUM,1799383798467,multi-blocklist score 54 (medium) added 2026-12-09,BAD,C
