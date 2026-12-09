@@ -6,9 +6,33 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-08 22:28 UTC   Count: 661   Expiry: 30 days               #
+#  Updated: 2026-12-09 00:28 UTC   Count: 673   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-09
+
+daftloginauth.com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypkNW2NRPs1j5MaclW2HZQ7GzuNGuQG
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-09
+
+1p84l-xp2-5bba-n3y6m-07122026-aa.pages.dev
+2jvmfarjg-hfxual6-jgitatxk-gceelorxpt.pages.dev
+2oikm-qky-i816-6dkk2-07122026-aa.pages.dev
+55vbu-mce-djqp-h1lao-06122026-aa.pages.dev
+7fz0a-mm7-91ft-w4i89-06122026-aa.pages.dev
+accounts.google.analiseja.site
+axdus-web-wallet.pages.dev
+billingcardxfinty.weebly.com
+binance-monitor2.pages.dev
+ceropais.help
+certifying-mastery-86a3.s2471-c7b.workers.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

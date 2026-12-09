@@ -1,25 +1,25 @@
 rank,ioc_defanged,type,family,score,band,sources,age_h,context,mitre,first_published
-1,hxxp://0wulj-s0r-zpdt-qcxg2-08-10-2026-hh[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-2,hxxp://1141708-lqyraftudatk-oxzbmwkjxuwp-228709917-902530230586[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-3,hxxp://1ltsc-tqk-2via-rolvl-06122026-aa[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-4,hxxp://3385100820-227184600-icgasrf-mkuzy4lb[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-5,hxxp://3725511807-bq3uhfxyd-gqqbjcj-tsovwzhp[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-6,hxxp://38wxm-hqq-hg12-803io-07122026-aa[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-7,hxxp://3fwft-s8x-1fof-onjc2-07122026-aa[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-8,hxxp://4n1sj-hal-bkpf-ntnvv-06122026-aa[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-9,hxxp://559891718-fijcnnpxn-7b22arn-27176193[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-10,hxxp://628-iiwye-dta9-6nj5l-59r7ws[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-11,hxxp://722799882993-2970902596-vyghcgbx-hxykrump[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-12,hxxp://8703015402-v23ps7b-8070491640-xhuowkv[.]pages[.]dev/,url,phishing,54,medium,OpenPhish,8.9,Credential-harvesting page,"T1566.002, T1056.003",2026-12-08T13:37:11Z
-13,47[.]239[.]109[.]26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,832.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-04T06:25:00Z
-14,157[.]137[.]227[.]61,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,841.4,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T21:06:11Z
-15,68[.]183[.]236[.]229,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,853.5,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T08:57:32Z
-16,8[.]160[.]165[.]56,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,881.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-02T05:22:13Z
-17,101[.]42[.]49[.]202,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,902.8,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-01T07:40:38Z
-18,64[.]118[.]128[.]131,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,910.3,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-01T00:11:13Z
-19,122[.]51[.]179[.]8,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1000.4,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-28T06:05:17Z
-20,39[.]96[.]78[.]162,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1033.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-26T21:22:53Z
-21,176[.]121[.]51[.]1,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1083.6,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T18:53:10Z
-22,8[.]160[.]179[.]57,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1095.8,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:42:09Z
-23,101[.]42[.]255[.]92,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1095.9,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:36:27Z
-24,156[.]254[.]20[.]47,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1095.9,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:36:27Z
+1,hxxp://1p84l-xp2-5bba-n3y6m-07122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+2,hxxp://2jvmfarjg-hfxual6-jgitatxk-gceelorxpt[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+3,hxxp://2oikm-qky-i816-6dkk2-07122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+4,hxxp://55vbu-mce-djqp-h1lao-06122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+5,hxxp://7fz0a-mm7-91ft-w4i89-06122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+6,hxxp://accounts[.]google[.]analiseja[.]site/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+7,hxxp://axdus-web-wallet[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+8,hxxp://billingcardxfinty[.]weebly[.]com/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+9,hxxp://binance-monitor2[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+10,hxxp://ceropais[.]help/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+11,hxxp://certifying-mastery-86a3[.]s2471-c7b[.]workers[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+12,hxxp://daftloginauth[.]com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypkNW2NRPs1j5MaclW2HZQ7GzuNGuQG,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-09T00:28:42Z
+13,47[.]239[.]109[.]26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,834.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-04T06:25:00Z
+14,157[.]137[.]227[.]61,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,843.4,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T21:06:11Z
+15,68[.]183[.]236[.]229,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,855.5,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T08:57:32Z
+16,8[.]160[.]165[.]56,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,883.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-02T05:22:13Z
+17,101[.]42[.]49[.]202,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,904.8,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-01T07:40:38Z
+18,64[.]118[.]128[.]131,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,912.3,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-01T00:11:13Z
+19,122[.]51[.]179[.]8,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1002.4,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-28T06:05:17Z
+20,39[.]96[.]78[.]162,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1035.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-26T21:22:53Z
+21,176[.]121[.]51[.]1,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1085.6,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T18:53:10Z
+22,8[.]160[.]179[.]57,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1097.8,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:42:09Z
+23,101[.]42[.]255[.]92,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1097.9,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:36:27Z
+24,156[.]254[.]20[.]47,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1097.9,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:36:27Z

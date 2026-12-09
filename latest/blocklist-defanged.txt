@@ -6,27 +6,27 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-08 22:28 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-09 00:28 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-08
+# 2026-12-09
 
-hxxp://0wulj-s0r-zpdt-qcxg2-08-10-2026-hh[.]pages[.]dev/
-hxxp://1141708-lqyraftudatk-oxzbmwkjxuwp-228709917-902530230586[.]pages[.]dev/
-hxxp://1ltsc-tqk-2via-rolvl-06122026-aa[.]pages[.]dev/
-hxxp://3385100820-227184600-icgasrf-mkuzy4lb[.]pages[.]dev/
-hxxp://3725511807-bq3uhfxyd-gqqbjcj-tsovwzhp[.]pages[.]dev/
-hxxp://38wxm-hqq-hg12-803io-07122026-aa[.]pages[.]dev/
-hxxp://3fwft-s8x-1fof-onjc2-07122026-aa[.]pages[.]dev/
-hxxp://4n1sj-hal-bkpf-ntnvv-06122026-aa[.]pages[.]dev/
-hxxp://559891718-fijcnnpxn-7b22arn-27176193[.]pages[.]dev/
-hxxp://628-iiwye-dta9-6nj5l-59r7ws[.]pages[.]dev/
-hxxp://722799882993-2970902596-vyghcgbx-hxykrump[.]pages[.]dev/
-hxxp://8703015402-v23ps7b-8070491640-xhuowkv[.]pages[.]dev/
+hxxp://1p84l-xp2-5bba-n3y6m-07122026-aa[.]pages[.]dev/
+hxxp://2jvmfarjg-hfxual6-jgitatxk-gceelorxpt[.]pages[.]dev/
+hxxp://2oikm-qky-i816-6dkk2-07122026-aa[.]pages[.]dev/
+hxxp://55vbu-mce-djqp-h1lao-06122026-aa[.]pages[.]dev/
+hxxp://7fz0a-mm7-91ft-w4i89-06122026-aa[.]pages[.]dev/
+hxxp://accounts[.]google[.]analiseja[.]site/
+hxxp://axdus-web-wallet[.]pages[.]dev/
+hxxp://billingcardxfinty[.]weebly[.]com/
+hxxp://binance-monitor2[.]pages[.]dev/
+hxxp://ceropais[.]help/
+hxxp://certifying-mastery-86a3[.]s2471-c7b[.]workers[.]dev/
+hxxp://daftloginauth[.]com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypkNW2NRPs1j5MaclW2HZQ7GzuNGuQG
 
 
 # Auto-Fetch-ThreatIntel
