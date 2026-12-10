@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-10 01:27 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-10 09:31 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,7 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-10
 
+45[.]194[.]92[.]12
 hxxp://0ubrx-21t-msbi-91239-10122026-aa[.]pages[.]dev/
 hxxp://1246124-rwgqkjgrli-mpkbtmpmxt-6252997[.]pages[.]dev/
 hxxp://19y8w-fia-2327-rbaba-10122026-aa[.]pages[.]dev/
@@ -84,7 +85,6 @@ hxxp://amazon-section-opal[.]vercel[.]app/
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-10-24
 
-101[.]42[.]255[.]92
 176[.]121[.]51[.]1
 8[.]160[.]179[.]57
 

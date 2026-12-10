@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-10 01:27 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-10 09:31 UTC. 24 IOCs (ip: 12, url: 12); 1 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://0ubrx-21t-msbi-91239-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://1246124-rwgqkjgrli-mpkbtmpmxt-6252997[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://19y8w-fia-2327-rbaba-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://1dyl1-jr3-k54q-zz3op-08122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://54hyt-cux-6y2g-rnegz-08122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://5hblf-jd6-lklp-yyl6a-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://7017o-qtq-csv7-a8mil-08122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://85zfz-cld-g9yb-1f91h-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://91hzw-xbh-nudt-nqnbj-09122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://a6d79-ktu-0uop-ddiql-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://agbolumo[.]pages[.]dev/acc/membercenter[.]made-in-chi` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://amazon-section-opal[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `149[.]245[.]193[.]114` | ip | Cobaltstrike | 60 | medium | T1071, T1105 |
-| 14 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `149[.]245[.]193[.]114` | ip | Cobaltstrike | 60 | medium | T1071, T1105 |
+| 2 | `45[.]194[.]92[.]12` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 3 | `hxxp://0ubrx-21t-msbi-91239-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://1246124-rwgqkjgrli-mpkbtmpmxt-6252997[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://19y8w-fia-2327-rbaba-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://1dyl1-jr3-k54q-zz3op-08122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://54hyt-cux-6y2g-rnegz-08122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://5hblf-jd6-lklp-yyl6a-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://7017o-qtq-csv7-a8mil-08122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://85zfz-cld-g9yb-1f91h-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://91hzw-xbh-nudt-nqnbj-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://a6d79-ktu-0uop-ddiql-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `hxxp://agbolumo[.]pages[.]dev/acc/membercenter[.]made-in-chi` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 14 | `hxxp://amazon-section-opal[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 15 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
