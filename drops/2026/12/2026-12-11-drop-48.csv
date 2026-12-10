@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://059wh-tom-3ujz-rmqjv-10122026-aa.pages.dev/,hxxp://059wh-tom-3ujz-rmqjv-10122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://0yv4f-n58-tpgl-1czye-10122026-aa.pages.dev/,hxxp://0yv4f-n58-tpgl-1czye-10122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://113b8-n1p-kkiy-lzknv-07122026-aa.pages.dev/,hxxp://113b8-n1p-kkiy-lzknv-07122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://1hgok-apk-kvn6-1f3ea-07122026-aa.pages.dev/,hxxp://1hgok-apk-kvn6-1f3ea-07122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://1k2lk-rcr-zxh7-renju-10122026-aa.pages.dev/,hxxp://1k2lk-rcr-zxh7-renju-10122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://3paym-g4n-9dp5-6lpyn-10122026-aa.pages.dev/,hxxp://3paym-g4n-9dp5-6lpyn-10122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://49we4-udt-kfpp-05qjy-08122026-aa.pages.dev/,hxxp://49we4-udt-kfpp-05qjy-08122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://9mp4e-slq-fzr3-as3qs-10122026-aa.pages.dev/,hxxp://9mp4e-slq-fzr3-as3qs-10122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://a2fg4-10.sarinajefferyunc408s3s3.workers.dev/,hxxp://a2fg4-10[.]sarinajefferyunc408s3s3[.]workers[.]dev/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://admin5.business-partner-page.com/,hxxp://admin5[.]business-partner-page[.]com/,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://adobe45-document-folder455.blogspot.com/p/adobe-document-view.html,hxxp://adobe45-document-folder455[.]blogspot[.]com/p/adobe-document-view[.]html,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+http://adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com/pdfstemailnick.html,hxxp://adobevariesfilepreviewfromteam[.]s3[.]us-central-1[.]ionoscloud[.]com/pdfstemailnick[.]html,url,phishing,54,2026-12-10T14:23Z,phishing;url;T1566.002;T1056.003,2026-12-10T14:21:54Z
+149.245.193.114,149[.]245[.]193[.]114,ip,Cobalt Strike,54,2026-12-09T16:05Z,cobalt-strike;ip;T1071;T1105,2026-12-09T16:08:08Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:23Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:05Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:59Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:23Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+101.42.49.202,101[.]42[.]49[.]202,ip,Cobalt Strike,54,2026-11-01T07:41Z,cobalt-strike;ip;T1071;T1105,2026-11-01T07:40:38Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:11Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:05Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+1.14.181.139,1[.]14[.]181[.]139,ip,Cobalt Strike,54,2026-10-27T21:41Z,cobalt-strike;ip;T1071;T1105,2026-10-27T21:39:41Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:23Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:53Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
+8.160.179.57,8[.]160[.]179[.]57,ip,Cobalt Strike,54,2026-10-24T06:41Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:42:09Z
