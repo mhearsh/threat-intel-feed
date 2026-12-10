@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-10 14:21 UTC   Count: 685   Expiry: 30 days               #
+#  Updated: 2026-12-10 21:29 UTC   Count: 685   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
