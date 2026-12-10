@@ -6,9 +6,16 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-09 23:23 UTC   Count: 78   Expiry: 30 days                #
+#  Updated: 2026-12-10 01:27 UTC   Count: 79   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-10
+
+agbolumo.pages.dev/acc/membercenter.made-in-china.com
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

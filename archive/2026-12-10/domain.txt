@@ -1,0 +1,810 @@
+###############################################################################
+#                                                                             #
+#                        MALICIOUS DOMAINS & FQDN FEED                        #
+#             C2, Malware and Phishing Domains (threat-intel-feed)            #
+#                                                                             #
+#  Purpose: IOC - Malicious domain collection (score >= 50)                   #
+#  Format:  one FQDN per line, not defanged; '#' = comment                    #
+#  Usage:   DNS filtering, web proxy, firewall EDL                            #
+#  Updated: 2026-12-10 01:27 UTC   Count: 606   Expiry: 30 days               #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-10
+
+0ubrx-21t-msbi-91239-10122026-aa.pages.dev
+1246124-rwgqkjgrli-mpkbtmpmxt-6252997.pages.dev
+19y8w-fia-2327-rbaba-10122026-aa.pages.dev
+1dyl1-jr3-k54q-zz3op-08122026-aa.pages.dev
+54hyt-cux-6y2g-rnegz-08122026-aa.pages.dev
+5hblf-jd6-lklp-yyl6a-10122026-aa.pages.dev
+7017o-qtq-csv7-a8mil-08122026-aa.pages.dev
+85zfz-cld-g9yb-1f91h-10122026-aa.pages.dev
+91hzw-xbh-nudt-nqnbj-09122026-aa.pages.dev
+a6d79-ktu-0uop-ddiql-10122026-aa.pages.dev
+amazon-section-opal.vercel.app
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-09
+
+05056-xti-9vfm-2onmy-02122026-aa.pages.dev
+0blr7-d45-sbah-cdulh-07122026-aa.pages.dev
+0c9ii-0lc-no5l-jcky8-02122026-aa.pages.dev
+1p84l-xp2-5bba-n3y6m-07122026-aa.pages.dev
+1sgff-j19-29bu-9cmob-08122026-aa.pages.dev
+2jvmfarjg-hfxual6-jgitatxk-gceelorxpt.pages.dev
+2oikm-qky-i816-6dkk2-07122026-aa.pages.dev
+3yrxy-h6r-mz8a-40n57-08122026-aa.pages.dev
+488872391-8wq8y9e8069w-htgraci2i-plcnrdkzpr.pages.dev
+4lkni-6i2-y0fw-cls3n-08122026-aa.pages.dev
+52lbn-ng4-ua23-8l17f-08122026-aa.pages.dev
+55vbu-mce-djqp-h1lao-06122026-aa.pages.dev
+59c50-3bd-wdbd-sda6e-07122026-aa.pages.dev
+6435j-wsc-si2q-yecqe-02122026-aa.pages.dev
+6r260-kaj-v6mg-9f923-06122026-aa.pages.dev
+7fz0a-mm7-91ft-w4i89-06122026-aa.pages.dev
+accounts.google.analiseja.site
+axdus-web-wallet.pages.dev
+billingcardxfinty.weebly.com
+binance-monitor2.pages.dev
+ceropais.help
+certifying-mastery-86a3.s2471-c7b.workers.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-08
+
+0wulj-s0r-zpdt-qcxg2-08-10-2026-hh.pages.dev
+1141708-lqyraftudatk-oxzbmwkjxuwp-228709917-902530230586.pages.dev
+1ltsc-tqk-2via-rolvl-06122026-aa.pages.dev
+3385100820-227184600-icgasrf-mkuzy4lb.pages.dev
+3725511807-bq3uhfxyd-gqqbjcj-tsovwzhp.pages.dev
+38wxm-hqq-hg12-803io-07122026-aa.pages.dev
+3fwft-s8x-1fof-onjc2-07122026-aa.pages.dev
+4n1sj-hal-bkpf-ntnvv-06122026-aa.pages.dev
+559891718-fijcnnpxn-7b22arn-27176193.pages.dev
+55fzvvdd22.netlify.app
+628-iiwye-dta9-6nj5l-59r7ws.pages.dev
+6k0yc-fyb-knmm-m4mb2-22-11-2026-aa.pages.dev
+722799882993-2970902596-vyghcgbx-hxykrump.pages.dev
+8703015402-v23ps7b-8070491640-xhuowkv.pages.dev
+abt3ert-13.burdetteskylar557onj2.workers.dev
+airbnb-clone-nar2.vercel.app
+aj9af-8kd-uzri-xtsx3-08122026-aa.pages.dev
+aq1yk-4bfrut-k64px-u0pz3.pages.dev
+astraeus-aevum-a3ed.s2485054.workers.dev
+astraeus-legacy-8ed7.s2485054.workers.dev
+boa-olive.vercel.app
+booking-service.fr
+check-poins-8.daphneyemmaed9359zmd1.workers.dev
+checkpoins-13.arliekhalid81l924uad1.workers.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-07
+
+2023-charter-communications-all-rights-reserved.square.site
+5petl-y6j-ulec-yhl6b-05122026-hh.pages.dev
+6jc03-uqi-d9ip-vqfhz-05122026-hh.pages.dev
+7c6bo-cvc6u-ald8u-jg57ju.pages.dev
+808.top-qwe123-asd456-zxc789.365655.top
+8312211422245222224552245597.biz
+8fejt-g3z-upvt-3ngf2-05122026-aa.pages.dev
+aktifkann-paylater.bvv.my.id
+amazon-clone07.netlify.app
+aske321s.netlify.app
+asterion-legacy-ed8f.s2506085.workers.dev
+berquna-zxt-zanveta-a6x9hk74.pages.dev
+brelvask-bizz-skandul-tromvex.pages.dev
+bridge-trezo-cdnn.onrender.com
+burzelo-mpt-namqeri-v6x5pa39.pages.dev
+byu3i-4xq-oja0-f3ynu-05122026-hh.pages.dev
+coinbase-109015.square.site
+coinbase-btc-15m-demo.pages.dev
+digital-leger-login.pages.dev
+en-bridge-trezo-cdn.onrender.com
+facebook-login-facebook.blogspot.com
+fmzoe-k0g-r9am-9ndfz-12-10-2026-hh.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-06
+
+0x9bc-djc-3plm-6ayiu-05122026-hh.pages.dev
+2h2lw-jgz-gd6r-cj1nt-22-09-2026-hh.pages.dev
+3dswv-d7c-6hqs-nwj15-01122026-hh.pages.dev
+43acr-eo8-o89t-gk9pz-05122026-aa.pages.dev
+5i53b-kfi-hgvl-pj5hi-22-09-2026-hh.pages.dev
+5l5on-r5o-9izm-sqcbw-01122026-hh.pages.dev
+5tn75-epk-af9g-46t62-05122026-hh.pages.dev
+99n-oc7l-lwnj5u-ag72-7ndf6b.pages.dev
+9edvi-ngm-qmp1-rgi37-05122026-hh.pages.dev
+aaa-105662.square.site
+adfccc.blogspot.com
+aged-bush-8daf.eeoaeibsjrrgs4220.workers.dev
+ahga4-1o7-j3tq-5h5jv-01122026-aa.pages.dev
+ar3it-20.alanachampagne614336gw2bt4xa.workers.dev
+att-101447-104689.square.site
+att-106856-109469.square.site
+attmailerupdate-108544.square.site
+auth-io-netcoins-netcoins.square.site
+ayz97-bfy-hqmf-f9flm-21-11-2026-aa.pages.dev
+bet365-giochi.it
+bet365bonus.it
+bofn-105761.square.site
+bytrade.finance
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-05
+
+02og9-m26-vocq-ga4qa-03122026-aa.pages.dev
+123dsa23df.netlify.app
+143054351787-te8u89fyu8-46976330302-97im76ho-n6d74oqm1.pages.dev
+176160338524-72ko8qg18pqd-u8kf9p2-752947748.pages.dev
+1ywik-7lm-zlv1-8lain-02122026-aa.pages.dev
+2295979.cc
+29324956909-znmxojqvzpfp-r5a6on5x06i-1yubb83uw7.pages.dev
+2bgph-g9x-aulx-dkska-02122026-aa.pages.dev
+2lp6t-0zo-9j28-d7j2u-04122026-hh.pages.dev
+2mb7l-die-brsn-ou5tw-01122026-aa.pages.dev
+2s5cl-v8m-4y7a-kdpyx-05122026-aa.pages.dev
+3888y-use-92zd-9f5vd-20-11-2026-aa.pages.dev
+3uaic-tz6-chcv-buzvf-22-11-2026-aa.pages.dev
+3zmkp-srl-lhet-37xg1-05122026-aa.pages.dev
+4f8mi-wkf-7qtr-yww4o-02122026-aa.pages.dev
+4kgh4y3eux3f-542945288503-5xov7gap-7h9h6rx4u.pages.dev
+4p5jv-kut-ytf6-ds3ne-18-11-2026-aa.pages.dev
+5ydfz-qja-y0hh-1xohk-24-11-2026-aa.pages.dev
+64xxw-wtf-3pth-eu79d-20-11-2026-aa.pages.dev
+666948440372-4fpw63eob-nbjv0d4b-fx67re83gb.pages.dev
+6fu2g-2mek3-n5f3-p6y-ojwj55.pages.dev
+6ksfs-bmd-5e36-9bncm-05122026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-04
+
+0su86-bho-oud3-nid3j-02122026-aa.pages.dev
+0xm24-a1u-7srg-5evly-02-10-2026-hh.pages.dev
+148161763-80857667629-adeg4rpm0z-554200154.pages.dev
+1577668364-jmhdtqoxn-775894855-745223910016-odrnohbcxwo.pages.dev
+1am1k2amaa.pages.dev
+24ga4-mkb-edjn-vwa7z-27-09-2026-hh.pages.dev
+261yt-811-wnrh-s0o26-02122026-aa.pages.dev
+2704853.cc
+3elf6-fca-cbxe-ddh6u-07-09-2026-hh.pages.dev
+5610538-10501898-p582f9yv-m075n26-9etaur4lh4z8.pages.dev
+5616917-elr6c846t6ox-669192781-h62kf3j-41doj4sxysn4.pages.dev
+6z32z-not-raax-zkzh5-21-11-2026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-03
+
+02fcw-9ws-qzkz-e3nea-02122026-aa.pages.dev
+06edr-jro-v3uf-f6ur0-02122026-aa.pages.dev
+088460590510-ctf7932-qjyiuuhnozu-kvx7extyxse134g.pages.dev
+1x9do-1d4-xfwf-trnr2-02122026-aa.pages.dev
+2zc0h-57v-f8r4-63tno-01122026-aa.pages.dev
+46lk4-ok2-olt5-u58j4-02122026-aa.pages.dev
+4x007-vdw-bmzm-2t52z-02122026-aa.pages.dev
+58y3k-b4m-9ayw-cvwi7-02122026-aa.pages.dev
+5c3r2-1l5-33ei-n5dca-02122026-aa.pages.dev
+675nc-nay-zr2d-3cbaw-02122026-aa.pages.dev
+6p76f-cl0-sbku-8k07s-01122026-aa.pages.dev
+7312211422245222224552245593.xyz
+737fi-opt-qsbq-aay7r-01122026-hh.pages.dev
+7h43r-5sh-xhn9-b7ru9-02122026-aa.pages.dev
+8f2jh-pmg-zu8e-apb8n-02122026-aa.pages.dev
+8rzni-z13-def8-tpj4x-02122026-aa.pages.dev
+9cv3c-txi-xttp-djx05-01122026-hh.pages.dev
+aekfo-job-oxqi-nipxx-02122026-hh.pages.dev
+badgefreegethereapply.surge.sh
+binance-register.blogspot.com
+bralxaventhorius-morquazendrium-zunplavexolium-qeldrath.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-02
+
+05jas-j9h-llh8-8s55o-20-11-2026-aa.pages.dev
+2167t-57y-q0mo-cy98i-18-11-2026-aa.pages.dev
+262y8-b0d-3bd8-vm6br-20-11-2026-aa.pages.dev
+27ab-4c29-5133-c0inbase-list.pages.dev
+2808k-k59-ii88-nft7v-12-10-2026-hh.pages.dev
+2q3ou-oka-kqsk-ybuyi-20-11-2026-aa.pages.dev
+3j0dx4d4-97378678-hcashcf-mkqatefcp.pages.dev
+3vjpe-1pr-imm0-jxnxy-18-11-2026-aa.pages.dev
+46519321054-4s7qbln85i-ffv8zd7j-inmtuogquxmo.pages.dev
+4d6hg-rk2-jh8m-ons4q-01122026-hh.pages.dev
+4k9bn-oxy-tc63-j53sq-01122026-aa.pages.dev
+4kqrpb-pomg57-7ag-zdj-g83.pages.dev
+4sset-ydi-inxw-1lrkb-01122026-aa.pages.dev
+54983472-uziieiu2-vaddnnhptge-obefgdecsxn-wbhimsv.pages.dev
+5l0bt-s8v-2umj-x1jlb-01122026-hh.pages.dev
+5nyvp-9os-o32u-ga03c-26-09-2026-hh.pages.dev
+5rn3f-9ew-2n2f-ftcwg-01122026-aa.pages.dev
+6z3jn-iyo-msfj-w381j-10-10-2026-aa.pages.dev
+78fd-67ae-colnbase-listings.pages.dev
+8qi2m-75r-8k1n-3807h-01122026-aa.pages.dev
+8ulgg-1lx-mact-ftvfy-01122026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-01
+
+00f2v-fss-wkvu-4557k-01122026-aa.pages.dev
+01tpm-lsv-i0et-r2vt1-21-11-2026-aa.pages.dev
+11gw4-72y-sfi8-170r7-21-11-2026-aa.pages.dev
+138-124-62-174.sslip.io
+1fi07-a4c-67gc-5185l-23-11-2026-aa.pages.dev
+1vhgk-lag-olsp-eztva-21-11-2026-aa.pages.dev
+2suf5-li7-qed0-uhiea-22-11-2026-aa.pages.dev
+31ncv-mfg-fkz2-38w0b-14-09-2026-hh.pages.dev
+3mlzl-nxe-x8ka-wecht-21-11-2026-aa.pages.dev
+3s21a-aqt-pxpv-rbtt5-12-10-2026-hh.pages.dev
+40hvg-fw6-uny9-hff13-26-09-2026-aa.pages.dev
+4106m-12i-dapv-crzf0-23-11-2026-aa.pages.dev
+4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh.pages.dev
+508bd-yq6-8n85-v7n1t-12-10-2026-hh.pages.dev
+5un9b-u1q-56sf-xn9l5-12-10-2026-hh.pages.dev
+6dor6-wa0-9mwh-uwhy5-21-11-2026-aa.pages.dev
+7whi5-r7j-1fb2-f1tko-23-11-2026-aa.pages.dev
+9jicq-thx-nb4k-qq5xt-12-10-2026-hh.pages.dev
+adobe-booking-documents.strictly-by-invitation.workers.dev
+avafj-57w-huqy-h8cts-28-09-2026-hh.pages.dev
+burfazi-mpt-qelvuro-p8d5ka91.pages.dev
+burzelo-mpt-fanquri-p6d9ka834.pages.dev
+bzkdjgz0w1iv-125460890570-ofc6dcsx20-xdmmapvetz-86724973.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-30
+
+01ff3-tpn-9ch9-2v6vc-23-11-2026-aa.pages.dev
+225q-ns24g-t2ns-60rom-kxmx83.pages.dev
+37q28w-ca2oh-3yjrqn-daxl.pages.dev
+515zq-pke-mazj-ifkke-16-11-2026-aa.pages.dev
+5veya-zg6-bavw-ei20y-16-11-2026-aa.pages.dev
+61ik-t3fxm-demb3-187o-bkck.pages.dev
+9h0c-w1ri-nqm5me-qma-npcct.pages.dev
+a-clone.netlify.app
+amazone-clone-by-lalit.netlify.app
+ameha-amazon-clone.netlify.app
+american-luxury.vercel.app
+app-suit-trezer.pages.dev
+app-suit-trrzor.pages.dev
+att-1079.weeblysite.com
+bjsc2-2qy-bu5x-5e7vw-22-11-2026-aa.pages.dev
+connect-104741.square.site
+e10fq-wlx-38zb-8jj6q-16-11-2026-aa.pages.dev
+e9tli-yl0-vstw-40nv0-23-11-2026-aa.pages.dev
+gotkgo.l.cd
+ksm0o-ixd-sfkn-xlbta-26-09-2026-hh.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-29
+
+12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-662061.pages.dev
+13n6e-ihp-8ewf-quiys-06-10-2026-hh.pages.dev
+1weu0-o1c-xztw-kjuxp-06-10-2026-hh.pages.dev
+2gp8e-lr0-10d2-gr5hf-20-09-2026-hh.pages.dev
+2vsed-p6z-xf0k-qokok-06-10-2026-hh.pages.dev
+356388405719-psxvpdwgo-phnbyixmao-761841372.pages.dev
+3nmfx-5p9-p4xz-k2t30-06-10-2026-aa.pages.dev
+41470670517-lnhtddqcqpi-2484411833-bu8acecesqs.pages.dev
+4d7t7-m4v-wrht-5k5f3-09-10-2026-hh.pages.dev
+4s3se-ldb-3y07-igtrt-20-11-2026-aa.pages.dev
+50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde.pages.dev
+5321w-2su-dy9h-20hht-17-11-2026-aa.pages.dev
+5klec-mcw-vir7-ntlit-13-11-2026-aa.pages.dev
+6ky11-qsm-iohe-4ubti-13-11-2026-aa.pages.dev
+8n1si-64m-qeyp-8b7l5-26-09-2026-aa.pages.dev
+9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q.pages.dev
+account-pxo4.vercel.app
+afd-mujin-prod-f5f0cwamevcwdycy.a03.azurefd.net
+bet-365-world.com
+blue-checkmark.pages.dev
+blue-tick-center.pages.dev
+bradesco.especialistajuridico.digital
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-28
+
+0lrb8-aj7-rjp5-d3t08-04-10-2026-aa.pages.dev
+0qfr4-j0z-korr-mcql0-05-10-2026-hh.pages.dev
+1-b0q.pages.dev
+1l523-ktu-nwao-6u75c-08-11-2026-aa.pages.dev
+1xe7x-92n-fl89-0w1l1-06-11-2026-aa.pages.dev
+37imz-5q3-gl6e-p1zk9-06-11-2026-aa.pages.dev
+394tl-30p-kwdg-f6v4w-05-11-2026-aa.pages.dev
+3g8sz-yd4-6zy9-k4ji3-06-11-2026-aa.pages.dev
+5fbd3-4pl-ih6s-05yzn-20-10-2026-aa.pages.dev
+6jidk-zzt-6z15-mn1z4-04-10-2026-hh.pages.dev
+6jyzm-kwz-ja07-ri59y-10-10-2026-aa.pages.dev
+6ybma-noj-5ome-06mjb-05-10-2026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-27
+
+07pz6-ob0-xau1-a6oyv-07-09-2026-hh.pages.dev
+0a5d9-mrc-4aqy-7fp5y-04-10-2026-hh.pages.dev
+0gcfj-7nf-sad8-rz9xk-01-11-2026-aa.pages.dev
+0jxz6-z7h-y3yu-wtobu-07-10-2026-hh.pages.dev
+1f7yy-a3x-0y8c-5mz6r-10-10-2026-aa.pages.dev
+1wgen-785-kgmd-oh9ec-01-11-2026-aa.pages.dev
+2276292.cc
+2511fr1-yqxjldow.4everland.app
+28g1n-ja9-hzk8-bwdms-07-10-2026-aa.pages.dev
+2svrt-tfy-zhe0-q32yi-10-10-2026-aa.pages.dev
+2xvmf-gb9-utog-399n7-13-10-2026-aa.pages.dev
+34igj-a4b-rxoj-p4svb-03-10-2026-aa.pages.dev
+34ojz6hsjgot-2ohps8sne8q9-j8jkv3ozelz-4281951111-743657184.pages.dev
+37185029-p4x8m2-q6v1.pages.dev
+37u8a-nce-ivke-903am-07-09-2026-hh.pages.dev
+40kwpy50m7gw-j5rmezlzs91-kzewjr63jwjo-tbdkuazmfbed.pages.dev
+4jhjw-blg-brmx-x1owc-04-10-2026-hh.pages.dev
+532og-w63-rkc8-ea8h5-03-10-2026-aa.pages.dev
+5anpe-r8h-dd9n-vkb0f-07-09-2026-hh.pages.dev
+5xr3ctbkxlul-ibcajasgaegf-i7c93pbl7wz-wdafhhmveon.pages.dev
+63tvo-dyg-7bbv-ip3sq-03-10-2026-hh.pages.dev
+66rrx-qmn-wm3n-0nlqq-04-10-2026-hh.pages.dev
+68gg5-a8x-otnx-j208i-10-10-2026-aa.pages.dev
+6aifw-z2g-cz0k-9un48-11-10-2026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-26
+
+02bec-f7d-c5vz-ggv0c-27-09-2026-hh.pages.dev
+0m0rw-h0t-s3jh-twlfj-02-10-2026-hh.pages.dev
+112acil112acil112acil.duckdns.org
+1kotr-dpk-w37g-m5q15-07-10-2026-aa.pages.dev
+2017-facebook.blogspot.com
+20o0u-wdk-56sw-cw8bw-04-10-2026-hh.pages.dev
+4cy5f-9gs-rjx7-rrrpp-01-11-2026-aa.pages.dev
+5mkgl-zh4-skew-hphfl-01-11-2026-aa.pages.dev
+709r5-nk6-te8k-w8kx7-01-11-2026-aa.pages.dev
+7v6wl-584-9n96-1i02j-03-10-2026-hh.pages.dev
+7zs3ar-q00t7yicc-intelligence-agentic-models.vercel.app
+8iwkh-9zh-gifa-8ttzr-01-11-2026-aa.pages.dev
+8wvoj-dt4-av45-krx9n-27-09-2026-hh.pages.dev
+8xv5s-ft5-cyou-g77aw-27-09-2026-hh.pages.dev
+96ptl-7ca-vgjo-4cf1s-07-10-2026-aa.pages.dev
+99bug-39w-r1t9-kgh66-08-10-2026-aa.pages.dev
+9tvyd-wgn-0sax-uky6z-28-09-2026-hh.pages.dev
+adylz-8zy-sx86-9gbt1-01-11-2026-aa.pages.dev
+atth8-nkq-auj6-1ueu6-27-09-2026-hh.pages.dev
+bdajm-uc4-w950-7a5r8-28-09-2026-hh.pages.dev
+beta-instagram.vercel.app
+binance-promo-code.vercel.app
+binance-red-packet.vercel.app
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-25
+
+064u2-60t-d0r4-83o5x-27-09-2026-hh.pages.dev
+0ukva-6do-bc6e-qggn9-02-10-2026-aa.pages.dev
+1wvim-wmi-ziva-0ecxv-03-10-2026-aa.pages.dev
+2m8zk-n0fh8-khyz8k-0m40-0jw.pages.dev
+56ymk-3no-1dp8-91466-27-09-2026-hh.pages.dev
+5nc7o-4ss-b2ls-698st-26-09-2026-hh.pages.dev
+5uapn-t02-6p31-mi5b2-03-10-2026-aa.pages.dev
+5vylu-4cr-zaoe-50tlm-26-09-2026-hh.pages.dev
+6tcsn-lqt-w956-j8m1x-27-09-2026-hh.pages.dev
+7qxsg-2d5-1dc0-evsdb-29-09-2026-aa.pages.dev
+8yxgf-8mr-9akg-i0ytc-02-10-2026-aa.pages.dev
+9uov5-fxh-i2ir-4hd68-02-10-2026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-24
+
+0yrlm-px5-b12s-tpgya-20-10-2026-aa.pages.dev
+1eq37-bsq-fpw7-6pici-29-09-2026-aa.pages.dev
+2248515.cc
+226kx-7n7-laha-1ipef-24-09-2026-hh.pages.dev
+2bced-bp8-c8uw-31hb4-27-10-2026-aa.pages.dev
+2u19d-hhl-bmem-2gl0a-30-09-2026-aa.pages.dev
+3ujv9-c55-efgd-jlhzc-25-10-2026-aa.pages.dev
+404266228-magcrhfm17-dcgwpbmpdrmp-xvxhdusviha.pages.dev
+487q4-18k-vtwo-uv49r-25-10-2026-aa.pages.dev
+58u2n-mnw-nd0y-d4ph0-16-10-2026-aa.pages.dev
+69c5r-2ka-vkd9-wvyae-30-09-2026-aa.pages.dev
+7bz5f-g8m-64td-qbcbx-19-10-2026-aa.pages.dev
+7ydox-3vv-i7u9-vuwxq-30-09-2026-aa.pages.dev
+82pri-qu2-dqx3-2fhm0-27-10-2026-aa.pages.dev
+8gtts-5rq-sfbu-9vtjn-18-10-2026-aa.pages.dev
+8r49s-94w-2s0p-yxxiz-30-09-2026-aa.pages.dev
+9290g-8xk-02az-ms4mv-24-10-2026-aa.pages.dev
+98j5o-emx-2676-lp5g4-30-09-2026-aa.pages.dev
+9o838-u7p-jrkd-4970f-26-10-2026-aa.pages.dev
+adozec.pages.dev
+agjl5-pnv-axfq-sy4ao-26-10-2026-aa.pages.dev
+ainuq-t60-cnpz-mtqoa-16-10-2026-aa.pages.dev
+aktiffkan-paylatterz.jmm.my.id
+att-103444-106506.square.site
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-23
+
+0ejrv-yqs-930t-qsltm-26-10-2026-aa.pages.dev
+17452.pokp.infinityfree.io
+1q7tx-f9e-bzao-dc9pa-20-10-2026-aa.pages.dev
+22u7h-8nz-ngui-jhffc-20-10-2026-aa.pages.dev
+2quzh-lp6-9xbs-vlp0i-22-10-2026-aa.pages.dev
+35d6-65l0y-qhg-i1cn-kdki5.pages.dev
+3gyiz-ynd-4not-nufs8-20-10-2026-aa.pages.dev
+42rui-cfg-9kwl-m7uv7-21-10-2026-aa.pages.dev
+4tkxe-p9u-ej84-r59p7-23-09-2026-hh.pages.dev
+6c0rk-dfj-su1h-v0ac4-23-10-2026-aa.pages.dev
+6ew-sy7cl-xfj-lmjt-8elp-dlxaj9.pages.dev
+6n7r8-aff-thk8-0ov2b-26-10-2026-aa.pages.dev
+6rb6n-a8o-37b5-1gazi-20-10-2026-aa.pages.dev
+6u68z-kb8-zm0c-6j731-23-09-2026-hh.pages.dev
+6wocc-m8b-azdv-pc80b-26-10-2026-aa.pages.dev
+7ou21-urb-cwe1-ief0u-23-10-2026-aa.pages.dev
+87l1v-ogu-tblk-ssx1v-23-10-2026-aa.pages.dev
+88yhj-5gz-a7u1-8gq06-26-10-2026-aa.pages.dev
+9y490-b25-jcnk-8mxuj-25-10-2026-aa.pages.dev
+ab4577.craftum.io
+adorable-dodol-caf89a.netlify.app
+aifaf-ip2-zqte-oe8ld-25-10-2026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-22
+
+0gzqz-5r2-j5hq-7a9ty-14-09-2026-hh.pages.dev
+0t999-ijb-52fd-k4pcx-22-09-2026-hh.pages.dev
+0yoat-jjm-kyi0-lsp0f-23-10-2026-aa.pages.dev
+2s9ow-hdx-hm1g-pzxsc-23-10-2026-aa.pages.dev
+3r2p1e-2v8m1p9a-1p8z2k9m4s-fsgcyyhy.pages.dev
+3u2m8c-qw333a-mbtz1z9p8m2-qwxknnnx.pages.dev
+5o11d-u5g-e3zv-yyci4-23-10-2026-aa.pages.dev
+5y617-2kw-21zt-cuprd-21-10-2026-aa.pages.dev
+6qd9z-tuclp-fjf-zirbaoziuj.pages.dev
+6to59-1h1-7png-cw6ce-22-09-2026-hh.pages.dev
+6y7xu-v9m-sbe9-jbuvu-20-10-2026-aa.pages.dev
+6yc8r-23v-aubn-4gjlq-23-10-2026-aa.pages.dev
+7barl-t62-qdnb-qem8p-21-10-2026-aa.pages.dev
+7u8m1c-qw444agreg-mbtz8z1p2m9-qwxk-2hv.pages.dev
+83x3c-7yk-y30r-r7ui3-22-10-2026-aa.pages.dev
+88ehs.tenantid472384782.sbs
+8orv3-r4p-ybg3-x4ism-21-10-2026-aa.pages.dev
+8u1m2c-qw888a-2z1k8p9m4s-qwxknnnx-bdv.pages.dev
+8yu8x-l85-2gffv-o6yvok-poo.pages.dev
+9zow-smvs1-wju157v9-10057qd75-x6vdx.pages.dev
+accounts-google.wallet-veriffy.com
+app-kleinanzeigen.de
+arq8be.eventzones.de
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-21
+
+076737-ho6-rcynb8m-3923395484-7680-jnsrivqcs.pages.dev
+19263840-xm7q2v-8n5p.pages.dev
+1x7m4q9-k2v8n5p-0z6d3.pages.dev
+25sps-pqj-3bej-a2trj-24-09-2026-aa.pages.dev
+2856164.cc
+2gbbm-6fl-g0u9-hdym9-24-09-2026-aa.pages.dev
+4558-04974618-4z6ftqydd-328552-q97wa9v.pages.dev
+4blejf-kyy3oo-u57-jihx-rykr3c.pages.dev
+4km28-dd8-xt33-1b9f9-22-09-2026-hh.pages.dev
+4n8q1x6-203975-v5m2.pages.dev
+5md9f-wfy-fjjk-c2ko5-24-09-2026-aa.pages.dev
+5u1m2c-qw333a-mbtz8z1p9m2-qwxknnnx.pages.dev
+6l98o-w52-svah-yfybm-22-09-2026-hh.pages.dev
+75r0a-6p2-p5ne-wm36f-22-09-2026-hh.pages.dev
+7s2q8g-qw444c14y-mbtz9m1p8z2-fsgc-bzk.pages.dev
+852619407-qx3m7v-nk5p2z-18.pages.dev
+9w2k6p1-xt84m-360927.pages.dev
+ameribel-100067.square.site
+ar24courrielfr0.netlify.app
+ar24courrielfr2.netlify.app
+ar24courrielfr4.netlify.app
+ar24courrielfr7.netlify.app
+att-mail-com-110087.square.site
+blue-queen-f21d.consumerslpg.workers.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-20
+
+3mank85387sfyrukkuy8yuyfygfggfgfg3mank85387sfyrukkuy8yuyfygfgg.weeblysite.com
+4m9p2x7-v1k6q8n-3z5w0d.pages.dev
+5webn-345-vy0h-akjdo-21-09-2026-aa.pages.dev
+64m9agt-u9ovdhr2-v67dgnr-gvfn.pages.dev
+66369c10822f9440f21cb1fb--resplendent-narwhal-26e58c.netlify.app
+6kclu-1ms-58s5-wfl7f-23-09-2026-aa.pages.dev
+852407196-qx8m3v-nk5p2z-41.pages.dev
+8q5m2x7-v1n9k4p-36280715-z6.pages.dev
+8tsn-czphh9-92o9n-teh4oo721-y1na5bw.pages.dev
+8v1n6q3-x5m9k2p-47021865-z4.pages.dev
+995362851-817185189-1065-wea7.pages.dev
+alfabet88-xyz.pages.dev
+astonishing-rolypoly-1e06a3.netlify.app
+bervani-gld-felquza-p9t2fc35.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-19
+
+0528173946-kx9m2q-7v1p.pages.dev
+0a09c-j80-i4cx-mvyql-20-09-2026-aa.pages.dev
+0vsc7-lfu-eek6-hj6ut-20-09-2026-aa.pages.dev
+1282-5288366075-n38-fdo7m-hj0mtzona.pages.dev
+1avpc1-cma00uzf0-intelligence-agentic-models.vercel.app
+1avpc1.vercel.app
+2buw1-8hi-vozo-7dm9k-19-09-2026-hh.pages.dev
+4nycp-gdp-62u1-svf3k-20-09-2026-hh.pages.dev
+7567e759-88a5-18c8-fa0f-docviewer.reynoldsjace5.workers.dev
+7vzk2-m91q4x-6p3d8n0-j5.pages.dev
+7xcgm-nbd-uuce-8wuvc-21-09-2026-hh.pages.dev
+80429175-zq6m3x-k8v1.pages.dev
+82m4hbje33-31835900-wszgg-6b0h6dc-2698536800.pages.dev
+8lwgo-9jea14w9t1-h3z2vy6awv-qvfldbxo-1pb4.pages.dev
+9c2w5n8-x1k7v4m3-q6d0p9.pages.dev
+9sitp-o1o-jvve-hme6j-20-09-2026-hh.pages.dev
+aawbf9-a66yth-q4sy-f30171tvh.pages.dev
+am.jpttt.biz
+appcoinsquare-login.typedream.app
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-18
+
+1lasverify-robux-reward-s.blogspot.com
+5631214.blogspot.com
+5mtvljq8-9zlkytp2-3hwcps71-v4n6w8.pages.dev
+5n0q7x2-m8v1k9p-3z6d4.pages.dev
+5rfy2-afr-kx2j-kvu4m-20-09-2026-hh.pages.dev
+697ib-ri5-s3fc-hecak-20-09-2026-hh.pages.dev
+6p2x9r4-k7m1v8q-3n5z0w.pages.dev
+732890coinbase.com
+8hunt-o1w-rnw2-zht97-11-09-2026-hh.pages.dev
+8to8g-j2i-wg88-8glep-20-09-2026-hh.pages.dev
+8u5m9c-qw177a-mbtz1z9p8m2-qwxknnnx.pages.dev
+90gifterrbloxgroup.blogspot.com
+9h3np-8v4-nefp-8mu3i-20-09-2026-hh.pages.dev
+9hjg3-c4jk98-wfls7x-hppis.pages.dev
+9i322-c6i-ghbg-01u76-20-09-2026-hh.pages.dev
+9pqox-7ry-a8rr-zdz60-20-09-2026-aa.pages.dev
+access-en-ledgercompp.typedream.app
+akw06-9wf-d9qs-ad9is-20-09-2026-hh.pages.dev
+all-music-spotify-vnzx.netlify.app
+bbymm-g18-ivxn-fqd57-16-09-2026-hh.pages.dev
+bptxq9m27-k6w3z8n-5j2d4g-vr71m.pages.dev
+bqzvn731-5m8w2xt-4j7d9g-rp5269.pages.dev
+couriersplease.addliiq.com
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-17
+
+00386.uk
+2345762334.lol
+2elt8-0ra-1dll-2k67q-18-09-2026-aa.pages.dev
+41sid-6rw-8t9f-19xin-19-09-2026-hh.pages.dev
+7r69k-dlx-84aq-77gdy-19-09-2026-hh.pages.dev
+7ris7-e2s-p113-og6er-18-09-2026-hh.pages.dev
+82pdh-cmc-dcj0-s2jks-18-09-2026-hh.pages.dev
+8jv1l-10f-icgs-fiurx-19-09-2026-hh.pages.dev
+8kuwb-uf0-n9ll-x9el9-19-09-2026-hh.pages.dev
+9gb2m-h3b-jvva-ygc1i-19-09-2026-hh.pages.dev
+access-ledgerz.typedream.app
+akbayonets.com
+ananeosi-support.com
+bundleid-metaplex-signtx.pages.dev
+burqelo-mpt-vanzari-t9d5xe31.pages.dev
+bvs7q-8mx-12um-0thwd-18-09-2026-hh.pages.dev
+bxn1f-su8-j3vv-brkuc-19-09-2026-hh.pages.dev
+bznqk84-3w7m2xt-9j5d4g-vr61.pages.dev
+c1729-c8a-5v99-g47i6-18-09-2026-hh.pages.dev
+cms2y-9wh-b8uc-8vmnh-18-09-2026-aa.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-16
+
+14ch2-yda-p8zj-6djl2-17-09-2026-hh.pages.dev
+15aip-xj9-argi-3d4r3-17-09-2026-hh.pages.dev
+3lt-dka5b7-h3ca5l-xrxdw1.pages.dev
+5z3a9-xbc-gwq5-o0txg-14-09-2026-hh.pages.dev
+65btk-0e1-6les-k8epq-18-09-2026-hh.pages.dev
+a60ft-gm0-fpiz-eqm0l-18-09-2026-hh.pages.dev
+adasimbo-apple-id-auto-filler.static.hf.space
+apps-metamask-extensions.apper.so
+availablevoicenote.weebly.com
+bgrfd35khr-mtvlj728-9j1k6g-bgr752-hwcps64vdo-qnkxz91.pages.dev
+bookings-clone-responsive.netlify.app
+bookings-clone1.netlify.app
+boxi8-637-w5od-z5yb4-16-09-2026-hh.pages.dev
+bqzfn83wlo-xm5k9pt-7j2d4g-vr618n.pages.dev
+burquri-mpt-felzavo-h4d8ka72.pages.dev
+ceainpia.click
+dapp.csserver.work
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-15
+
+23eh4-fam-b7ou-x2t93-17-09-2026-hh.pages.dev
+2raum-miete.de
+4ld6n-b8z-fwyh-plpav-16-09-2026-hh.pages.dev
+6khbi-l6s-1bn1-daifm-08-10-2026-aa.pages.dev
+6og55-qcj-qd89-cczqr-17-09-2026-hh.pages.dev
+8v6p3-8xq-6tg6-45o0n-17-09-2026-hh.pages.dev
+9zlx8-uf0-owx0-8at4s-17-09-2026-hh.pages.dev
+all4youherebux.blogspot.com
+auth-ledgrolive-login.typedream.app
+baqwrd.newlogjt.de5.net
+bc35f-jwr-42t2-yc1bu-17-09-2026-hh.pages.dev
+berqavi-mpt-farvuni-r1x9ka76.pages.dev
+bervuni-mpt-felqavo-p4x9me52.pages.dev
+bgrfd95wlo-vkrpz82nhr-6j3k8g-qnk471.pages.dev
+binancelivetrade.blogspot.com
+bt-voiceeee.weebly.com
+burmelo-mpt-qenzuri-t7x4pe96.pages.dev
+couriersplease.addliaz.com
+ef7jm-6k4-h1ws-5mttb-17-09-2026-hh.pages.dev
+fxvfvbbvff.blogspot.com
+gregarious-sopapillas-3d036b.netlify.app
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-14
+
+087472147.weebly.com
+69ac0fa3177d6758be0ace3c--wetransferdownload-file.netlify.app
+9gnhh-t9g-ocdx-m5o63-14-09-2026-hh.pages.dev
+acrobat-adobe-tau.vercel.app
+apps-trust-extensions.apper.so
+auth0webservice.netlify.app
+banpara-app.digital
+bigshopee13.blogspot.com
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-13
+
+07zrd-ix2-ix54-0kdqd-13-09-2026-hh.pages.dev
+2vprbx10000user0nline.blogspot.com
+365.qwe123-asd456-zxc789.365670.top
+3qnkxz8v-7mtvlj2-9hwcps4-zlkyt5.pages.dev
+6ksewo.top
+7dhd6.top
+7qnkxz2v-4mtvlj8-9hwcps3-5zlkyt.pages.dev
+808.top-qwe123-asd456-zxc789.365649.top
+8288an.top
+access-ledger-com.netlify.app
+ai-metamask-restored.netlify.app
+bcfzw1ekqlo-mkgptlos-8o1m2b-bcf83w.pages.dev
+bgrfd32kdo-mtvljfyn-9j1k5d-bgr681-hwcps74xlo.pages.dev
+bgrfd39xnp-qnkxzqwe-2i6j8d-bgr752-mtvlj51wlo-hwcps84.pages.dev
+bgrfd43vzt-zlkytlpw-8i1j5g-bgr618.pages.dev
+bgrfd68qlo-mtvljplx-8i1j6g-bgr254-qnkxz93wdo.pages.dev
+big-sale-11-11.blogspot.com
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-12
+
+05bul-mut-2liu-kz5y7-14-09-2026-hh.pages.dev
+1p9ga-3kq-v46y-lcf89-14-09-2026-hh.pages.dev
+2m29d-6lf-7gqk-56luf-14-09-2026-hh.pages.dev
+2wimhy09.mwyry.com
+365.qwe123-asd456-zxc789.365676.top
+39bx2-mqu-265a-10zw2-11-09-2026-hh.pages.dev
+4n4hr-tb8-2qnk-qo01w-14-09-2026-hh.pages.dev
+6oktsarv.kcppg.com
+7p55p-oko-b9ka-52q6y-14-09-2026-hh.pages.dev
+7phra-s7s-osbq-ve3e6-14-09-2026-hh.pages.dev
+7v6he-1mg-3ecp-lybih-14-09-2026-hh.pages.dev
+808.top-qwe123-asd456-zxc789.yoqceqmcqoosawsu.com
+acesscassh.netlify.app
+actualizacion-live-265--ralic40535.replit.app
+ahmad-netflix-portfolio-ujir.vercel.app
+aplic.lat
+appsdocusign-secured.com
+b1v6xnor.ztbwr.com
+bgrfd32xkp-mtvljplx-5j7k2g-bgr985.pages.dev
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-11
+
+0qhnp-206-5vyk-r7n1i-13-09-2026-hh.pages.dev
+8u5m9c-qw177a-mbtz9m1p8z2-qwxknnnx.pages.dev
+admincheck-youraccount.freepage.cc
+adrenalin.win
+aktifkanpaylater4.cexd.my.id
+areasegura30horas.com
+autogallerypro.com
+b3f4.imtoken.2027web3.xyz
+bgrfd91xkw-qnkxz38pli-6l2j9g-bgr526-mtvlj75nhr-hwcps82.pages.dev
+brentolio.pro
+bscscan-check-usdt-wallet67867.vercel.app
+caventolo.pro
+cendolira.pro
+cloudpeinfo.vercel.app
+coinbasehelpsupport.netlify.app
+docs-trezr-suit.pages.dev
+dravuni-kxt-farveta-a3x9dw68.pages.dev
+finance.petsonpoint.co.uk
+francebnap.vercel.app
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-10
+
+01ol3-oir-zh0r-0sfoa-12-09-2026-hh.pages.dev
+1ubi8-xix-s0fd-1f81u-12-09-2026-hh.pages.dev
+25hahkagn25xx.blogspot.com
+52jwb-yda-u5qz-yotfr-12-09-2026-hh.pages.dev
+5nmt1-3xc-met0-mo9q8-12-09-2026-hh.pages.dev
+7ii0e-orc-xex1-w6gss-12-09-2026-hh.pages.dev
+adobepdf.vercel.app
+aktifkandisinizxzx.warmer.my.id
+amount-to-usdt-4.vercel.app
+amount-to-usdt-aj6b.vercel.app
+arbetsorder.sollander.se
+arfdo-1mu-s419-kr7q5-12-09-2026-hh.pages.dev
+basewalletsupport.vercel.app
+bbyj1-5iz-n1kf-r6g6f-12-09-2026-hh.pages.dev
+bdf88-127sk-qtz15-127wu-8b3c5d-lpr47-127a.pages.dev
+bgrfd19vdo-mtvljqwe-7i2j8g-bgr463-hwcps85xlo.pages.dev
+bgrfd76qlo-zlkyt92nh-7j3k6g-bgr418-mtvlj53xwp.pages.dev
+binancesync.com
+burning-amber-f9ziqnw4-dpiyk019md9i.edgeone.dev
+caiiflaw.cc
+cerralaiso.click
+
+
+# Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-11-01
+
+developer.office365api.com
+

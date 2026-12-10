@@ -1,0 +1,25 @@
+Indicator,Type,Family,Score,Band,Mitre,FirstPublished
+http://0ubrx-21t-msbi-91239-10122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://1246124-rwgqkjgrli-mpkbtmpmxt-6252997.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://19y8w-fia-2327-rbaba-10122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://1dyl1-jr3-k54q-zz3op-08122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://54hyt-cux-6y2g-rnegz-08122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://5hblf-jd6-lklp-yyl6a-10122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://7017o-qtq-csv7-a8mil-08122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://85zfz-cld-g9yb-1f91h-10122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://91hzw-xbh-nudt-nqnbj-09122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://a6d79-ktu-0uop-ddiql-10122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://agbolumo.pages.dev/acc/membercenter.made-in-china.com,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+http://amazon-section-opal.vercel.app/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-10T01:27:18Z
+149.245.193.114,ip,Cobaltstrike,60,medium,"T1071, T1105",2026-12-09T16:08:08Z
+47.239.109.26,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-04T06:25:00Z
+157.137.227.61,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T21:06:11Z
+68.183.236.229,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T08:57:32Z
+8.160.165.56,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-02T05:22:13Z
+101.42.49.202,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-01T07:40:38Z
+64.118.128.131,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-01T00:11:13Z
+122.51.179.8,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-28T06:05:17Z
+39.96.78.162,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-26T21:22:53Z
+176.121.51.1,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T18:53:10Z
+8.160.179.57,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:42:09Z
+101.42.255.92,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:36:27Z
