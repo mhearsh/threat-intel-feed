@@ -1,22 +1,22 @@
 // ============================================================================
 //  THREAT-INTEL-FEED - DAILY TOP IOCs HUNT (Defender XDR / Microsoft Sentinel)
 //  Purpose: hunt the top network IOCs (IPs, domains) over the last 7 days
-//  Updated: 2026-12-11 07:21 UTC   Count: 12   TLP:CLEAR
+//  Updated: 2026-12-11 12:23 UTC   Count: 12   TLP:CLEAR
 //  FirstPublished = date the IOC first entered the feed (newest first)
 // ============================================================================
 let iocs = datatable(Indicator:string, Type:string, Family:string, FirstPublished:datetime) [
-    "141.98.11.94", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "209.99.191.148", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.189", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.208", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.213", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.226", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.233", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.236", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.237", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
-    "77.239.124.243", "ip", "multi-blocklist", datetime(2026-12-11T02:29:31Z),
     "149.245.193.114", "ip", "Cobaltstrike", datetime(2026-12-09T16:08:08Z),
-    "47.239.109.26", "ip", "Cobaltstrike", datetime(2026-11-04T06:25:00Z)
+    "47.239.109.26", "ip", "Cobaltstrike", datetime(2026-11-04T06:25:00Z),
+    "157.137.227.61", "ip", "Cobaltstrike", datetime(2026-11-03T21:06:11Z),
+    "68.183.236.229", "ip", "Cobaltstrike", datetime(2026-11-03T08:57:32Z),
+    "8.160.165.56", "ip", "Cobaltstrike", datetime(2026-11-02T05:22:13Z),
+    "101.42.49.202", "ip", "Cobaltstrike", datetime(2026-11-01T07:40:38Z),
+    "64.118.128.131", "ip", "Cobaltstrike", datetime(2026-11-01T00:11:13Z),
+    "122.51.179.8", "ip", "Cobaltstrike", datetime(2026-10-28T06:05:17Z),
+    "1.14.181.139", "ip", "Cobaltstrike", datetime(2026-10-27T21:39:41Z),
+    "39.96.78.162", "ip", "Cobaltstrike", datetime(2026-10-26T21:22:53Z),
+    "176.121.51.1", "ip", "Cobaltstrike", datetime(2026-10-24T18:53:10Z),
+    "8.160.179.57", "ip", "Cobaltstrike", datetime(2026-10-24T06:42:09Z)
 ];
 let ips = iocs | where Type == "ip" | project Indicator;
 let doms = iocs | where Type == "domain" | project Indicator;

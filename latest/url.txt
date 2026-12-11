@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-11 07:21 UTC   Count: 81   Expiry: 30 days                #
+#  Updated: 2026-12-11 12:23 UTC   Count: 78   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -230,8 +230,5 @@ allegrolokalnie.okazje43241156.shop/oferta/microsoft-xbox-series-x-1tb-35f29630
 # 2026-11-11
 
 braslectra.com.br/bigrfp/01222794306183433.html
-cloud.iat.lat/j/YEYOgp2VcFT5caaPQ34oDvU3BTtTuY22?r=1
-cloud.iat.lat/j/_ESdzEJuMxiQUW1SnwAioosDSp0vrsJI
 companyrewards.net/concluded.php?k=65b9810a915d33bdc8a1289d7dbf3dceb36e875b
-employeecenters.com/concluded.php?k=2cc703c14f9b2454ca84a31e6d4024786d6a15d7
 
