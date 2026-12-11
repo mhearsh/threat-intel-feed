@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-10 23:29 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-11 02:29 UTC. 24 IOCs (url: 12, ip: 12); 22 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://059wh-tom-3ujz-rmqjv-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://0yv4f-n58-tpgl-1czye-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://113b8-n1p-kkiy-lzknv-07122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://1hgok-apk-kvn6-1f3ea-07122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://1k2lk-rcr-zxh7-renju-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://3paym-g4n-9dp5-6lpyn-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://49we4-udt-kfpp-05qjy-08122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://9mp4e-slq-fzr3-as3qs-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://a2fg4-10[.]sarinajefferyunc408s3s3[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://admin5[.]business-partner-page[.]com/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://adobe45-document-folder455[.]blogspot[.]com/p/adobe-d` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://adobevariesfilepreviewfromteam[.]s3[.]us-central-1[.]` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 13 | `149[.]245[.]193[.]114` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `hxxp://049su-h9x-h183-m6143-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://2f6cfs8hj3-jiizuffknn-dv4shiduk-ncjkzrx[.]pages[.]dev` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://3032989-uagoamctpl-x1u813iy-kse29jt[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://365fvg003x[.]cc/?shareName=365ijn8658[.]cc` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://3ue4l-5po-bn9i-ngqrp-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://629hj-2zz-icox-tks1w-07122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://63fhy-5hh-0l13-55ef2-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://6dta2-jnk-0aqg-csar4-11-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://6zz5w-1ib-lwtj-infdx-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://agkxg-jky-jvlw-sy7ps-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://akalabar[.]com[.]br/installer/index[.]html` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://aliadocorporativo[.]co/Korea[.]html` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `141[.]98[.]11[.]94` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 14 | `209[.]99[.]191[.]148` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 15 | `77[.]239[.]124[.]189` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

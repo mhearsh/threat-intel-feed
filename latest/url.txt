@@ -6,9 +6,18 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-10 23:29 UTC   Count: 78   Expiry: 30 days                #
+#  Updated: 2026-12-11 02:29 UTC   Count: 81   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-11
+
+365fvg003x.cc/?shareName=365ijn8658.cc
+akalabar.com.br/installer/index.html
+aliadocorporativo.co/Korea.html
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

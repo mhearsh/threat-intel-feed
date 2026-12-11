@@ -1,0 +1,54 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-11 02:29 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-11
+
+141[.]98[.]11[.]94
+209[.]99[.]191[.]148
+77[.]239[.]124[.]189
+77[.]239[.]124[.]208
+77[.]239[.]124[.]213
+77[.]239[.]124[.]226
+77[.]239[.]124[.]233
+77[.]239[.]124[.]236
+77[.]239[.]124[.]237
+77[.]239[.]124[.]243
+hxxp://049su-h9x-h183-m6143-10122026-aa[.]pages[.]dev/
+hxxp://2f6cfs8hj3-jiizuffknn-dv4shiduk-ncjkzrx[.]pages[.]dev/
+hxxp://3032989-uagoamctpl-x1u813iy-kse29jt[.]pages[.]dev/
+hxxp://365fvg003x[.]cc/?shareName=365ijn8658[.]cc
+hxxp://3ue4l-5po-bn9i-ngqrp-11122026-aa[.]pages[.]dev/
+hxxp://629hj-2zz-icox-tks1w-07122026-aa[.]pages[.]dev/
+hxxp://63fhy-5hh-0l13-55ef2-10122026-aa[.]pages[.]dev/
+hxxp://6dta2-jnk-0aqg-csar4-11-10-2026-aa[.]pages[.]dev/
+hxxp://6zz5w-1ib-lwtj-infdx-10122026-aa[.]pages[.]dev/
+hxxp://agkxg-jky-jvlw-sy7ps-11122026-aa[.]pages[.]dev/
+hxxp://akalabar[.]com[.]br/installer/index[.]html
+hxxp://aliadocorporativo[.]co/Korea[.]html
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-09
+
+149[.]245[.]193[.]114
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
