@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-11 18:42 UTC   Count: 685   Expiry: 30 days               #
+#  Updated: 2026-12-11 22:57 UTC   Count: 673   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -999,30 +999,6 @@ aplic.lat
 appsdocusign-secured.com
 b1v6xnor.ztbwr.com
 bgrfd32xkp-mtvljplx-5j7k2g-bgr985.pages.dev
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-11
-
-braslectra.com.br/bigrfp/01222794306183433.html
-companyrewards.net/concluded.php?k=65b9810a915d33bdc8a1289d7dbf3dceb36e875b
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-11
-
-adrenalin.win
-aktifkanpaylater4.cexd.my.id
-areasegura30horas.com
-autogallerypro.com
-b3f4.imtoken.2027web3.xyz
-brentolio.pro
-caventolo.pro
-cendolira.pro
-finance.petsonpoint.co.uk
-francebnap.vercel.app
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

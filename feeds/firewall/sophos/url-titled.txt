@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-11 18:42 UTC   Count: 78   Expiry: 30 days                #
+#  Updated: 2026-12-11 22:57 UTC   Count: 76   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -223,12 +223,4 @@ activity.micsoft-teams.com/0fwmeffav3133asw
 adspageactiveaccount.pages.dev/creators/appeals/submit-appeal-form/return
 allegrolokalnie.kkupteraz.cfd/oferta/id-3cfw6oqry5-nowa-pamiec-ram-corsair-vengeance-rgb-ddr5-32gb-ram-6000mhz
 allegrolokalnie.okazje43241156.shop/oferta/microsoft-xbox-series-x-1tb-35f29630
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-11
-
-braslectra.com.br/bigrfp/01222794306183433.html
-companyrewards.net/concluded.php?k=65b9810a915d33bdc8a1289d7dbf3dceb36e875b
 
