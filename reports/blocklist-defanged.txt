@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-12 00:57 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-12 09:25 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,12 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-12
 
+185[.]169[.]4[.]159
+196[.]251[.]121[.]180
+46[.]29[.]26[.]140
+77[.]239[.]124[.]177
+77[.]239[.]124[.]209
+77[.]239[.]124[.]232
 hxxp://00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfygfmank8538[.]weeblysite[.]com/
 hxxp://2268056[.]cc/
 hxxp://aam2t-jow-4z3x-p6jyz-09122026-aa[.]pages[.]dev/
@@ -63,34 +69,4 @@ hxxp://crt4ft-nh8-yfkc-1ur7g-wootp[.]pages[.]dev/
 # 2026-11-01
 
 101[.]42[.]49[.]202
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-176[.]121[.]51[.]1
-8[.]160[.]179[.]57
 

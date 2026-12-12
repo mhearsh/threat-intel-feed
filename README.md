@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-12 00:57 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-12 09:25 UTC. 24 IOCs (ip: 12, url: 12); 6 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfyg` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://2268056[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://aam2t-jow-4z3x-p6jyz-09122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://aurraboys[.]org/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://bankofhartowmiboksd[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://coinbase-redirector[.]web[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://credential-bastion-afc5[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://credential-compass-3c07[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://credential-prism-8987[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://credential-vault-2369[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://creditosgratisparafacebook[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://crt4ft-nh8-yfkc-1ur7g-wootp[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `149[.]245[.]193[.]114` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `185[.]169[.]4[.]159` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 2 | `196[.]251[.]121[.]180` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 3 | `46[.]29[.]26[.]140` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 4 | `77[.]239[.]124[.]177` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 5 | `77[.]239[.]124[.]209` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 6 | `77[.]239[.]124[.]232` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 7 | `hxxp://00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfyg` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://2268056[.]cc/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://aam2t-jow-4z3x-p6jyz-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://aurraboys[.]org/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://bankofhartowmiboksd[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://coinbase-redirector[.]web[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `hxxp://credential-bastion-afc5[.]s2444[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 14 | `hxxp://credential-compass-3c07[.]s2444[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 15 | `hxxp://credential-prism-8987[.]s2444[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
