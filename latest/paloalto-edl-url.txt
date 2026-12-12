@@ -6,9 +6,27 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-11 22:57 UTC   Count: 673   Expiry: 30 days               #
+#  Updated: 2026-12-12 00:57 UTC   Count: 685   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-12
+
+00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfygfmank8538.weeblysite.com
+2268056.cc
+aam2t-jow-4z3x-p6jyz-09122026-aa.pages.dev
+aurraboys.org
+bankofhartowmiboksd.vercel.app
+coinbase-redirector.web.app
+credential-bastion-afc5.s2444.workers.dev
+credential-compass-3c07.s2444.workers.dev
+credential-prism-8987.s2444.workers.dev
+credential-vault-2369.s2444.workers.dev
+creditosgratisparafacebook.blogspot.com
+crt4ft-nh8-yfkc-1ur7g-wootp.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

@@ -1,0 +1,25 @@
+value,type,family,score,band,sources,first_seen,mitre,first_published
+00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfygfmank8538.weeblysite.com,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+2268056.cc,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+aam2t-jow-4z3x-p6jyz-09122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+aurraboys.org,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+bankofhartowmiboksd.vercel.app,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+coinbase-redirector.web.app,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+credential-bastion-afc5.s2444.workers.dev,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+credential-compass-3c07.s2444.workers.dev,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+credential-prism-8987.s2444.workers.dev,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+credential-vault-2369.s2444.workers.dev,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+creditosgratisparafacebook.blogspot.com,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+crt4ft-nh8-yfkc-1ur7g-wootp.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-12T00:57:33Z,"T1566.002, T1056.003",2026-12-12T00:57:33Z
+149.245.193.114,ip,Cobaltstrike,54,medium,C2IntelFeeds|Spamhaus-DROP,2026-12-09T16:08:08Z,"T1071, T1105",2026-12-09T16:08:08Z
+47.239.109.26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-04T06:25:00Z,"T1071, T1105",2026-11-04T06:25:00Z
+157.137.227.61,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-03T21:06:11Z,"T1071, T1105",2026-11-03T21:06:11Z
+68.183.236.229,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-03T08:57:32Z,"T1071, T1105",2026-11-03T08:57:32Z
+8.160.165.56,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-02T05:22:13Z,"T1071, T1105",2026-11-02T05:22:13Z
+101.42.49.202,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-01T07:40:38Z,"T1071, T1105",2026-11-01T07:40:38Z
+64.118.128.131,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-01T00:11:13Z,"T1071, T1105",2026-11-01T00:11:13Z
+122.51.179.8,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-28T06:05:17Z,"T1071, T1105",2026-10-28T06:05:17Z
+1.14.181.139,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-27T21:39:41Z,"T1071, T1105",2026-10-27T21:39:41Z
+39.96.78.162,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-26T21:22:53Z,"T1071, T1105",2026-10-26T21:22:53Z
+176.121.51.1,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-24T18:53:10Z,"T1071, T1105",2026-10-24T18:53:10Z
+8.160.179.57,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-10-24T06:42:09Z,"T1071, T1105",2026-10-24T06:42:09Z

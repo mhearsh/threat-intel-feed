@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-11 22:57 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-12 00:57 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://006c9-h6o-y3ka-yjwsr-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://00rtg-yn2-8nw4-ii2r9-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://0bsxc-gh7-r6uq-ok7kd-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://0f29e-5n5-z267-ic7lq-10122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://0nebj-oem-dzac-7tcmh-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://12dp7-dty-8k97-2u0dx-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://2i8m1-jwc-hpi6-vkb4a-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://2k671-r37-y90g-kqxox-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://2rxli-8b5-csjx-75hz7-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://4sr7f-oo3-i7ht-i24ux-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://598uv-4ya-dvrb-2qf98-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://5sxbz-yi5-zjuw-d7q89-09122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfyg` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://2268056[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://aam2t-jow-4z3x-p6jyz-09122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://aurraboys[.]org/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://bankofhartowmiboksd[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://coinbase-redirector[.]web[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://credential-bastion-afc5[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://credential-compass-3c07[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://credential-prism-8987[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://credential-vault-2369[.]s2444[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://creditosgratisparafacebook[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://crt4ft-nh8-yfkc-1ur7g-wootp[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 | 13 | `149[.]245[.]193[.]114` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
