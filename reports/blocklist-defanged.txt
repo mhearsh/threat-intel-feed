@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-12 09:25 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-12 22:18 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,31 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-12
 
-185[.]169[.]4[.]159
-196[.]251[.]121[.]180
-46[.]29[.]26[.]140
-77[.]239[.]124[.]177
-77[.]239[.]124[.]209
-77[.]239[.]124[.]232
-hxxp://00387sfyrukkuyuyfygfmank85387sfyruk5387sfyrukkuyuyfygfmank8538[.]weeblysite[.]com/
-hxxp://2268056[.]cc/
-hxxp://aam2t-jow-4z3x-p6jyz-09122026-aa[.]pages[.]dev/
-hxxp://aurraboys[.]org/
-hxxp://bankofhartowmiboksd[.]vercel[.]app/
-hxxp://coinbase-redirector[.]web[.]app/
-hxxp://credential-bastion-afc5[.]s2444[.]workers[.]dev/
-hxxp://credential-compass-3c07[.]s2444[.]workers[.]dev/
-hxxp://credential-prism-8987[.]s2444[.]workers[.]dev/
-hxxp://credential-vault-2369[.]s2444[.]workers[.]dev/
-hxxp://creditosgratisparafacebook[.]blogspot[.]com/
-hxxp://crt4ft-nh8-yfkc-1ur7g-wootp[.]pages[.]dev/
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-09
-
-149[.]245[.]193[.]114
+hxxp://2fpelypeba-ze67jsrenx-jpqtoau-1238778[.]pages[.]dev/
+hxxp://4054152-12194947-291865730-94uhv69[.]pages[.]dev/
+hxxp://453966910-wt31uy0x-7whs7yt-xm8rvtv[.]pages[.]dev/
+hxxp://4dwit-r53-chdy-2shp8-10122026-aa[.]pages[.]dev/
+hxxp://63n1z-lp6-g5ly-3ogrx-11122026-aa[.]pages[.]dev/
+hxxp://738747hfuvhwwwww[.]weebly[.]com/
+hxxp://86af-8808-coinbase-listing-evm[.]pages[.]dev/
+hxxp://9znrj-zrl-oy76-23gh3-11122026-aa[.]pages[.]dev/
+hxxp://b464e-kg4-wvku-2e5xa-11122026-aa[.]pages[.]dev/
+hxxp://boost-coinbase-verify[.]firebaseapp[.]com/
+hxxp://davmari-kervuko-zazvani[.]pages[.]dev/
+hxxp://dazmero-mavkavi-zulkelo[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -68,5 +55,36 @@ hxxp://crt4ft-nh8-yfkc-1ur7g-wootp[.]pages[.]dev/
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-11-01
 
-101[.]42[.]49[.]202
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-27
+
+1[.]14[.]181[.]139
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+176[.]121[.]51[.]1
+198[.]44[.]116[.]156
+8[.]160[.]179[.]57
 

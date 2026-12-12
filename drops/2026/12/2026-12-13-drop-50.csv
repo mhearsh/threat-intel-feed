@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://2fpelypeba-ze67jsrenx-jpqtoau-1238778.pages.dev/,hxxp://2fpelypeba-ze67jsrenx-jpqtoau-1238778[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://4054152-12194947-291865730-94uhv69.pages.dev/,hxxp://4054152-12194947-291865730-94uhv69[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://453966910-wt31uy0x-7whs7yt-xm8rvtv.pages.dev/,hxxp://453966910-wt31uy0x-7whs7yt-xm8rvtv[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://4dwit-r53-chdy-2shp8-10122026-aa.pages.dev/,hxxp://4dwit-r53-chdy-2shp8-10122026-aa[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://63n1z-lp6-g5ly-3ogrx-11122026-aa.pages.dev/,hxxp://63n1z-lp6-g5ly-3ogrx-11122026-aa[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://738747hfuvhwwwww.weebly.com/,hxxp://738747hfuvhwwwww[.]weebly[.]com/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://86af-8808-coinbase-listing-evm.pages.dev/,hxxp://86af-8808-coinbase-listing-evm[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://9znrj-zrl-oy76-23gh3-11122026-aa.pages.dev/,hxxp://9znrj-zrl-oy76-23gh3-11122026-aa[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://b464e-kg4-wvku-2e5xa-11122026-aa.pages.dev/,hxxp://b464e-kg4-wvku-2e5xa-11122026-aa[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://boost-coinbase-verify.firebaseapp.com/,hxxp://boost-coinbase-verify[.]firebaseapp[.]com/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://davmari-kervuko-zazvani.pages.dev/,hxxp://davmari-kervuko-zazvani[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+http://dazmero-mavkavi-zulkelo.pages.dev/,hxxp://dazmero-mavkavi-zulkelo[.]pages[.]dev/,url,phishing,60,2026-12-12T22:18Z,phishing;url;T1566.002;T1056.003,2026-12-12T22:18:49Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:24Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:06Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:54Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:24Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:12Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:06Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+1.14.181.139,1[.]14[.]181[.]139,ip,Cobalt Strike,54,2026-10-27T21:36Z,cobalt-strike;ip;T1071;T1105,2026-10-27T21:39:41Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:24Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:54Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
+8.160.179.57,8[.]160[.]179[.]57,ip,Cobalt Strike,54,2026-10-24T06:42Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:42:09Z
+101.42.255.92,101[.]42[.]255[.]92,ip,Cobalt Strike,54,2026-10-24T06:36Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
+198.44.116.156,198[.]44[.]116[.]156,ip,Cobalt Strike,54,2026-10-24T06:36Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
