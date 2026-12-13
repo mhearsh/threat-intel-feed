@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-13 12:12 UTC   Count: 70   Expiry: 30 days                #
+#  Updated: 2026-12-13 18:02 UTC   Count: 70   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
