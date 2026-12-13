@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-13 00:18 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-13 04:52 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,17 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-13
 
+149[.]245[.]196[.]34
+185[.]169[.]4[.]180
+62[.]60[.]130[.]233
+77[.]239[.]124[.]168
+77[.]239[.]124[.]224
+77[.]239[.]124[.]231
+77[.]239[.]124[.]234
+77[.]239[.]124[.]238
+77[.]239[.]124[.]240
+77[.]239[.]124[.]248
+91[.]92[.]47[.]95
 hxxp://071775839-n4htfnr-ejiungga-nwzcajj[.]pages[.]dev/
 hxxp://1d15-a63d-coinbase-listing-evm[.]pages[.]dev/
 hxxp://1qjrd-8q4-690t-fz1h1-11122026-aa[.]pages[.]dev/
@@ -34,57 +45,4 @@ hxxp://7w8t9-2tn-35if-iup1g-11122026-aa[.]pages[.]dev/
 # 2026-11-04
 
 47[.]239[.]109[.]26
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-03
-
-157[.]137[.]227[.]61
-68[.]183[.]236[.]229
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-02
-
-8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-101[.]42[.]255[.]92
-176[.]121[.]51[.]1
-198[.]44[.]116[.]156
-8[.]160[.]179[.]57
 
