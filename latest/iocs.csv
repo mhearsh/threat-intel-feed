@@ -1,16 +1,4 @@
 value,type,family,score,band,sources,first_seen,mitre,first_published
-071775839-n4htfnr-ejiungga-nwzcajj.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-1d15-a63d-coinbase-listing-evm.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-1qjrd-8q4-690t-fz1h1-11122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-245169352089-49yr8zek-vfswupjygaei-0033982134.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-35jmo-x5r-emit-hap3w-11122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-3856626-l7ksgic0rd-pdwbptvj-lhprfjljn756.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-3aq6n1uksh-5361064-t7maxhb-jhu4xihc4.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-3v1cu-a8g-3sxr-2qpez-11122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-4ca1-b873-coinbase-listing-evm.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-5duiy-7g1-vumf-5l3vd-11122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-7445-1536-coinbase-listing-evm.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
-7w8t9-2tn-35if-iup1g-11122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
 149.245.196.34,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-13T04:52:52Z,"T1595, T1110",2026-12-13T04:52:52Z
 185.169.4.180,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-13T04:52:52Z,"T1595, T1110",2026-12-13T04:52:52Z
 62.60.130.233,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-13T04:52:52Z,"T1595, T1110",2026-12-13T04:52:52Z
@@ -22,4 +10,16 @@ value,type,family,score,band,sources,first_seen,mitre,first_published
 77.239.124.240,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-13T04:52:52Z,"T1595, T1110",2026-12-13T04:52:52Z
 77.239.124.248,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-13T04:52:52Z,"T1595, T1110",2026-12-13T04:52:52Z
 91.92.47.95,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-13T04:52:52Z,"T1595, T1110",2026-12-13T04:52:52Z
+071775839-n4htfnr-ejiungga-nwzcajj.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+1d15-a63d-coinbase-listing-evm.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+1qjrd-8q4-690t-fz1h1-11122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+245169352089-49yr8zek-vfswupjygaei-0033982134.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+35jmo-x5r-emit-hap3w-11122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+3856626-l7ksgic0rd-pdwbptvj-lhprfjljn756.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+3aq6n1uksh-5361064-t7maxhb-jhu4xihc4.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+3v1cu-a8g-3sxr-2qpez-11122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+4ca1-b873-coinbase-listing-evm.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+5duiy-7g1-vumf-5l3vd-11122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+7445-1536-coinbase-listing-evm.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+7w8t9-2tn-35if-iup1g-11122026-aa.pages.dev,url,phishing,54,medium,OpenPhish,2026-12-13T00:18:54Z,"T1566.002, T1056.003",2026-12-13T00:18:54Z
 47.239.109.26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-04T06:25:00Z,"T1071, T1105",2026-11-04T06:25:00Z

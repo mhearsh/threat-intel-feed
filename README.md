@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-13 04:52 UTC. 24 IOCs (url: 12, ip: 12); 23 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-13 08:05 UTC. 24 IOCs (ip: 12, url: 12); 11 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://071775839-n4htfnr-ejiungga-nwzcajj[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://1d15-a63d-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://1qjrd-8q4-690t-fz1h1-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://245169352089-49yr8zek-vfswupjygaei-0033982134[.]pages` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://35jmo-x5r-emit-hap3w-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://3856626-l7ksgic0rd-pdwbptvj-lhprfjljn756[.]pages[.]de` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://3aq6n1uksh-5361064-t7maxhb-jhu4xihc4[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://3v1cu-a8g-3sxr-2qpez-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://4ca1-b873-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://5duiy-7g1-vumf-5l3vd-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://7445-1536-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://7w8t9-2tn-35if-iup1g-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `149[.]245[.]196[.]34` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `185[.]169[.]4[.]180` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `62[.]60[.]130[.]233` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `149[.]245[.]196[.]34` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 2 | `185[.]169[.]4[.]180` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 3 | `62[.]60[.]130[.]233` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 4 | `77[.]239[.]124[.]168` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 5 | `77[.]239[.]124[.]224` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 6 | `77[.]239[.]124[.]231` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 7 | `77[.]239[.]124[.]234` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 8 | `77[.]239[.]124[.]238` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 9 | `77[.]239[.]124[.]240` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 10 | `77[.]239[.]124[.]248` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 11 | `91[.]92[.]47[.]95` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 12 | `hxxp://071775839-n4htfnr-ejiungga-nwzcajj[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `hxxp://1d15-a63d-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 14 | `hxxp://1qjrd-8q4-690t-fz1h1-11122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 15 | `hxxp://245169352089-49yr8zek-vfswupjygaei-0033982134[.]pages` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
