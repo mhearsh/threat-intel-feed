@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-13 08:05 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-13 12:12 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,29 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-13
 
-149[.]245[.]196[.]34
-185[.]169[.]4[.]180
-62[.]60[.]130[.]233
-77[.]239[.]124[.]168
-77[.]239[.]124[.]224
-77[.]239[.]124[.]231
-77[.]239[.]124[.]234
-77[.]239[.]124[.]238
-77[.]239[.]124[.]240
-77[.]239[.]124[.]248
-91[.]92[.]47[.]95
-hxxp://071775839-n4htfnr-ejiungga-nwzcajj[.]pages[.]dev/
-hxxp://1d15-a63d-coinbase-listing-evm[.]pages[.]dev/
-hxxp://1qjrd-8q4-690t-fz1h1-11122026-aa[.]pages[.]dev/
-hxxp://245169352089-49yr8zek-vfswupjygaei-0033982134[.]pages[.]dev/
-hxxp://35jmo-x5r-emit-hap3w-11122026-aa[.]pages[.]dev/
-hxxp://3856626-l7ksgic0rd-pdwbptvj-lhprfjljn756[.]pages[.]dev/
-hxxp://3aq6n1uksh-5361064-t7maxhb-jhu4xihc4[.]pages[.]dev/
-hxxp://3v1cu-a8g-3sxr-2qpez-11122026-aa[.]pages[.]dev/
-hxxp://4ca1-b873-coinbase-listing-evm[.]pages[.]dev/
-hxxp://5duiy-7g1-vumf-5l3vd-11122026-aa[.]pages[.]dev/
-hxxp://7445-1536-coinbase-listing-evm[.]pages[.]dev/
-hxxp://7w8t9-2tn-35if-iup1g-11122026-aa[.]pages[.]dev/
+hxxp://42c7-1c3e-coinbase-listing-solana[.]pages[.]dev/
+hxxp://908[.]vip[.]utohuut[.]icu/
+hxxp://a-main[.]mcardlek450[.]workers[.]dev/
+hxxp://att-103448-103909[.]square[.]site/
+hxxp://c92mc-p91-i1pd-jjogv-12122026-aa[.]pages[.]dev/
+hxxp://cebcero[.]lat/
+hxxp://cff9-9cc6-coinbase-listing-evm[.]pages[.]dev/
+hxxp://cgk02-070-mrzp-xnef3-12122026-aa[.]pages[.]dev/
+hxxp://creditagricolefrjjjk[.]blogspot[.]com/
+hxxp://digitalprogram[.]site/
+hxxp://drive-file-vk6d[.]craigs-newsletter-6eaeef[.]workers[.]dev/
+hxxp://ew-uniswap[.]vercel[.]app/portfolio/nfts
 
 
 # Auto-Fetch-ThreatIntel
@@ -45,4 +34,57 @@ hxxp://7w8t9-2tn-35if-iup1g-11122026-aa[.]pages[.]dev/
 # 2026-11-04
 
 47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-27
+
+1[.]14[.]181[.]139
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+176[.]121[.]51[.]1
+198[.]44[.]116[.]156
+8[.]160[.]179[.]57
 
