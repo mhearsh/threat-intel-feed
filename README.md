@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-13 18:02 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-13 22:38 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://42c7-1c3e-coinbase-listing-solana[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://908[.]vip[.]utohuut[.]icu/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://a-main[.]mcardlek450[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://att-103448-103909[.]square[.]site/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://c92mc-p91-i1pd-jjogv-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://cebcero[.]lat/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://cff9-9cc6-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://cgk02-070-mrzp-xnef3-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://creditagricolefrjjjk[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://digitalprogram[.]site/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://drive-file-vk6d[.]craigs-newsletter-6eaeef[.]workers[` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://ew-uniswap[.]vercel[.]app/portfolio/nfts` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://42c7-1c3e-coinbase-listing-solana[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://908[.]vip[.]utohuut[.]icu/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://a-main[.]mcardlek450[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://att-103448-103909[.]square[.]site/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://c92mc-p91-i1pd-jjogv-12122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://cebcero[.]lat/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://cff9-9cc6-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://cgk02-070-mrzp-xnef3-12122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://creditagricolefrjjjk[.]blogspot[.]com/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://digitalprogram[.]site/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://drive-file-vk6d[.]craigs-newsletter-6eaeef[.]workers[` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://ew-uniswap[.]vercel[.]app/portfolio/nfts` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 | 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |

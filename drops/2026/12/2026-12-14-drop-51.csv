@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://42c7-1c3e-coinbase-listing-solana.pages.dev/,hxxp://42c7-1c3e-coinbase-listing-solana[.]pages[.]dev/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://908.vip.utohuut.icu/,hxxp://908[.]vip[.]utohuut[.]icu/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://a-main.mcardlek450.workers.dev/,hxxp://a-main[.]mcardlek450[.]workers[.]dev/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://att-103448-103909.square.site/,hxxp://att-103448-103909[.]square[.]site/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://c92mc-p91-i1pd-jjogv-12122026-aa.pages.dev/,hxxp://c92mc-p91-i1pd-jjogv-12122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://cebcero.lat/,hxxp://cebcero[.]lat/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://cff9-9cc6-coinbase-listing-evm.pages.dev/,hxxp://cff9-9cc6-coinbase-listing-evm[.]pages[.]dev/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://cgk02-070-mrzp-xnef3-12122026-aa.pages.dev/,hxxp://cgk02-070-mrzp-xnef3-12122026-aa[.]pages[.]dev/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://creditagricolefrjjjk.blogspot.com/,hxxp://creditagricolefrjjjk[.]blogspot[.]com/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://digitalprogram.site/,hxxp://digitalprogram[.]site/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://drive-file-vk6d.craigs-newsletter-6eaeef.workers.dev/,hxxp://drive-file-vk6d[.]craigs-newsletter-6eaeef[.]workers[.]dev/,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+http://ew-uniswap.vercel.app/portfolio/nfts,hxxp://ew-uniswap[.]vercel[.]app/portfolio/nfts,url,phishing,54,2026-12-13T12:14Z,phishing;url;T1566.002;T1056.003,2026-12-13T12:12:37Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:26Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:08Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:56Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:20Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:08Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:02Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+1.14.181.139,1[.]14[.]181[.]139,ip,Cobalt Strike,54,2026-10-27T21:38Z,cobalt-strike;ip;T1071;T1105,2026-10-27T21:39:41Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:20Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:50Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
+8.160.179.57,8[.]160[.]179[.]57,ip,Cobalt Strike,54,2026-10-24T06:44Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:42:09Z
+101.42.255.92,101[.]42[.]255[.]92,ip,Cobalt Strike,54,2026-10-24T06:38Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
+198.44.116.156,198[.]44[.]116[.]156,ip,Cobalt Strike,54,2026-10-24T06:38Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
