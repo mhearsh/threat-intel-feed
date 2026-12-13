@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-12 22:18 UTC   Count: 73   Expiry: 30 days                #
+#  Updated: 2026-12-13 00:18 UTC   Count: 71   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -212,12 +212,4 @@ account-restriction-1000967754.web.app/help/contact/10045873236587345
 airbnb.frngrgqb46.workers.dev/help/article/1320
 allegrolokalnie.pl903901.top/oferta/id-3re0ck-dji-mini-5-pro-fly-more-combo-dji-rc-2-jak-nowy---w-zestawie-dji-care
 angela-bruno.com/wp-includes/ID3/multi
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-12
-
-adspageactiveaccount.pages.dev/creators/appeals/submit-appeal-form/return
-allegrolokalnie.kkupteraz.cfd/oferta/id-3cfw6oqry5-nowa-pamiec-ram-corsair-vengeance-rgb-ddr5-32gb-ram-6000mhz
 

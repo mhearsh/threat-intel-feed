@@ -1,0 +1,25 @@
+Indicator,Type,Family,Score,Band,Mitre,FirstPublished
+http://071775839-n4htfnr-ejiungga-nwzcajj.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://1d15-a63d-coinbase-listing-evm.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://1qjrd-8q4-690t-fz1h1-11122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://245169352089-49yr8zek-vfswupjygaei-0033982134.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://35jmo-x5r-emit-hap3w-11122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://3856626-l7ksgic0rd-pdwbptvj-lhprfjljn756.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://3aq6n1uksh-5361064-t7maxhb-jhu4xihc4.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://3v1cu-a8g-3sxr-2qpez-11122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://4ca1-b873-coinbase-listing-evm.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://5duiy-7g1-vumf-5l3vd-11122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://7445-1536-coinbase-listing-evm.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+http://7w8t9-2tn-35if-iup1g-11122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-13T00:18:54Z
+47.239.109.26,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-04T06:25:00Z
+157.137.227.61,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T21:06:11Z
+68.183.236.229,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T08:57:32Z
+8.160.165.56,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-02T05:22:13Z
+64.118.128.131,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-01T00:11:13Z
+122.51.179.8,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-28T06:05:17Z
+1.14.181.139,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-27T21:39:41Z
+39.96.78.162,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-26T21:22:53Z
+176.121.51.1,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T18:53:10Z
+8.160.179.57,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:42:09Z
+101.42.255.92,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:36:27Z
+198.44.116.156,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:36:27Z

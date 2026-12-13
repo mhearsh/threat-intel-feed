@@ -1,0 +1,90 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-13 00:18 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-13
+
+hxxp://071775839-n4htfnr-ejiungga-nwzcajj[.]pages[.]dev/
+hxxp://1d15-a63d-coinbase-listing-evm[.]pages[.]dev/
+hxxp://1qjrd-8q4-690t-fz1h1-11122026-aa[.]pages[.]dev/
+hxxp://245169352089-49yr8zek-vfswupjygaei-0033982134[.]pages[.]dev/
+hxxp://35jmo-x5r-emit-hap3w-11122026-aa[.]pages[.]dev/
+hxxp://3856626-l7ksgic0rd-pdwbptvj-lhprfjljn756[.]pages[.]dev/
+hxxp://3aq6n1uksh-5361064-t7maxhb-jhu4xihc4[.]pages[.]dev/
+hxxp://3v1cu-a8g-3sxr-2qpez-11122026-aa[.]pages[.]dev/
+hxxp://4ca1-b873-coinbase-listing-evm[.]pages[.]dev/
+hxxp://5duiy-7g1-vumf-5l3vd-11122026-aa[.]pages[.]dev/
+hxxp://7445-1536-coinbase-listing-evm[.]pages[.]dev/
+hxxp://7w8t9-2tn-35if-iup1g-11122026-aa[.]pages[.]dev/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-27
+
+1[.]14[.]181[.]139
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+176[.]121[.]51[.]1
+198[.]44[.]116[.]156
+8[.]160[.]179[.]57
+
