@@ -109,7 +109,7 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-14 00:48 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-14 04:02 UTC. 24 IOCs (url: 12, ip: 12); 18 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
@@ -127,9 +127,9 @@ _Last update: 2026-12-14 00:48 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen und
 | 10 | `hxxp://appsupportledger-live-logincdnus[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 | 11 | `hxxp://b02vb-pf4-hdm6-mi0r3-08-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 | 12 | `hxxp://bet63-76[.]com/about/us` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 13 | `196[.]251[.]102[.]223` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 14 | `213[.]177[.]179[.]61` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 15 | `45[.]115[.]26[.]48` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
