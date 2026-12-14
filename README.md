@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-14 09:36 UTC. 24 IOCs (ip: 12, url: 12); 6 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-14 12:41 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `196[.]251[.]102[.]223` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 2 | `213[.]177[.]179[.]61` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 3 | `45[.]115[.]26[.]48` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 4 | `77[.]239[.]124[.]140` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 5 | `77[.]239[.]124[.]241` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 6 | `92[.]118[.]39[.]93` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 7 | `hxxp://15vzeytos-evpjpytqcr-ctbagkdpwa-9bvk7xj325[.]pages[.]` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://44kex-7tz-vfa0-rdurk-13122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://5949946729-4118922365-9962048-2948292[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://71yfi-7vp-d2i6-jy0tb-12122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://75511081-6932698102-cyskly3nn-ocjeklxbt422[.]pages[.]` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://8620308716-3rezgn8prl-avn6tzao-mmme9glf[.]pages[.]dev` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 13 | `hxxp://9096520249-611793837-wussisx-lmzdjq52[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 14 | `hxxp://90ya2-892-wh5d-jlauw-14-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 15 | `hxxp://9pg901kml-8tr3tnu-90o3s8ue-8368383[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://0df9g-b10-3fm8-3pswd-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://1ab3m-5zx-nkyp-9lnt6-14122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://1nstagram[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://20884-dol-fera-e1hgd-17-09-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://6ulck-4yp-b1ai-b0vam-15-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://7ya0w-gbj-h13w-rsaxv-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://97zz2[.]sazivann[.]at/cnbcard/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://belravi-kxt-qanqela-c6x8dw27[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://berqumi-kxt-zelveta-r3t8fc52[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://bet63-76[.]com/about/cookies` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://bet63-76[.]com/about/deposit` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://burqeli-mpt-zavfeno-k7x4pe93[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
