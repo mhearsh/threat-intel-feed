@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-14 12:41 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-14 19:12 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://0df9g-b10-3fm8-3pswd-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://1ab3m-5zx-nkyp-9lnt6-14122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://1nstagram[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://20884-dol-fera-e1hgd-17-09-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://6ulck-4yp-b1ai-b0vam-15-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://7ya0w-gbj-h13w-rsaxv-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://97zz2[.]sazivann[.]at/cnbcard/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://belravi-kxt-qanqela-c6x8dw27[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://berqumi-kxt-zelveta-r3t8fc52[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://bet63-76[.]com/about/cookies` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://bet63-76[.]com/about/deposit` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://burqeli-mpt-zavfeno-k7x4pe93[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://0df9g-b10-3fm8-3pswd-12122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://1ab3m-5zx-nkyp-9lnt6-14122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://1nstagram[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://20884-dol-fera-e1hgd-17-09-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://6ulck-4yp-b1ai-b0vam-15-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://7ya0w-gbj-h13w-rsaxv-11122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://97zz2[.]sazivann[.]at/cnbcard/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://belravi-kxt-qanqela-c6x8dw27[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://berqumi-kxt-zelveta-r3t8fc52[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://bet63-76[.]com/about/cookies` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://bet63-76[.]com/about/deposit` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://burqeli-mpt-zavfeno-k7x4pe93[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 | 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
