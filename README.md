@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-14 23:40 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-15 10:36 UTC. 24 IOCs (url: 12, ip: 12); 21 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://0df9g-b10-3fm8-3pswd-12122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://1ab3m-5zx-nkyp-9lnt6-14122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://1nstagram[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://20884-dol-fera-e1hgd-17-09-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://6ulck-4yp-b1ai-b0vam-15-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://7ya0w-gbj-h13w-rsaxv-11122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://97zz2[.]sazivann[.]at/cnbcard/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://belravi-kxt-qanqela-c6x8dw27[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://berqumi-kxt-zelveta-r3t8fc52[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://bet63-76[.]com/about/cookies` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://bet63-76[.]com/about/deposit` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://burqeli-mpt-zavfeno-k7x4pe93[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `hxxp://2l5p8-yc9-tapm-4j13o-15-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://3kt9p-it4-9ucn-6d9bw-14122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://54s4umke-245435979-vclbfhspmn-n74uoku[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://6vk7m-xjs-qrlf-gjbsk-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://731d-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://a352w-lww-ru08-k8b0v-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://ad46-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://aramex[.]qe-tracking-au[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://b5v9e-9ix-glxq-ubk1o-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://bn3e-10[.]karlyramo544307gwh9bpfk[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://c04e-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://carsscanned[.]ebaymclaren-austin[.]eventshouse[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `104[.]152[.]52[.]116` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 14 | `104[.]152[.]52[.]121` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 15 | `104[.]152[.]52[.]224` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

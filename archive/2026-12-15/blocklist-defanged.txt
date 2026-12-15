@@ -1,0 +1,54 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-15 10:36 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-15
+
+104[.]152[.]52[.]116
+104[.]152[.]52[.]121
+104[.]152[.]52[.]224
+185[.]169[.]4[.]185
+77[.]239[.]124[.]218
+77[.]239[.]124[.]235
+77[.]239[.]124[.]239
+77[.]90[.]185[.]224
+85[.]155[.]15[.]202
+hxxp://2l5p8-yc9-tapm-4j13o-15-10-2026-aa[.]pages[.]dev/
+hxxp://3kt9p-it4-9ucn-6d9bw-14122026-aa[.]pages[.]dev/
+hxxp://54s4umke-245435979-vclbfhspmn-n74uoku[.]pages[.]dev/
+hxxp://6vk7m-xjs-qrlf-gjbsk-12122026-aa[.]pages[.]dev/
+hxxp://731d-4522-coinbase-listing-evm[.]pages[.]dev/
+hxxp://a352w-lww-ru08-k8b0v-12122026-aa[.]pages[.]dev/
+hxxp://ad46-4522-coinbase-listing-evm[.]pages[.]dev/
+hxxp://aramex[.]qe-tracking-au[.]com/
+hxxp://b5v9e-9ix-glxq-ubk1o-12122026-aa[.]pages[.]dev/
+hxxp://bn3e-10[.]karlyramo544307gwh9bpfk[.]workers[.]dev/
+hxxp://c04e-4522-coinbase-listing-evm[.]pages[.]dev/
+hxxp://carsscanned[.]ebaymclaren-austin[.]eventshouse[.]app/microsite/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+

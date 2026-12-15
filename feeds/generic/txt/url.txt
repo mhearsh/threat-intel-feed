@@ -6,9 +6,16 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-14 23:40 UTC   Count: 65   Expiry: 30 days                #
+#  Updated: 2026-12-15 10:36 UTC   Count: 63   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-15
+
+carsscanned.ebaymclaren-austin.eventshouse.app/microsite
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -197,13 +204,4 @@ attractive-brown-b1zuhydo.edgeone.dev/home
 auth-metamask.pages.dev/appeals/submit-appeal-form/return
 crsorg.us.cc/crs/verifycertificate.php
 cybergo24.com/eg/index.html
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-15
-
-allegrolokalnie.pl49850.cfd/oferta/id-j9pd7s-konsola-xbox-series-x-1tb
-bloglinklist.com/ISjpHRqDIIknTSqNEy1O.html
-bradsaidso.com/wp-includes/indcx.html
 
