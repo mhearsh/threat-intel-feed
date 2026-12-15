@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-15 10:36 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-15 21:28 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,27 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-15
 
-104[.]152[.]52[.]116
-104[.]152[.]52[.]121
-104[.]152[.]52[.]224
-185[.]169[.]4[.]185
-77[.]239[.]124[.]218
-77[.]239[.]124[.]235
-77[.]239[.]124[.]239
-77[.]90[.]185[.]224
-85[.]155[.]15[.]202
-hxxp://2l5p8-yc9-tapm-4j13o-15-10-2026-aa[.]pages[.]dev/
-hxxp://3kt9p-it4-9ucn-6d9bw-14122026-aa[.]pages[.]dev/
-hxxp://54s4umke-245435979-vclbfhspmn-n74uoku[.]pages[.]dev/
-hxxp://6vk7m-xjs-qrlf-gjbsk-12122026-aa[.]pages[.]dev/
-hxxp://731d-4522-coinbase-listing-evm[.]pages[.]dev/
-hxxp://a352w-lww-ru08-k8b0v-12122026-aa[.]pages[.]dev/
-hxxp://ad46-4522-coinbase-listing-evm[.]pages[.]dev/
-hxxp://aramex[.]qe-tracking-au[.]com/
-hxxp://b5v9e-9ix-glxq-ubk1o-12122026-aa[.]pages[.]dev/
-hxxp://bn3e-10[.]karlyramo544307gwh9bpfk[.]workers[.]dev/
-hxxp://c04e-4522-coinbase-listing-evm[.]pages[.]dev/
-hxxp://carsscanned[.]ebaymclaren-austin[.]eventshouse[.]app/microsite/
+hxxp://078j7a-i3bt9t-0h0-yr4t-77ez0[.]pages[.]dev/
+hxxp://0ea4-4522-coinbase-listing-evm[.]pages[.]dev/
+hxxp://0f99z-xnk-46jr-cyn1y-01122026-aa[.]pages[.]dev/
+hxxp://11emv-bee-jt9d-v9a5b-13122026-aa[.]pages[.]dev/
+hxxp://13bfa-86o-znei-pvr42-13122026-aa[.]pages[.]dev/
+hxxp://19f8c-bfs-sw57-wzb95-13122026-aa[.]pages[.]dev/
+hxxp://3b6d-4522-coinbase-listing-evm[.]pages[.]dev/
+hxxp://3gpb6-ykd-502z-wz6ya-13122026-aa[.]pages[.]dev/
+hxxp://3kzj9-dhe-uo2e-osetd-13122026-aa[.]pages[.]dev/
+hxxp://3vueu-s6k-5lso-ah4y6-13122026-aa[.]pages[.]dev/
+hxxp://466rg-j6x-549q-k2ard-13122026-aa[.]pages[.]dev/
+hxxp://4kauc-93y-sbhk-mrxjc-13122026-aa[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -51,4 +42,49 @@ hxxp://carsscanned[.]ebaymclaren-austin[.]eventshouse[.]app/microsite/
 
 157[.]137[.]227[.]61
 68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-27
+
+1[.]14[.]181[.]139
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+176[.]121[.]51[.]1
+198[.]44[.]116[.]156
+8[.]160[.]179[.]57
 

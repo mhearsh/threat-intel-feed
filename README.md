@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-15 10:36 UTC. 24 IOCs (url: 12, ip: 12); 21 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-15 21:28 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://2l5p8-yc9-tapm-4j13o-15-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://3kt9p-it4-9ucn-6d9bw-14122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://54s4umke-245435979-vclbfhspmn-n74uoku[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://6vk7m-xjs-qrlf-gjbsk-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://731d-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://a352w-lww-ru08-k8b0v-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://ad46-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://aramex[.]qe-tracking-au[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://b5v9e-9ix-glxq-ubk1o-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://bn3e-10[.]karlyramo544307gwh9bpfk[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://c04e-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://carsscanned[.]ebaymclaren-austin[.]eventshouse[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `104[.]152[.]52[.]116` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `104[.]152[.]52[.]121` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `104[.]152[.]52[.]224` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `hxxp://078j7a-i3bt9t-0h0-yr4t-77ez0[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://0ea4-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://0f99z-xnk-46jr-cyn1y-01122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://11emv-bee-jt9d-v9a5b-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://13bfa-86o-znei-pvr42-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://19f8c-bfs-sw57-wzb95-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://3b6d-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://3gpb6-ykd-502z-wz6ya-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://3kzj9-dhe-uo2e-osetd-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://3vueu-s6k-5lso-ah4y6-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://466rg-j6x-549q-k2ard-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://4kauc-93y-sbhk-mrxjc-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
