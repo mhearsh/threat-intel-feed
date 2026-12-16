@@ -6,9 +6,19 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-16 10:21 UTC   Count: 60   Expiry: 30 days                #
+#  Updated: 2026-12-16 16:30 UTC   Count: 64   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-16
+
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/Best-Sellers-Health-Household-Personal-Care-Products/zgbs/hpc/3777891/ref=zg_bs_nav_hpc_1_120225718011
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/6CB84381-6174-4614-8296-D569DCC03BF8
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/8065B440-8FF1-4136-9D76-2252F86AE3F4
+daftloginauth.com/signin/184bfa6bc250435a5d0b2b073bc8f31f?aiauCh6sRJMUHUPuAbX7q1UH9tFPcXQQNC00CodyXtBbs3D9WP
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
