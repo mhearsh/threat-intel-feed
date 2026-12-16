@@ -6,9 +6,27 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-15 23:28 UTC   Count: 685   Expiry: 30 days               #
+#  Updated: 2026-12-16 01:31 UTC   Count: 697   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-16
+
+04x5w-808-kwnz-qgolu-10-10-2026-hh.pages.dev
+0qozz5-y76-kfys-yuv-9nmnq7.pages.dev
+0savp-ym3-5c03-m7mk2-14122026-aa.pages.dev
+2j9ow-q2g-1el8-6i72a-14122026-aa.pages.dev
+2o7ks-xi7-v298-a2l3j-14122026-aa.pages.dev
+2r8v3-yx5-skaq-k24si-14122026-aa.pages.dev
+427li-7bz-87l8-rmivk-14122026-aa.pages.dev
+4av4b-j7s-51qc-00cbq-14122026-aa.pages.dev
+4i1o1-6rt-uy8l-kr3jg-15122026-aa.pages.dev
+4jh7q-hhh-qzyf-pcs2u-14122026-aa.pages.dev
+4yk64-fs0-6p6x-wgcus-14122026-aa.pages.dev
+57e7-4522-coinbase-listing-evm.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
