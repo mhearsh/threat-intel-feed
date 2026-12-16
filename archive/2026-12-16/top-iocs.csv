@@ -1,25 +1,25 @@
 rank,ioc_defanged,type,family,score,band,sources,age_h,context,mitre,first_published
-1,hxxp://04x5w-808-kwnz-qgolu-10-10-2026-hh[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-2,hxxp://0qozz5-y76-kfys-yuv-9nmnq7[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-3,hxxp://0savp-ym3-5c03-m7mk2-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-4,hxxp://2j9ow-q2g-1el8-6i72a-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-5,hxxp://2o7ks-xi7-v298-a2l3j-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-6,hxxp://2r8v3-yx5-skaq-k24si-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-7,hxxp://427li-7bz-87l8-rmivk-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-8,hxxp://4av4b-j7s-51qc-00cbq-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-9,hxxp://4i1o1-6rt-uy8l-kr3jg-15122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-10,hxxp://4jh7q-hhh-qzyf-pcs2u-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-11,hxxp://4yk64-fs0-6p6x-wgcus-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-12,hxxp://57e7-4522-coinbase-listing-evm[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
-13,47[.]239[.]109[.]26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1003.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-04T06:25:00Z
-14,157[.]137[.]227[.]61,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1012.4,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T21:06:11Z
-15,68[.]183[.]236[.]229,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1024.6,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-03T08:57:32Z
-16,8[.]160[.]165[.]56,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1052.2,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-02T05:22:13Z
-17,64[.]118[.]128[.]131,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1081.3,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-01T00:11:13Z
-18,122[.]51[.]179[.]8,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1171.4,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-28T06:05:17Z
-19,1[.]14[.]181[.]139,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1179.9,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-27T21:39:41Z
-20,39[.]96[.]78[.]162,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1204.1,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-26T21:22:53Z
-21,176[.]121[.]51[.]1,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1254.6,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T18:53:10Z
-22,8[.]160[.]179[.]57,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1266.8,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:42:09Z
-23,101[.]42[.]255[.]92,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1266.9,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:36:27Z
-24,198[.]44[.]116[.]156,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1266.9,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-10-24T06:36:27Z
+1,hxxp://04x5w-808-kwnz-qgolu-10-10-2026-hh[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+2,hxxp://0qozz5-y76-kfys-yuv-9nmnq7[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+3,hxxp://0savp-ym3-5c03-m7mk2-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+4,hxxp://2j9ow-q2g-1el8-6i72a-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+5,hxxp://2o7ks-xi7-v298-a2l3j-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+6,hxxp://2r8v3-yx5-skaq-k24si-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+7,hxxp://427li-7bz-87l8-rmivk-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+8,hxxp://4av4b-j7s-51qc-00cbq-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+9,hxxp://4i1o1-6rt-uy8l-kr3jg-15122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+10,hxxp://4jh7q-hhh-qzyf-pcs2u-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+11,hxxp://4yk64-fs0-6p6x-wgcus-14122026-aa[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+12,hxxp://57e7-4522-coinbase-listing-evm[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,2.3,Credential-harvesting page,"T1566.002, T1056.003",2026-12-16T01:31:47Z
+13,141[.]98[.]9[.]33,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+14,176[.]120[.]22[.]147,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+15,193[.]32[.]162[.]159,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+16,45[.]115[.]26[.]151,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+17,45[.]135[.]194[.]127,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+18,64[.]89[.]162[.]84,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+19,77[.]239[.]124[.]219,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+20,77[.]90[.]185[.]226,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+21,80[.]94[.]95[.]40,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+22,91[.]92[.]47[.]127,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+23,91[.]92[.]47[.]16,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-16T03:52:04Z
+24,47[.]239[.]109[.]26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,1005.5,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-11-04T06:25:00Z

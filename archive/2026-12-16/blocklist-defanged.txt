@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-16 01:31 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-16 03:52 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,17 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-16
 
+141[.]98[.]9[.]33
+176[.]120[.]22[.]147
+193[.]32[.]162[.]159
+45[.]115[.]26[.]151
+45[.]135[.]194[.]127
+64[.]89[.]162[.]84
+77[.]239[.]124[.]219
+77[.]90[.]185[.]226
+80[.]94[.]95[.]40
+91[.]92[.]47[.]127
+91[.]92[.]47[.]16
 hxxp://04x5w-808-kwnz-qgolu-10-10-2026-hh[.]pages[.]dev/
 hxxp://0qozz5-y76-kfys-yuv-9nmnq7[.]pages[.]dev/
 hxxp://0savp-ym3-5c03-m7mk2-14122026-aa[.]pages[.]dev/
@@ -34,57 +45,4 @@ hxxp://57e7-4522-coinbase-listing-evm[.]pages[.]dev/
 # 2026-11-04
 
 47[.]239[.]109[.]26
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-03
-
-157[.]137[.]227[.]61
-68[.]183[.]236[.]229
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-02
-
-8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-101[.]42[.]255[.]92
-176[.]121[.]51[.]1
-198[.]44[.]116[.]156
-8[.]160[.]179[.]57
 
