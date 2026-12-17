@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-17 07:26 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-17 18:07 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,23 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-17
 
-102[.]135[.]110[.]39
-104[.]152[.]52[.]110
-104[.]152[.]52[.]112
-196[.]251[.]121[.]158
-77[.]239[.]124[.]244
-hxxp://00fjt-16q-dfug-oib2x-12122026-aa[.]pages[.]dev/
-hxxp://0lv7d-lsp-rg7o-5i6lz-13122026-aa[.]pages[.]dev/
-hxxp://101891[.]bet12121[.]com/
-hxxp://2550983[.]cc/
-hxxp://3d1e-4522-coinbase-listing-evm[.]pages[.]dev/
-hxxp://3ewkg-gjk-kopq-g3ehz-17-09-2026-hh[.]pages[.]dev/
-hxxp://58024120-062523065-pasy3ep-su2067d[.]pages[.]dev/
-hxxp://589189467-o91j3wm4v-2353914-zkxlhid[.]pages[.]dev/
-hxxp://8j073-4bd92-of7ih-e6oq-0zwn[.]pages[.]dev/
-hxxp://a670-4522-coinbase-listing-evm[.]pages[.]dev/
-hxxp://ads38[.]business-partner-center[.]com/
-hxxp://amazon-clone-web-zohaib-memons-projects[.]vercel[.]app/
+hxxp://00olh-pe2-12x8-3gmh3-10122026-aa[.]pages[.]dev/
+hxxp://01lup-e14-o2eb-og4ej-15122026-aa[.]pages[.]dev/
+hxxp://056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs[.]pages[.]dev/
+hxxp://098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5[.]pages[.]dev/
+hxxp://1904233531-soqeidqhv-533500944-qmqbfuqxx[.]pages[.]dev/
+hxxp://1u4j1-574-6mjv-6oo2h-15122026-aa[.]pages[.]dev/
+hxxp://235092066-51382625-mgir4t5d-jwgbtyn[.]pages[.]dev/
+hxxp://2500905321-42556298-vjeozaq-t84uc3s[.]pages[.]dev/
+hxxp://2fjo9-l40-0ntx-icgo1-11122026-aa[.]pages[.]dev/
+hxxp://2jwhy-joy-kf00-46vbt-12122026-aa[.]pages[.]dev/
+hxxp://33850380-kohbtzlk87-300088430-5r7bx25jcl[.]pages[.]dev/
+hxxp://43qo1ghhd3-8ur845yvg-6o8jv89-30950961[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -75,4 +70,21 @@ hxxp://amazon-clone-web-zohaib-memons-projects[.]vercel[.]app/
 # 2026-10-27
 
 1[.]14[.]181[.]139
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+176[.]121[.]51[.]1
+198[.]44[.]116[.]156
+8[.]160[.]179[.]57
 

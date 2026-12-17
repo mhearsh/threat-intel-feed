@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-17 09:28 UTC. 24 IOCs (url: 12, ip: 12); 17 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-17 18:07 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://00fjt-16q-dfug-oib2x-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://0lv7d-lsp-rg7o-5i6lz-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://101891[.]bet12121[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://2550983[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://3d1e-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://3ewkg-gjk-kopq-g3ehz-17-09-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://58024120-062523065-pasy3ep-su2067d[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://589189467-o91j3wm4v-2353914-zkxlhid[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://8j073-4bd92-of7ih-e6oq-0zwn[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://a670-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://ads38[.]business-partner-center[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://amazon-clone-web-zohaib-memons-projects[.]vercel[.]ap` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `102[.]135[.]110[.]39` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `104[.]152[.]52[.]110` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `104[.]152[.]52[.]112` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `hxxp://00olh-pe2-12x8-3gmh3-10122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://01lup-e14-o2eb-og4ej-15122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs[.]pages[.]dev` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5[.]pages[.]dev` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://1904233531-soqeidqhv-533500944-qmqbfuqxx[.]pages[.]de` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://1u4j1-574-6mjv-6oo2h-15122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://235092066-51382625-mgir4t5d-jwgbtyn[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://2500905321-42556298-vjeozaq-t84uc3s[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://2fjo9-l40-0ntx-icgo1-11122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://2jwhy-joy-kf00-46vbt-12122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://33850380-kohbtzlk87-300088430-5r7bx25jcl[.]pages[.]de` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://43qo1ghhd3-8ur845yvg-6o8jv89-30950961[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
