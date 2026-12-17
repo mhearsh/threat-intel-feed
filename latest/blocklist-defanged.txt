@@ -6,9 +6,23 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-16 20:18 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-17 00:02 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-17
+
+hxxp://1ed6-4522-coinbase-listing-evm[.]pages[.]dev/
+hxxp://2xqxz-d4y-1tc8-ljvpy-15122026-aa[.]pages[.]dev/
+hxxp://7qhq6-5fc-s4ym-g7o6f-13122026-aa[.]pages[.]dev/
+hxxp://access-leedger-crypto-wallet[.]typedream[.]app/
+hxxp://api[.]sxmyvip[.]com/
+hxxp://barcelotambor[.]hoteltodoincluido[.]org/
+hxxp://belquro-kxt-zenravi-a9x7dp52-ant[.]pages[.]dev/
+hxxp://dazkelo-zermari-murvuko-cu[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel
@@ -18,15 +32,7 @@
 hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.]dev/Best-Sellers-Health-Household-Personal-Care-Products/zgbs/hpc/3777891/ref=zg_bs_nav_hpc_1_120225718011
 hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.]dev/stores/page/6CB84381-6174-4614-8296-D569DCC03BF8
 hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.]dev/stores/page/8065B440-8FF1-4136-9D76-2252F86AE3F4
-hxxp://1ed6-4522-coinbase-listing-evm[.]pages[.]dev/
-hxxp://2xqxz-d4y-1tc8-ljvpy-15122026-aa[.]pages[.]dev/
-hxxp://7qhq6-5fc-s4ym-g7o6f-13122026-aa[.]pages[.]dev/
-hxxp://access-leedger-crypto-wallet[.]typedream[.]app/
-hxxp://api[.]sxmyvip[.]com/
-hxxp://barcelotambor[.]hoteltodoincluido[.]org/
-hxxp://belquro-kxt-zenravi-a9x7dp52-ant[.]pages[.]dev/
 hxxp://daftloginauth[.]com/signin/184bfa6bc250435a5d0b2b073bc8f31f?aiauCh6sRJMUHUPuAbX7q1UH9tFPcXQQNC00CodyXtBbs3D9WP
-hxxp://dazkelo-zermari-murvuko-cu[.]pages[.]dev/
 
 
 # Auto-Fetch-ThreatIntel

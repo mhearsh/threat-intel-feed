@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-16 20:18 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-17 00:02 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://1ed6-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://2xqxz-d4y-1tc8-ljvpy-15122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://7qhq6-5fc-s4ym-g7o6f-13122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://access-leedger-crypto-wallet[.]typedream[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://api[.]sxmyvip[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://barcelotambor[.]hoteltodoincluido[.]org/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://belquro-kxt-zenravi-a9x7dp52-ant[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://daftloginauth[.]com/signin/184bfa6bc250435a5d0b2b073b` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://dazkelo-zermari-murvuko-cu[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://1ed6-4522-coinbase-listing-evm[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://2xqxz-d4y-1tc8-ljvpy-15122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://7qhq6-5fc-s4ym-g7o6f-13122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://access-leedger-crypto-wallet[.]typedream[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://api[.]sxmyvip[.]com/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://barcelotambor[.]hoteltodoincluido[.]org/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://belquro-kxt-zenravi-a9x7dp52-ant[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://daftloginauth[.]com/signin/184bfa6bc250435a5d0b2b073b` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://dazkelo-zermari-murvuko-cu[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 | 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
