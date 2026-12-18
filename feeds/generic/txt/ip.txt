@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious IPv4 collection (score >= 50)                     #
 #  Format:  one IPv4 per line, not defanged; '#' = comment                    #
 #  Usage:   Firewall EDL (Palo Alto / FortiGate), SIEM                        #
-#  Updated: 2026-12-18 18:05 UTC   Count: 328   Expiry: 30 days               #
+#  Updated: 2026-12-18 23:04 UTC   Count: 328   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
