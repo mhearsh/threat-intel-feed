@@ -6,27 +6,35 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-17 23:42 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-18 08:27 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-17
+# 2026-12-18
 
-hxxp://00olh-pe2-12x8-3gmh3-10122026-aa[.]pages[.]dev/
-hxxp://01lup-e14-o2eb-og4ej-15122026-aa[.]pages[.]dev/
-hxxp://056e3fdlnj-a03clxe-uqlfmxisyu-dxt5vmkqs[.]pages[.]dev/
-hxxp://098974242-imz7o6h-6wtw3lu3ep-d34g6xhct5[.]pages[.]dev/
-hxxp://1904233531-soqeidqhv-533500944-qmqbfuqxx[.]pages[.]dev/
-hxxp://1u4j1-574-6mjv-6oo2h-15122026-aa[.]pages[.]dev/
-hxxp://235092066-51382625-mgir4t5d-jwgbtyn[.]pages[.]dev/
-hxxp://2500905321-42556298-vjeozaq-t84uc3s[.]pages[.]dev/
-hxxp://2fjo9-l40-0ntx-icgo1-11122026-aa[.]pages[.]dev/
-hxxp://2jwhy-joy-kf00-46vbt-12122026-aa[.]pages[.]dev/
-hxxp://33850380-kohbtzlk87-300088430-5r7bx25jcl[.]pages[.]dev/
-hxxp://43qo1ghhd3-8ur845yvg-6o8jv89-30950961[.]pages[.]dev/
+101[.]36[.]116[.]204
+102[.]220[.]160[.]146
+196[.]251[.]102[.]78
+209[.]99[.]185[.]98
+45[.]148[.]10[.]16
+64[.]89[.]160[.]67
+85[.]155[.]15[.]191
+94[.]26[.]88[.]73
+hxxp://0zyab-j1b-xgb8-o73o8-15122026-aa[.]pages[.]dev/
+hxxp://294115263-ms681hd5-r7770u7b7w-zrdmdash[.]pages[.]dev/
+hxxp://2gtqn-5jt-7p41-2yrwz-13122026-aa[.]pages[.]dev/
+hxxp://3210772-ygzktvdd-84358127-j7djk99au7[.]pages[.]dev/
+hxxp://62mo9-4ug-njsc-v65yr-6vr[.]pages[.]dev/
+hxxp://6hcz901m-czyilko-efkopcx-1864062[.]pages[.]dev/
+hxxp://6nwllnqo-yvritsrw-1qk4mcnbep-ywjvhtk16n[.]pages[.]dev/
+hxxp://7283941[.]amplify[.]app/
+hxxp://7th8g-rdg-c9y6-2yn3a-15122026-aa[.]pages[.]dev/
+hxxp://822269169-vkepa5m-ye6o20sr-vtvwsiv[.]pages[.]dev/
+hxxp://876163741-glifosgtdv-k87y5iq-kpktifjhpe[.]pages[.]dev/
+hxxp://97ee1[.]tailoper[.]at/cnbcard/web_sms_activate[.]php
 
 
 # Auto-Fetch-ThreatIntel
@@ -49,42 +57,4 @@ hxxp://43qo1ghhd3-8ur845yvg-6o8jv89-30950961[.]pages[.]dev/
 # 2026-11-02
 
 8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-101[.]42[.]255[.]92
-176[.]121[.]51[.]1
-198[.]44[.]116[.]156
-8[.]160[.]179[.]57
 

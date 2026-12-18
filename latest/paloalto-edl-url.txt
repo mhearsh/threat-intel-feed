@@ -6,9 +6,33 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-17 23:42 UTC   Count: 697   Expiry: 30 days               #
+#  Updated: 2026-12-18 08:27 UTC   Count: 697   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-18
+
+97ee1.tailoper.at/cnbcard/web_sms_activate.php
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-18
+
+0zyab-j1b-xgb8-o73o8-15122026-aa.pages.dev
+294115263-ms681hd5-r7770u7b7w-zrdmdash.pages.dev
+2gtqn-5jt-7p41-2yrwz-13122026-aa.pages.dev
+3210772-ygzktvdd-84358127-j7djk99au7.pages.dev
+62mo9-4ug-njsc-v65yr-6vr.pages.dev
+6hcz901m-czyilko-efkopcx-1864062.pages.dev
+6nwllnqo-yvritsrw-1qk4mcnbep-ywjvhtk16n.pages.dev
+7283941.amplify.app
+7th8g-rdg-c9y6-2yn3a-15122026-aa.pages.dev
+822269169-vkepa5m-ye6o20sr-vtvwsiv.pages.dev
+876163741-glifosgtdv-k87y5iq-kpktifjhpe.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -999,30 +1023,6 @@ bbymm-g18-ivxn-fqd57-16-09-2026-hh.pages.dev
 bptxq9m27-k6w3z8n-5j2d4g-vr71m.pages.dev
 bqzvn731-5m8w2xt-4j7d9g-rp5269.pages.dev
 couriersplease.addliiq.com
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-17
-
-admin.foroshgahma.com/rfp/proposal/shared/microsoft_passwordless_1787664630667.html
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-17
-
-00386.uk
-2345762334.lol
-41sid-6rw-8t9f-19xin-19-09-2026-hh.pages.dev
-7r69k-dlx-84aq-77gdy-19-09-2026-hh.pages.dev
-8jv1l-10f-icgs-fiurx-19-09-2026-hh.pages.dev
-8kuwb-uf0-n9ll-x9el9-19-09-2026-hh.pages.dev
-9gb2m-h3b-jvva-ygc1i-19-09-2026-hh.pages.dev
-access-ledgerz.typedream.app
-akbayonets.com
-burqelo-mpt-vanzari-t9d5xe31.pages.dev
-bxn1f-su8-j3vv-brkuc-19-09-2026-hh.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

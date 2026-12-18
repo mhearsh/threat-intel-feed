@@ -6,9 +6,16 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-17 23:42 UTC   Count: 57   Expiry: 30 days                #
+#  Updated: 2026-12-18 08:27 UTC   Count: 57   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-18
+
+97ee1.tailoper.at/cnbcard/web_sms_activate.php
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -191,11 +198,4 @@ allegrolokalnie.pl-oferta789618732.cfd/oferta/playstation-5-pro-2tb-12717a38
 # 2026-11-18
 
 claimyourrbux24kkofficial.blogspot.com/?m=1
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-17
-
-admin.foroshgahma.com/rfp/proposal/shared/microsoft_passwordless_1787664630667.html
 
