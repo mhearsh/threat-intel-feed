@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-19 08:34 UTC   Count: 697   Expiry: 30 days               #
+#  Updated: 2026-12-19 16:27 UTC   Count: 697   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,13 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-19
 
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0CJ4SH8CT/ref=emc_bcc_2_i
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0GJZSGLGK/ref=twister_B0HFMHP62H
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0GVW9LT3B/ref=twister_B0DJWRLJMD
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B08YRX7G1S/ref=zg_bs_g_166887011_d_sccl_26_cr/140-7626093-5512109
+8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return
+admissions.eelouniversity.org/js/made.in.china/membercenter.made-in-china.com/index.html
+arquitecturayp.cl/sitepro/gallery/lokoja/NutEmailLogin.shtml
 baseoptionstrad.top/blocklncglc.html
 
 
@@ -22,11 +29,16 @@ baseoptionstrad.top/blocklncglc.html
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-12-19
 
+0987665446446.weebly.com
+2022eyye.netlify.app
 2belb4cr8o-933649571-88308034-dlgiijc6.pages.dev
 2y2k8yhdr6-dlrql61kf2-797512189-m14c8o0ao.pages.dev
 36foy1i2vh-pz1srveb-pt22ox7h-d1lyya269.pages.dev
+3na-35z-o4l-tpk-37m-1e0u6w.pages.dev
+4fq9-4v0u-3i4f-q9ztx-vwb90b.pages.dev
 86244activejkl22web.weebly.com
 a974i-nbf-hs1k-7ej6r-12122026-aa.pages.dev
+altrico.sbs
 ama-brenk.pages.dev
 amazon-order-827b23.netlify.app
 bardumi-lazkori-cu19.pages.dev
@@ -993,9 +1005,7 @@ bervani-gld-felquza-p9t2fc35.pages.dev
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-11-19
 
-0121z3.ralind.at/trs
 9u1m2c-qw333agreg-mbtz1z2p8m9-qwxk.pages.dev/appeals/submit-appeal-form/return
-abnamro.mitarbeitervorteile.de/login.action
 agenciaricco.com/lang
 allegrolokalnie.pl-oferta789618732.cfd/oferta/playstation-5-pro-2tb-12717a38
 
@@ -1004,23 +1014,13 @@ allegrolokalnie.pl-oferta789618732.cfd/oferta/playstation-5-pro-2tb-12717a38
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-19
 
-0528173946-kx9m2q-7v1p.pages.dev
 0a09c-j80-i4cx-mvyql-20-09-2026-aa.pages.dev
-0vsc7-lfu-eek6-hj6ut-20-09-2026-aa.pages.dev
-1282-5288366075-n38-fdo7m-hj0mtzona.pages.dev
 1avpc1-cma00uzf0-intelligence-agentic-models.vercel.app
 1avpc1.vercel.app
 2buw1-8hi-vozo-7dm9k-19-09-2026-hh.pages.dev
 4nycp-gdp-62u1-svf3k-20-09-2026-hh.pages.dev
-7567e759-88a5-18c8-fa0f-docviewer.reynoldsjace5.workers.dev
-7vzk2-m91q4x-6p3d8n0-j5.pages.dev
 7xcgm-nbd-uuce-8wuvc-21-09-2026-hh.pages.dev
-80429175-zq6m3x-k8v1.pages.dev
-82m4hbje33-31835900-wszgg-6b0h6dc-2698536800.pages.dev
-8lwgo-9jea14w9t1-h3z2vy6awv-qvfldbxo-1pb4.pages.dev
-9c2w5n8-x1k7v4m3-q6d0p9.pages.dev
 9sitp-o1o-jvve-hme6j-20-09-2026-hh.pages.dev
-aawbf9-a66yth-q4sy-f30171tvh.pages.dev
 am.jpttt.biz
 appcoinsquare-login.typedream.app
 

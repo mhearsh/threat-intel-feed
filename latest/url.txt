@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-19 08:34 UTC   Count: 60   Expiry: 30 days                #
+#  Updated: 2026-12-19 16:27 UTC   Count: 65   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,13 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-19
 
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0CJ4SH8CT/ref=emc_bcc_2_i
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0GJZSGLGK/ref=twister_B0HFMHP62H
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0GVW9LT3B/ref=twister_B0DJWRLJMD
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B08YRX7G1S/ref=zg_bs_g_166887011_d_sccl_26_cr/140-7626093-5512109
+8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return
+admissions.eelouniversity.org/js/made.in.china/membercenter.made-in-china.com/index.html
+arquitecturayp.cl/sitepro/gallery/lokoja/NutEmailLogin.shtml
 baseoptionstrad.top/blocklncglc.html
 
 
@@ -196,9 +203,7 @@ caliginous.shop/uadpgjtc
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-11-19
 
-0121z3.ralind.at/trs
 9u1m2c-qw333agreg-mbtz1z2p8m9-qwxk.pages.dev/appeals/submit-appeal-form/return
-abnamro.mitarbeitervorteile.de/login.action
 agenciaricco.com/lang
 allegrolokalnie.pl-oferta789618732.cfd/oferta/playstation-5-pro-2tb-12717a38
 
