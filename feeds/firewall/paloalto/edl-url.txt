@@ -6,9 +6,18 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-19 16:27 UTC   Count: 65   Expiry: 30 days                #
+#  Updated: 2026-12-20 08:22 UTC   Count: 65   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-20
+
+8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-a
+bejewelled-cheesecake-296271.netlify.app/$T
+centuryautobody.com/century/NETZO
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -197,13 +206,4 @@ a.073202.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380
 ahv3ctpms4e.breakingnewsbroadcast.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380
 app-conbase.pro/login/exchange/index.php
 caliginous.shop/uadpgjtc
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-19
-
-9u1m2c-qw333agreg-mbtz1z2p8m9-qwxk.pages.dev/appeals/submit-appeal-form/return
-agenciaricco.com/lang
-allegrolokalnie.pl-oferta789618732.cfd/oferta/playstation-5-pro-2tb-12717a38
 

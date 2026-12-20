@@ -1,0 +1,25 @@
+// ============================================================================
+//  THREAT-INTEL-FEED - DAILY TOP IOCs HUNT (Defender XDR / Microsoft Sentinel)
+//  Purpose: hunt the top network IOCs (IPs, domains) over the last 7 days
+//  Updated: 2026-12-20 08:22 UTC   Count: 12   TLP:CLEAR
+//  FirstPublished = date the IOC first entered the feed (newest first)
+// ============================================================================
+let iocs = datatable(Indicator:string, Type:string, Family:string, FirstPublished:datetime) [
+    "104.152.52.100", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "104.152.52.102", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "104.152.52.115", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "104.152.52.120", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "104.152.52.220", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "104.152.52.237", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "176.65.132.66", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "45.138.12.204", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "77.90.185.87", "ip", "multi-blocklist", datetime(2026-12-20T07:26:39Z),
+    "47.239.109.26", "ip", "Cobaltstrike", datetime(2026-11-04T06:25:00Z),
+    "157.137.227.61", "ip", "Cobaltstrike", datetime(2026-11-03T21:06:11Z),
+    "68.183.236.229", "ip", "Cobaltstrike", datetime(2026-11-03T08:57:32Z)
+];
+let ips = iocs | where Type == "ip" | project Indicator;
+let doms = iocs | where Type == "domain" | project Indicator;
+DeviceNetworkEvents | where Timestamp > ago(7d)
+| where RemoteIP in (ips) or RemoteUrl has_any (doms)
+| project Timestamp, DeviceName, InitiatingProcessFileName, RemoteIP, RemoteUrl

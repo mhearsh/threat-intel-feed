@@ -1,0 +1,54 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-20 08:22 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-20
+
+104[.]152[.]52[.]100
+104[.]152[.]52[.]102
+104[.]152[.]52[.]115
+104[.]152[.]52[.]120
+104[.]152[.]52[.]220
+104[.]152[.]52[.]237
+176[.]65[.]132[.]66
+45[.]138[.]12[.]204
+77[.]90[.]185[.]87
+hxxp://2023-charter-communications-all-rights-reserved-106131[.]square[.]site/
+hxxp://3746566444[.]weebly[.]com/
+hxxp://47566wwww98888876www66677[.]weebly[.]com/
+hxxp://5dvsrfcccz[.]netlify[.]app/
+hxxp://8cw12-p3e-hfws-yg7zw-07122026-aa[.]pages[.]dev/appeals/submit-appeal-form/return/appeals/submit-a
+hxxp://bavmari-denkavi-lumriko[.]pages[.]dev/
+hxxp://bejewelled-cheesecake-296271[.]netlify[.]app/$T
+hxxp://bremdask-bizz-vlandvex-sklendrix[.]pages[.]dev/
+hxxp://btinternet-107509[.]weeblysite[.]com/
+hxxp://btinternetsdfghgjhkjl[.]weeblysite[.]com/
+hxxp://centuryautobody[.]com/century/NETZO
+hxxp://ceorsai[.]help/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+

@@ -6,9 +6,33 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-19 16:27 UTC   Count: 697   Expiry: 30 days               #
+#  Updated: 2026-12-20 08:22 UTC   Count: 697   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-20
+
+8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-a
+bejewelled-cheesecake-296271.netlify.app/$T
+centuryautobody.com/century/NETZO
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-20
+
+2023-charter-communications-all-rights-reserved-106131.square.site
+3746566444.weebly.com
+47566wwww98888876www66677.weebly.com
+5dvsrfcccz.netlify.app
+bavmari-denkavi-lumriko.pages.dev
+bremdask-bizz-vlandvex-sklendrix.pages.dev
+btinternet-107509.weeblysite.com
+btinternetsdfghgjhkjl.weeblysite.com
+ceorsai.help
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -999,30 +1023,6 @@ caliginous.shop/uadpgjtc
 alfabet88-xyz.pages.dev
 astonishing-rolypoly-1e06a3.netlify.app
 bervani-gld-felquza-p9t2fc35.pages.dev
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-19
-
-9u1m2c-qw333agreg-mbtz1z2p8m9-qwxk.pages.dev/appeals/submit-appeal-form/return
-agenciaricco.com/lang
-allegrolokalnie.pl-oferta789618732.cfd/oferta/playstation-5-pro-2tb-12717a38
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-19
-
-0a09c-j80-i4cx-mvyql-20-09-2026-aa.pages.dev
-1avpc1-cma00uzf0-intelligence-agentic-models.vercel.app
-1avpc1.vercel.app
-2buw1-8hi-vozo-7dm9k-19-09-2026-hh.pages.dev
-4nycp-gdp-62u1-svf3k-20-09-2026-hh.pages.dev
-7xcgm-nbd-uuce-8wuvc-21-09-2026-hh.pages.dev
-9sitp-o1o-jvve-hme6j-20-09-2026-hh.pages.dev
-am.jpttt.biz
-appcoinsquare-login.typedream.app
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

@@ -1,0 +1,25 @@
+value,type,family,score,band,sources,first_seen,mitre,first_published
+2023-charter-communications-all-rights-reserved-106131.square.site,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+3746566444.weebly.com,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+47566wwww98888876www66677.weebly.com,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+5dvsrfcccz.netlify.app,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-a,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+bavmari-denkavi-lumriko.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+bejewelled-cheesecake-296271.netlify.app/$T,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+bremdask-bizz-vlandvex-sklendrix.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+btinternet-107509.weeblysite.com,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+btinternetsdfghgjhkjl.weeblysite.com,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+centuryautobody.com/century/NETZO,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+ceorsai.help,url,phishing,60,medium,OpenPhish,2026-12-20T07:26:39Z,"T1566.002, T1056.003",2026-12-20T07:26:39Z
+104.152.52.100,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+104.152.52.102,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+104.152.52.115,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+104.152.52.120,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+104.152.52.220,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+104.152.52.237,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+176.65.132.66,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+45.138.12.204,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+77.90.185.87,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-20T07:26:39Z,"T1595, T1110",2026-12-20T07:26:39Z
+47.239.109.26,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-04T06:25:00Z,"T1071, T1105",2026-11-04T06:25:00Z
+157.137.227.61,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-03T21:06:11Z,"T1071, T1105",2026-11-03T21:06:11Z
+68.183.236.229,ip,Cobaltstrike,54,medium,C2IntelFeeds|ThreatFox,2026-11-03T08:57:32Z,"T1071, T1105",2026-11-03T08:57:32Z
