@@ -6,9 +6,20 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-20 08:22 UTC   Count: 65   Expiry: 30 days                #
+#  Updated: 2026-12-22 22:23 UTC   Count: 59   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-22
+
+121ae4.rialona.at/stakings/supserv.php
+121ae5.rialona.at/stakings
+54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form
+54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/favicon.icoappeals/submit-appeal-form
+54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/favicon.icoappeals/submit-appeal-form/appeals/submit-appeal-form/return
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -183,27 +194,4 @@ allegrolokalnie.pl-oferta-0731-3941-2931.sbs/playstation-portable/m8ujba1
 
 1xbetind.in/en/block-ie
 appiosmapsfind.rest/isignesp.php
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-22
-
-app-kleinanzeigen.de/login.php?state=zcbj6I2k31dKKgrAsLVBwIVFufHtbl4d8Sxs0WIfQo
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-20
-
-135461223.site/ru/398/65a9aee1-0f61-481c-84b6-9e33e820c828/67958
-135461223.site/ru/398/65a9aee1-0f61-481c-84b6-9e33e820c828/67958/x
-135461223.site/sv/398/27993601225059050-47757452063036/57884
-304838.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380
-304838.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380
-a.073202.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380
-a.073202.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380
-ahv3ctpms4e.breakingnewsbroadcast.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380
-app-conbase.pro/login/exchange/index.php
-caliginous.shop/uadpgjtc
 

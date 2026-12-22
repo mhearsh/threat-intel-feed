@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+http://0ff7yw-3ea-jmas-a24-ocvmt8.pages.dev/,hxxp://0ff7yw-3ea-jmas-a24-ocvmt8[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://1d5f-jkpz8s-f5t3z-1ko7a-bzi.pages.dev/,hxxp://1d5f-jkpz8s-f5t3z-1ko7a-bzi[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://2527621752-rdbl49buh8-2f00ve8xg-ete2v70c.pages.dev/,hxxp://2527621752-rdbl49buh8-2f00ve8xg-ete2v70c[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://342380405-saqrxsfkv-510569436-vmjubjzs.pages.dev/,hxxp://342380405-saqrxsfkv-510569436-vmjubjzs[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://3x1au-nskln3-rcl6u6-nsukh.pages.dev/,hxxp://3x1au-nskln3-rcl6u6-nsukh[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://4oi3dg-w9g-idu4l-ovj3-ghvg.pages.dev/,hxxp://4oi3dg-w9g-idu4l-ovj3-ghvg[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://4vdx5-r81d-ejbs2-1mm2-l7584.pages.dev/,hxxp://4vdx5-r81d-ejbs2-1mm2-l7584[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://4wpv-l5h-93tr-3t3hk-iib4s.pages.dev/,hxxp://4wpv-l5h-93tr-3t3hk-iib4s[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form,hxxp://54830012-h1dtystnf-6639540672-vzk4a1z[.]pages[.]dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/favicon.icoappeals/submit-appeal-form,hxxp://54830012-h1dtystnf-6639540672-vzk4a1z[.]pages[.]dev/favicon[.]icoappeals/submit-appeal-form,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/favicon.icoappeals/submit-appeal-form/appeals/submit-appeal-form/return,hxxp://54830012-h1dtystnf-6639540672-vzk4a1z[.]pages[.]dev/favicon[.]icoappeals/submit-appeal-form/appeals/submit-appeal-form/return,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+http://59i-zjzhas-uv218m-gg6c-9hf.pages.dev/,hxxp://59i-zjzhas-uv218m-gg6c-9hf[.]pages[.]dev/,url,phishing,60,2026-12-22T22:23Z,phishing;url;T1566.002;T1056.003,2026-12-22T22:23:32Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:23Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:05Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:59Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:23Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:11Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:05Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+1.14.181.139,1[.]14[.]181[.]139,ip,Cobalt Strike,54,2026-10-27T21:41Z,cobalt-strike;ip;T1071;T1105,2026-10-27T21:39:41Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:23Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:53Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
+8.160.179.57,8[.]160[.]179[.]57,ip,Cobalt Strike,54,2026-10-24T06:41Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:42:09Z
+101.42.255.92,101[.]42[.]255[.]92,ip,Cobalt Strike,54,2026-10-24T06:35Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
+38.76.190.209,38[.]76[.]190[.]209,ip,Cobalt Strike,54,2026-10-24T06:35Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:36:27Z
