@@ -6,9 +6,33 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-22 22:23 UTC   Count: 673   Expiry: 30 days               #
+#  Updated: 2026-12-23 00:23 UTC   Count: 673   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-23
+
+abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743
+abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html
+amazon-shopping-website.vercel.app/products/home-decoration
+amazon-shopping-website.vercel.app/products/mens-wathces
+amazon-shopping-website.vercel.app/products/skincare
+amazon-shopping-website.vercel.app/products/womens-bags
+amazon-shopping-website.vercel.app/products/womens-jewellery
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-23
+
+38vn36-q54w-23u4m-rwt0-xxe3qj.pages.dev
+5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq.pages.dev
+arubaitaliaspid.it
+bas.api.usps.zda.com
+binance-pnl.vercel.app
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -975,24 +999,6 @@ appiosmapsfind.rest/isignesp.php
 ab4577.craftum.io
 adorable-dodol-caf89a.netlify.app
 aifaf-ip2-zqte-oe8ld-25-10-2026-aa.pages.dev
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-22
-
-0gzqz-5r2-j5hq-7a9ty-14-09-2026-hh.pages.dev
-0t999-ijb-52fd-k4pcx-22-09-2026-hh.pages.dev
-0yoat-jjm-kyi0-lsp0f-23-10-2026-aa.pages.dev
-2s9ow-hdx-hm1g-pzxsc-23-10-2026-aa.pages.dev
-5o11d-u5g-e3zv-yyci4-23-10-2026-aa.pages.dev
-5y617-2kw-21zt-cuprd-21-10-2026-aa.pages.dev
-6y7xu-v9m-sbe9-jbuvu-20-10-2026-aa.pages.dev
-6yc8r-23v-aubn-4gjlq-23-10-2026-aa.pages.dev
-7barl-t62-qdnb-qem8p-21-10-2026-aa.pages.dev
-83x3c-7yk-y30r-r7ui3-22-10-2026-aa.pages.dev
-88ehs.tenantid472384782.sbs
-8orv3-r4p-ybg3-x4ism-21-10-2026-aa.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
