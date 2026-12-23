@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-23 00:23 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-23 05:27 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,17 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-23
 
+104[.]152[.]52[.]113
+141[.]98[.]9[.]121
+149[.]245[.]192[.]168
+45[.]148[.]10[.]62
+45[.]194[.]92[.]21
+45[.]194[.]92[.]36
+62[.]60[.]130[.]235
+62[.]60[.]130[.]57
+77[.]239[.]124[.]132
+80[.]94[.]92[.]69
+85[.]155[.]14[.]16
 hxxp://38vn36-q54w-23u4m-rwt0-xxe3qj[.]pages[.]dev/
 hxxp://5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq[.]pages[.]dev/
 hxxp://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/facebook[.]com-1024553743
@@ -34,57 +45,4 @@ hxxp://binance-pnl[.]vercel[.]app/
 # 2026-11-04
 
 47[.]239[.]109[.]26
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-03
-
-157[.]137[.]227[.]61
-68[.]183[.]236[.]229
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-02
-
-8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-101[.]42[.]255[.]92
-176[.]121[.]51[.]1
-38[.]76[.]190[.]209
-8[.]160[.]179[.]57
 
