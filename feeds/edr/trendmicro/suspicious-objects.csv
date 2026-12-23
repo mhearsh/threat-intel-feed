@@ -1,16 +1,4 @@
 Type,Object,Description
-URL,38vn36-q54w-23u4m-rwt0-xxe3qj.pages.dev,phishing score 60 (medium) added 2026-12-23
-URL,5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq.pages.dev,phishing score 60 (medium) added 2026-12-23
-URL,abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743,phishing score 60 (medium) added 2026-12-23
-URL,abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html,phishing score 60 (medium) added 2026-12-23
-URL,amazon-shopping-website.vercel.app/products/home-decoration,phishing score 60 (medium) added 2026-12-23
-URL,amazon-shopping-website.vercel.app/products/mens-wathces,phishing score 60 (medium) added 2026-12-23
-URL,amazon-shopping-website.vercel.app/products/skincare,phishing score 60 (medium) added 2026-12-23
-URL,amazon-shopping-website.vercel.app/products/womens-bags,phishing score 60 (medium) added 2026-12-23
-URL,amazon-shopping-website.vercel.app/products/womens-jewellery,phishing score 60 (medium) added 2026-12-23
-URL,arubaitaliaspid.it,phishing score 60 (medium) added 2026-12-23
-URL,bas.api.usps.zda.com,phishing score 60 (medium) added 2026-12-23
-URL,binance-pnl.vercel.app,phishing score 60 (medium) added 2026-12-23
 IP,104.152.52.113,multi-blocklist score 54 (medium) added 2026-12-23
 IP,141.98.9.121,multi-blocklist score 54 (medium) added 2026-12-23
 IP,149.245.192.168,multi-blocklist score 54 (medium) added 2026-12-23
@@ -22,4 +10,16 @@ IP,62.60.130.57,multi-blocklist score 54 (medium) added 2026-12-23
 IP,77.239.124.132,multi-blocklist score 54 (medium) added 2026-12-23
 IP,80.94.92.69,multi-blocklist score 54 (medium) added 2026-12-23
 IP,85.155.14.16,multi-blocklist score 54 (medium) added 2026-12-23
+URL,38vn36-q54w-23u4m-rwt0-xxe3qj.pages.dev,phishing score 54 (medium) added 2026-12-23
+URL,5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq.pages.dev,phishing score 54 (medium) added 2026-12-23
+URL,abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743,phishing score 54 (medium) added 2026-12-23
+URL,abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html,phishing score 54 (medium) added 2026-12-23
+URL,amazon-shopping-website.vercel.app/products/home-decoration,phishing score 54 (medium) added 2026-12-23
+URL,amazon-shopping-website.vercel.app/products/mens-wathces,phishing score 54 (medium) added 2026-12-23
+URL,amazon-shopping-website.vercel.app/products/skincare,phishing score 54 (medium) added 2026-12-23
+URL,amazon-shopping-website.vercel.app/products/womens-bags,phishing score 54 (medium) added 2026-12-23
+URL,amazon-shopping-website.vercel.app/products/womens-jewellery,phishing score 54 (medium) added 2026-12-23
+URL,arubaitaliaspid.it,phishing score 54 (medium) added 2026-12-23
+URL,bas.api.usps.zda.com,phishing score 54 (medium) added 2026-12-23
+URL,binance-pnl.vercel.app,phishing score 54 (medium) added 2026-12-23
 IP,47.239.109.26,Cobaltstrike score 54 (medium) added 2026-11-04

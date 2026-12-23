@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-23 05:27 UTC. 24 IOCs (url: 12, ip: 12); 23 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-23 08:32 UTC. 24 IOCs (ip: 12, url: 12); 11 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://38vn36-q54w-23u4m-rwt0-xxe3qj[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq[.]page` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/faceboo` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/faceboo` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://amazon-shopping-website[.]vercel[.]app/products/home-` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://amazon-shopping-website[.]vercel[.]app/products/mens-` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://amazon-shopping-website[.]vercel[.]app/products/skinc` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://amazon-shopping-website[.]vercel[.]app/products/women` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://amazon-shopping-website[.]vercel[.]app/products/women` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://arubaitaliaspid[.]it/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://bas[.]api[.]usps[.]zda[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://binance-pnl[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `104[.]152[.]52[.]113` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `141[.]98[.]9[.]121` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `149[.]245[.]192[.]168` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `104[.]152[.]52[.]113` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 2 | `141[.]98[.]9[.]121` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 3 | `149[.]245[.]192[.]168` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 4 | `45[.]148[.]10[.]62` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 5 | `45[.]194[.]92[.]21` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 6 | `45[.]194[.]92[.]36` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 7 | `62[.]60[.]130[.]235` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 8 | `62[.]60[.]130[.]57` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 9 | `77[.]239[.]124[.]132` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 10 | `80[.]94[.]92[.]69` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 11 | `85[.]155[.]14[.]16` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 12 | `hxxp://38vn36-q54w-23u4m-rwt0-xxe3qj[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `hxxp://5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq[.]page` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 14 | `hxxp://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/faceboo` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 15 | `hxxp://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/faceboo` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
