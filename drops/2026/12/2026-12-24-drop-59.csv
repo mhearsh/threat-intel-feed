@@ -1,0 +1,25 @@
+indicator,indicator_defanged,type,family,confidence,first_seen,tags,first_published
+104.251.181.244,104[.]251[.]181[.]244,ip,Cobalt Strike,66,2026-12-23T22:22Z,cobalt-strike;ip;T1071;T1105,2026-12-23T22:22:17Z
+104.251.181.245,104[.]251[.]181[.]245,ip,Cobalt Strike,66,2026-12-23T22:22Z,cobalt-strike;ip;T1071;T1105,2026-12-23T22:22:17Z
+http://12608828685-hquyqtrn-g10fpo6t-8snwyhp.pages.dev/,hxxp://12608828685-hquyqtrn-g10fpo6t-8snwyhp[.]pages[.]dev/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://19bdm85-a1ntd7z-czb4jlaw-2751134430.pages.dev/,hxxp://19bdm85-a1ntd7z-czb4jlaw-2751134430[.]pages[.]dev/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi.pages.dev/,hxxp://2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi[.]pages[.]dev/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://2s33pxg0rgu-77489825902-n033qqi14-iurjpof.pages.dev/,hxxp://2s33pxg0rgu-77489825902-n033qqi14-iurjpof[.]pages[.]dev/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://6au1-c7nmr1-swoo-r0f-iri.pages.dev/,hxxp://6au1-c7nmr1-swoo-r0f-iri[.]pages[.]dev/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://amazon-clone-demo.netlify.app/,hxxp://amazon-clone-demo[.]netlify[.]app/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://amzn-clone-yp.netlify.app/,hxxp://amzn-clone-yp[.]netlify[.]app/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://binance-withdrawal-hold.pages.dev/,hxxp://binance-withdrawal-hold[.]pages[.]dev/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://binance.cryptoagent.top/,hxxp://binance[.]cryptoagent[.]top/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://bulkreplace.com/,hxxp://bulkreplace[.]com/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://ceroppse.click/,hxxp://ceroppse[.]click/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+http://coda-top.eventzones.de/,hxxp://coda-top[.]eventzones[.]de/,url,phishing,60,2026-12-23T22:22Z,phishing;url;T1566.002;T1056.003,2026-12-23T22:22:17Z
+47.239.109.26,47[.]239[.]109[.]26,ip,Cobalt Strike,54,2026-11-04T06:22Z,cobalt-strike;ip;T1071;T1105,2026-11-04T06:25:00Z
+157.137.227.61,157[.]137[.]227[.]61,ip,Cobalt Strike,54,2026-11-03T21:04Z,cobalt-strike;ip;T1071;T1105,2026-11-03T21:06:11Z
+68.183.236.229,68[.]183[.]236[.]229,ip,Cobalt Strike,54,2026-11-03T08:58Z,cobalt-strike;ip;T1071;T1105,2026-11-03T08:57:32Z
+8.160.165.56,8[.]160[.]165[.]56,ip,Cobalt Strike,54,2026-11-02T05:22Z,cobalt-strike;ip;T1071;T1105,2026-11-02T05:22:13Z
+64.118.128.131,64[.]118[.]128[.]131,ip,Cobalt Strike,54,2026-11-01T00:10Z,cobalt-strike;ip;T1071;T1105,2026-11-01T00:11:13Z
+122.51.179.8,122[.]51[.]179[.]8,ip,Cobalt Strike,54,2026-10-28T06:04Z,cobalt-strike;ip;T1071;T1105,2026-10-28T06:05:17Z
+1.14.181.139,1[.]14[.]181[.]139,ip,Cobalt Strike,54,2026-10-27T21:40Z,cobalt-strike;ip;T1071;T1105,2026-10-27T21:39:41Z
+39.96.78.162,39[.]96[.]78[.]162,ip,Cobalt Strike,54,2026-10-26T21:22Z,cobalt-strike;ip;T1071;T1105,2026-10-26T21:22:53Z
+176.121.51.1,176[.]121[.]51[.]1,ip,Cobalt Strike,54,2026-10-24T18:52Z,cobalt-strike;ip;T1071;T1105,2026-10-24T18:53:10Z
+8.160.179.57,8[.]160[.]179[.]57,ip,Cobalt Strike,54,2026-10-24T06:40Z,cobalt-strike;ip;T1071;T1105,2026-10-24T06:42:09Z

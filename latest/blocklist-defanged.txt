@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-23 08:32 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-23 22:22 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,29 +15,20 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-23
 
-104[.]152[.]52[.]113
-141[.]98[.]9[.]121
-149[.]245[.]192[.]168
-45[.]148[.]10[.]62
-45[.]194[.]92[.]21
-45[.]194[.]92[.]36
-62[.]60[.]130[.]235
-62[.]60[.]130[.]57
-77[.]239[.]124[.]132
-80[.]94[.]92[.]69
-85[.]155[.]14[.]16
-hxxp://38vn36-q54w-23u4m-rwt0-xxe3qj[.]pages[.]dev/
-hxxp://5098855702-016094402-hghpcmrjsank-odpnjsrh4mxq[.]pages[.]dev/
-hxxp://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/facebook[.]com-1024553743
-hxxp://abc45-2[.]colemancarlo418htj2[.]workers[.]dev/facebook[.]com-1024553743[.]html
-hxxp://amazon-shopping-website[.]vercel[.]app/products/home-decoration
-hxxp://amazon-shopping-website[.]vercel[.]app/products/mens-wathces
-hxxp://amazon-shopping-website[.]vercel[.]app/products/skincare
-hxxp://amazon-shopping-website[.]vercel[.]app/products/womens-bags
-hxxp://amazon-shopping-website[.]vercel[.]app/products/womens-jewellery
-hxxp://arubaitaliaspid[.]it/
-hxxp://bas[.]api[.]usps[.]zda[.]com/
-hxxp://binance-pnl[.]vercel[.]app/
+104[.]251[.]181[.]244
+104[.]251[.]181[.]245
+hxxp://12608828685-hquyqtrn-g10fpo6t-8snwyhp[.]pages[.]dev/
+hxxp://19bdm85-a1ntd7z-czb4jlaw-2751134430[.]pages[.]dev/
+hxxp://2mofck2-1dcki6h2t-b2128ja8zx3-kz8cg0b9vi[.]pages[.]dev/
+hxxp://2s33pxg0rgu-77489825902-n033qqi14-iurjpof[.]pages[.]dev/
+hxxp://6au1-c7nmr1-swoo-r0f-iri[.]pages[.]dev/
+hxxp://amazon-clone-demo[.]netlify[.]app/
+hxxp://amzn-clone-yp[.]netlify[.]app/
+hxxp://binance-withdrawal-hold[.]pages[.]dev/
+hxxp://binance[.]cryptoagent[.]top/
+hxxp://bulkreplace[.]com/
+hxxp://ceroppse[.]click/
+hxxp://coda-top[.]eventzones[.]de/
 
 
 # Auto-Fetch-ThreatIntel
@@ -45,4 +36,55 @@ hxxp://binance-pnl[.]vercel[.]app/
 # 2026-11-04
 
 47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-27
+
+1[.]14[.]181[.]139
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+176[.]121[.]51[.]1
+8[.]160[.]179[.]57
 
