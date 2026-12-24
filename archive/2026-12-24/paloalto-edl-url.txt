@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-24 07:18 UTC   Count: 673   Expiry: 30 days               #
+#  Updated: 2026-12-24 15:10 UTC   Count: 673   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,15 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-24
 
+altimiembro.casa/in
+amazon-shopping-website.vercel.app/product/172
+amazon-shopping-website.vercel.app/product/173
+amazon-shopping-website.vercel.app/product/174
+amazon-shopping-website.vercel.app/product/175
+amazon-shopping-website.vercel.app/product/176
+amazon-shopping-website.vercel.app/product/44
+amazon-shopping-website.vercel.app/product/45
+amazon-shopping-website.vercel.app/product/47
 att-bonus.com.mx/?t=XTaNCspgNVRaU8r7
 
 
@@ -27,6 +36,9 @@ att-bonus.com.mx/?t=XTaNCspgNVRaU8r7
 6goecnl-amhcczmxhj-488096665-1562836688.pages.dev
 83818878855-9ngzhf9nje82-ci3rdn1-122371541.pages.dev
 90531393-afl9sipbb1-j7hcstl6dp-bkklknclr.pages.dev
+accediallatuaidentitaspid.it
+astonishing-dolphin-805ffe.netlify.app
+autosyncnet.pages.dev
 b1haa-84qml-dqk-dieqlr-rjvw.pages.dev
 b1m2tv0dk2-q2vu8a9m-7712577330-i5q7h28yp.pages.dev
 checkpoins-8.masonlailad1z419ocd1.workers.dev
@@ -977,25 +989,13 @@ binance-red-packet.vercel.app
 
 0yrlm-px5-b12s-tpgya-20-10-2026-aa.pages.dev
 1eq37-bsq-fpw7-6pici-29-09-2026-aa.pages.dev
-2248515.cc
-226kx-7n7-laha-1ipef-24-09-2026-hh.pages.dev
-2bced-bp8-c8uw-31hb4-27-10-2026-aa.pages.dev
 2u19d-hhl-bmem-2gl0a-30-09-2026-aa.pages.dev
-3ujv9-c55-efgd-jlhzc-25-10-2026-aa.pages.dev
-404266228-magcrhfm17-dcgwpbmpdrmp-xvxhdusviha.pages.dev
-487q4-18k-vtwo-uv49r-25-10-2026-aa.pages.dev
 58u2n-mnw-nd0y-d4ph0-16-10-2026-aa.pages.dev
 69c5r-2ka-vkd9-wvyae-30-09-2026-aa.pages.dev
 7bz5f-g8m-64td-qbcbx-19-10-2026-aa.pages.dev
-7ydox-3vv-i7u9-vuwxq-30-09-2026-aa.pages.dev
-82pri-qu2-dqx3-2fhm0-27-10-2026-aa.pages.dev
 8gtts-5rq-sfbu-9vtjn-18-10-2026-aa.pages.dev
 8r49s-94w-2s0p-yxxiz-30-09-2026-aa.pages.dev
-9290g-8xk-02az-ms4mv-24-10-2026-aa.pages.dev
 98j5o-emx-2676-lp5g4-30-09-2026-aa.pages.dev
-9o838-u7p-jrkd-4970f-26-10-2026-aa.pages.dev
-adozec.pages.dev
-agjl5-pnv-axfq-sy4ao-26-10-2026-aa.pages.dev
 ainuq-t60-cnpz-mtqoa-16-10-2026-aa.pages.dev
 aktiffkan-paylatterz.jmm.my.id
 att-103444-106506.square.site

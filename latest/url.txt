@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-24 07:18 UTC   Count: 65   Expiry: 30 days                #
+#  Updated: 2026-12-24 15:10 UTC   Count: 74   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,15 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-24
 
+altimiembro.casa/in
+amazon-shopping-website.vercel.app/product/172
+amazon-shopping-website.vercel.app/product/173
+amazon-shopping-website.vercel.app/product/174
+amazon-shopping-website.vercel.app/product/175
+amazon-shopping-website.vercel.app/product/176
+amazon-shopping-website.vercel.app/product/44
+amazon-shopping-website.vercel.app/product/45
+amazon-shopping-website.vercel.app/product/47
 att-bonus.com.mx/?t=XTaNCspgNVRaU8r7
 
 
