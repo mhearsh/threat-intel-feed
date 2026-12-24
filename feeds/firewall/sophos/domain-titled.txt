@@ -6,9 +6,26 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-23 22:22 UTC   Count: 608   Expiry: 30 days               #
+#  Updated: 2026-12-24 02:08 UTC   Count: 608   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-24
+
+1xz8kpd-386354777-9t75bslci-lmhspig.pages.dev
+2dkej-z58-hd0y-zmtzq-08122026-aa.pages.dev
+6goecnl-amhcczmxhj-488096665-1562836688.pages.dev
+83818878855-9ngzhf9nje82-ci3rdn1-122371541.pages.dev
+90531393-afl9sipbb1-j7hcstl6dp-bkklknclr.pages.dev
+b1haa-84qml-dqk-dieqlr-rjvw.pages.dev
+b1m2tv0dk2-q2vu8a9m-7712577330-i5q7h28yp.pages.dev
+checkpoins-8.masonlailad1z419ocd1.workers.dev
+ddyjsrbivz-9fllvjv-9776039-tgnern6e7z.pages.dev
+f1k5y-bjic9z-w8ap4-986wrw.pages.dev
+facebooklinksk.blogspot.com
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -785,23 +802,6 @@ agjl5-pnv-axfq-sy4ao-26-10-2026-aa.pages.dev
 ainuq-t60-cnpz-mtqoa-16-10-2026-aa.pages.dev
 aktiffkan-paylatterz.jmm.my.id
 att-103444-106506.square.site
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-23
-
-0ejrv-yqs-930t-qsltm-26-10-2026-aa.pages.dev
-17452.pokp.infinityfree.io
-6ew-sy7cl-xfj-lmjt-8elp-dlxaj9.pages.dev
-6n7r8-aff-thk8-0ov2b-26-10-2026-aa.pages.dev
-6u68z-kb8-zm0c-6j731-23-09-2026-hh.pages.dev
-6wocc-m8b-azdv-pc80b-26-10-2026-aa.pages.dev
-88yhj-5gz-a7u1-8gq06-26-10-2026-aa.pages.dev
-9y490-b25-jcnk-8mxuj-25-10-2026-aa.pages.dev
-ab4577.craftum.io
-adorable-dodol-caf89a.netlify.app
-aifaf-ip2-zqte-oe8ld-25-10-2026-aa.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
