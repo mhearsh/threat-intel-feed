@@ -6,9 +6,23 @@
 #  Purpose: IOC - Malicious IPv4 collection (score >= 50)                     #
 #  Format:  one IPv4 per line, not defanged; '#' = comment                    #
 #  Usage:   Firewall EDL (Palo Alto / FortiGate), SIEM                        #
-#  Updated: 2026-12-24 02:08 UTC   Count: 340   Expiry: 30 days               #
+#  Updated: 2026-12-24 09:27 UTC   Count: 348   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
+# C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
+# 2026-12-24
+
+101.36.106.134
+104.152.52.123
+104.152.52.128
+104.152.52.129
+104.152.52.135
+104.152.52.211
+141.98.9.24
+93.123.109.6
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + IPsum-L5 + Spamhaus-DROP

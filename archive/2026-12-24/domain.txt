@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-24 02:08 UTC   Count: 608   Expiry: 30 days               #
+#  Updated: 2026-12-24 07:18 UTC   Count: 608   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
