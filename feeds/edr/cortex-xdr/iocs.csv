@@ -1,13 +1,13 @@
 indicator,type,severity,expiration_date,comment,reputation,reliability
-102.220.163.141,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.104,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.105,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.137,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.139,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.143,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.144,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.228,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-104.152.52.231,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-2.57.122.181,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-209.99.191.217,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
-93.123.109.10,IP,MEDIUM,1800770374446,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+102.220.163.141,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.104,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.105,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.137,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.139,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.143,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.144,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.228,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+104.152.52.231,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+2.57.122.181,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+209.99.191.217,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
+93.123.109.10,IP,MEDIUM,1800786140496,multi-blocklist score 54 (medium) added 2026-12-25,BAD,C
