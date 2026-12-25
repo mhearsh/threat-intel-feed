@@ -6,9 +6,27 @@
 #  Purpose: IOC - Malicious IPv4 collection (score >= 50)                     #
 #  Format:  one IPv4 per line, not defanged; '#' = comment                    #
 #  Usage:   Firewall EDL (Palo Alto / FortiGate), SIEM                        #
-#  Updated: 2026-12-24 23:16 UTC   Count: 351   Expiry: 30 days               #
+#  Updated: 2026-12-25 05:59 UTC   Count: 359   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
+# C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
+# 2026-12-25
+
+102.220.163.141
+104.152.52.104
+104.152.52.105
+104.152.52.137
+104.152.52.139
+104.152.52.143
+104.152.52.144
+104.152.52.228
+104.152.52.231
+2.57.122.181
+209.99.191.217
+93.123.109.10
 
 
 # Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
@@ -436,18 +454,15 @@
 # C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
 # 2026-11-24
 
-101.36.121.22
 195.178.110.28
 45.198.224.170
 
 
-# Auto-Fetch-ThreatIntel: C2IntelFeeds + IPsum-L5 + Spamhaus-DROP
+# Auto-Fetch-ThreatIntel: C2IntelFeeds + Spamhaus-DROP
 # C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
 # 2026-11-23
 
-185.169.4.168
 23.132.164.13
-91.92.40.4
 
 
 # Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
@@ -456,7 +471,6 @@
 
 109.160.32.107
 172.94.9.55
-45.198.224.76
 
 
 # Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
@@ -484,7 +498,6 @@
 195.178.110.35
 36.255.97.240
 62.60.130.234
-91.92.42.178
 
 
 # Auto-Fetch-ThreatIntel: IPsum-L5 + Spamhaus-DROP
@@ -539,6 +552,7 @@
 # C2 & malware infrastructure / TLP:CLEAR - Threat Level: Medium
 # 2026-11-13
 
+104.152.52.213
 141.98.9.123
 209.99.186.17
 77.90.185.29

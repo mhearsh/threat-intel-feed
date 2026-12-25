@@ -6,91 +6,37 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-24 23:16 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-25 05:59 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-24
+# 2026-12-25
 
-hxxp://accediallatuaidentitaspid[.]it/
-hxxp://altimiembro[.]casa/in
-hxxp://amazon-shopping-website[.]vercel[.]app/product/172
-hxxp://amazon-shopping-website[.]vercel[.]app/product/173
-hxxp://amazon-shopping-website[.]vercel[.]app/product/174
-hxxp://amazon-shopping-website[.]vercel[.]app/product/175
-hxxp://amazon-shopping-website[.]vercel[.]app/product/176
-hxxp://amazon-shopping-website[.]vercel[.]app/product/44
-hxxp://amazon-shopping-website[.]vercel[.]app/product/45
-hxxp://amazon-shopping-website[.]vercel[.]app/product/47
-hxxp://astonishing-dolphin-805ffe[.]netlify[.]app/
-hxxp://autosyncnet[.]pages[.]dev/
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-23
-
-104[.]251[.]181[.]244
-104[.]251[.]181[.]245
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-04
-
-47[.]239[.]109[.]26
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-03
-
-157[.]137[.]227[.]61
-68[.]183[.]236[.]229
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-02
-
-8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-176[.]121[.]51[.]1
-8[.]160[.]179[.]57
+102[.]220[.]163[.]141
+104[.]152[.]52[.]104
+104[.]152[.]52[.]105
+104[.]152[.]52[.]137
+104[.]152[.]52[.]139
+104[.]152[.]52[.]143
+104[.]152[.]52[.]144
+104[.]152[.]52[.]228
+104[.]152[.]52[.]231
+209[.]99[.]191[.]217
+2[.]57[.]122[.]181
+93[.]123[.]109[.]10
+hxxp://1h8g5-z0m-yd8z-zf2da-08122026-aa[.]pages[.]dev/
+hxxp://23509035[.]cc/
+hxxp://adobesecureportal[.]pages[.]dev/
+hxxp://airbnb-next-mongodb[.]vercel[.]app/
+hxxp://download-bridge[.]zapier[.]app/
+hxxp://kervmelo-rulzari-mavdani[.]pages[.]dev/
+hxxp://kjhncreditfed-hallowed-expansionstaticfile-6b20e[.]wasmer[.]app/
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/createaccount
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/help-safety
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/search/communities
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/upgrades/robux
+hxxp://netflix-bolt[.]pages[.]dev/
 

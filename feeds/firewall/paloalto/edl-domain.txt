@@ -6,9 +6,23 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-24 23:16 UTC   Count: 599   Expiry: 30 days               #
+#  Updated: 2026-12-25 05:59 UTC   Count: 607   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-25
+
+1h8g5-z0m-yd8z-zf2da-08122026-aa.pages.dev
+23509035.cc
+adobesecureportal.pages.dev
+airbnb-next-mongodb.vercel.app
+download-bridge.zapier.app
+kervmelo-rulzari-mavdani.pages.dev
+kjhncreditfed-hallowed-expansionstaticfile-6b20e.wasmer.app
+netflix-bolt.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

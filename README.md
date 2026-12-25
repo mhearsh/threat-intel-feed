@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-24 23:16 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-25 05:59 UTC. 24 IOCs (url: 12, ip: 12); 24 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://accediallatuaidentitaspid[.]it/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://altimiembro[.]casa/in` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/172` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/173` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/174` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/175` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/176` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/44` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/45` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://amazon-shopping-website[.]vercel[.]app/product/47` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://astonishing-dolphin-805ffe[.]netlify[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://autosyncnet[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
-| 13 | `104[.]251[.]181[.]244` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `104[.]251[.]181[.]245` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `hxxp://1h8g5-z0m-yd8z-zf2da-08122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://23509035[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://adobesecureportal[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://airbnb-next-mongodb[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://download-bridge[.]zapier[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://kervmelo-rulzari-mavdani[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://kjhncreditfed-hallowed-expansionstaticfile-6b20e[.]wa` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/createaccount` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/help-safety` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/search/communi` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/upgrades/robux` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://netflix-bolt[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `102[.]220[.]163[.]141` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 14 | `104[.]152[.]52[.]104` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 15 | `104[.]152[.]52[.]105` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

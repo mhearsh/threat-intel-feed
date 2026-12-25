@@ -1,0 +1,25 @@
+value,type,family,score,band,sources,first_seen,mitre,first_published
+1h8g5-z0m-yd8z-zf2da-08122026-aa.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+23509035.cc,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+adobesecureportal.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+airbnb-next-mongodb.vercel.app,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+download-bridge.zapier.app,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+kervmelo-rulzari-mavdani.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+kjhncreditfed-hallowed-expansionstaticfile-6b20e.wasmer.app,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+marvelous-naiad-21f3ee.netlify.app/createaccount,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+marvelous-naiad-21f3ee.netlify.app/help-safety,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+marvelous-naiad-21f3ee.netlify.app/search/communities,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+marvelous-naiad-21f3ee.netlify.app/upgrades/robux,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+netflix-bolt.pages.dev,url,phishing,60,medium,OpenPhish,2026-12-25T05:59:31Z,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+102.220.163.141,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.104,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.105,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.137,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.139,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.143,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.144,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.228,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.231,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+2.57.122.181,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+209.99.191.217,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z
+93.123.109.10,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2026-12-25T05:59:31Z,"T1595, T1110",2026-12-25T05:59:31Z

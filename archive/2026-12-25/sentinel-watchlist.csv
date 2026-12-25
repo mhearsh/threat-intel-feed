@@ -1,0 +1,25 @@
+Indicator,Type,Family,Score,Band,Mitre,FirstPublished
+http://1h8g5-z0m-yd8z-zf2da-08122026-aa.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://23509035.cc/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://adobesecureportal.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://airbnb-next-mongodb.vercel.app/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://download-bridge.zapier.app/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://kervmelo-rulzari-mavdani.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://kjhncreditfed-hallowed-expansionstaticfile-6b20e.wasmer.app/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://marvelous-naiad-21f3ee.netlify.app/createaccount,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://marvelous-naiad-21f3ee.netlify.app/help-safety,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://marvelous-naiad-21f3ee.netlify.app/search/communities,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://marvelous-naiad-21f3ee.netlify.app/upgrades/robux,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+http://netflix-bolt.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2026-12-25T05:59:31Z
+102.220.163.141,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.104,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.105,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.137,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.139,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.143,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.144,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.228,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+104.152.52.231,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+2.57.122.181,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+209.99.191.217,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z
+93.123.109.10,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-25T05:59:31Z

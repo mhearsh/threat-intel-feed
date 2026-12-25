@@ -6,9 +6,19 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-24 23:16 UTC   Count: 74   Expiry: 30 days                #
+#  Updated: 2026-12-25 05:59 UTC   Count: 78   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-25
+
+marvelous-naiad-21f3ee.netlify.app/createaccount
+marvelous-naiad-21f3ee.netlify.app/help-safety
+marvelous-naiad-21f3ee.netlify.app/search/communities
+marvelous-naiad-21f3ee.netlify.app/upgrades/robux
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

@@ -1,0 +1,42 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-25 05:59 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-25
+
+102[.]220[.]163[.]141
+104[.]152[.]52[.]104
+104[.]152[.]52[.]105
+104[.]152[.]52[.]137
+104[.]152[.]52[.]139
+104[.]152[.]52[.]143
+104[.]152[.]52[.]144
+104[.]152[.]52[.]228
+104[.]152[.]52[.]231
+209[.]99[.]191[.]217
+2[.]57[.]122[.]181
+93[.]123[.]109[.]10
+hxxp://1h8g5-z0m-yd8z-zf2da-08122026-aa[.]pages[.]dev/
+hxxp://23509035[.]cc/
+hxxp://adobesecureportal[.]pages[.]dev/
+hxxp://airbnb-next-mongodb[.]vercel[.]app/
+hxxp://download-bridge[.]zapier[.]app/
+hxxp://kervmelo-rulzari-mavdani[.]pages[.]dev/
+hxxp://kjhncreditfed-hallowed-expansionstaticfile-6b20e[.]wasmer[.]app/
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/createaccount
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/help-safety
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/search/communities
+hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/upgrades/robux
+hxxp://netflix-bolt[.]pages[.]dev/
+

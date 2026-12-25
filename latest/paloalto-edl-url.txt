@@ -6,9 +6,33 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-24 23:16 UTC   Count: 673   Expiry: 30 days               #
+#  Updated: 2026-12-25 05:59 UTC   Count: 685   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-25
+
+marvelous-naiad-21f3ee.netlify.app/createaccount
+marvelous-naiad-21f3ee.netlify.app/help-safety
+marvelous-naiad-21f3ee.netlify.app/search/communities
+marvelous-naiad-21f3ee.netlify.app/upgrades/robux
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-25
+
+1h8g5-z0m-yd8z-zf2da-08122026-aa.pages.dev
+23509035.cc
+adobesecureportal.pages.dev
+airbnb-next-mongodb.vercel.app
+download-bridge.zapier.app
+kervmelo-rulzari-mavdani.pages.dev
+kjhncreditfed-hallowed-expansionstaticfile-6b20e.wasmer.app
+netflix-bolt.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
