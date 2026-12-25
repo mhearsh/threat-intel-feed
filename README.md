@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-25 10:22 UTC. 24 IOCs (url: 12, ip: 12); 24 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-25 18:57 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://1h8g5-z0m-yd8z-zf2da-08122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://23509035[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://adobesecureportal[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://airbnb-next-mongodb[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://download-bridge[.]zapier[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://kervmelo-rulzari-mavdani[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://kjhncreditfed-hallowed-expansionstaticfile-6b20e[.]wa` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/createaccount` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/help-safety` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/search/communi` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://marvelous-naiad-21f3ee[.]netlify[.]app/upgrades/robux` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://netflix-bolt[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `102[.]220[.]163[.]141` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `104[.]152[.]52[.]104` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `104[.]152[.]52[.]105` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `hxxp://23761dsboards-62121sttingsdvice[.]74-163-88-173[.]cpa` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://365fvg003x[.]cc/?shareName=www[.]365fg8963fb[.]cc` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://816686050-176429476-vvcpiheb-w6le8p2-4404176670[.]pag` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://activar-124-198-132-135[.]sslip[.]io/buzon/wps[.]port` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://appsi[.]acherontamovebo[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://appsi[.]acherontamovebo[.]com/auth/login[.]html` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://cebeom[.]help/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://ceroppse[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://cerrsse[.]click/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://cerrsse[.]help/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://ceteise[.]click/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://claim-alert-verify-esl[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `104[.]251[.]181[.]244` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `104[.]251[.]181[.]245` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-25 10:22 UTC   Count: 78   Expiry: 30 days                #
+#  Updated: 2026-12-25 18:57 UTC   Count: 82   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,10 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-25
 
+23761dsboards-62121sttingsdvice.74-163-88-173.cpanel.site/dash/microcoklogin.php?c_ds_na=GN4LAtdKVHqFzI4oSJ5kqX7sET3JeIWkGq45L08T1p
+365fvg003x.cc/?shareName=www.365fg8963fb.cc
+activar-124-198-132-135.sslip.io/buzon/wps.portal
+appsi.acherontamovebo.com/auth/login.html
 marvelous-naiad-21f3ee.netlify.app/createaccount
 marvelous-naiad-21f3ee.netlify.app/help-safety
 marvelous-naiad-21f3ee.netlify.app/search/communities

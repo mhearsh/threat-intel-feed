@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-25 10:22 UTC   Count: 673   Expiry: 30 days               #
+#  Updated: 2026-12-25 18:57 UTC   Count: 685   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,10 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-25
 
+23761dsboards-62121sttingsdvice.74-163-88-173.cpanel.site/dash/microcoklogin.php?c_ds_na=GN4LAtdKVHqFzI4oSJ5kqX7sET3JeIWkGq45L08T1p
+365fvg003x.cc/?shareName=www.365fg8963fb.cc
+activar-124-198-132-135.sslip.io/buzon/wps.portal
+appsi.acherontamovebo.com/auth/login.html
 marvelous-naiad-21f3ee.netlify.app/createaccount
 marvelous-naiad-21f3ee.netlify.app/help-safety
 marvelous-naiad-21f3ee.netlify.app/search/communities
@@ -27,8 +31,16 @@ marvelous-naiad-21f3ee.netlify.app/upgrades/robux
 
 1h8g5-z0m-yd8z-zf2da-08122026-aa.pages.dev
 23509035.cc
+816686050-176429476-vvcpiheb-w6le8p2-4404176670.pages.dev
 adobesecureportal.pages.dev
 airbnb-next-mongodb.vercel.app
+appsi.acherontamovebo.com
+cebeom.help
+ceroppse.cfd
+cerrsse.click
+cerrsse.help
+ceteise.click
+claim-alert-verify-esl.cfd
 download-bridge.zapier.app
 kervmelo-rulzari-mavdani.pages.dev
 kjhncreditfed-hallowed-expansionstaticfile-6b20e.wasmer.app
