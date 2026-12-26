@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-26 00:21 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-26 07:23 UTC. 24 IOCs (ip: 12, url: 12); 6 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://574839129[.]amplify[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://antenorreis[.]com[.]br/z2tagoogle[.]html` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://b35-62[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://claim-alert-verify-esl-org[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://claim-alert-verify-esl[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://coinbases-support[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://conservation-center[.]pages[.]dev/appeals/submit-appe` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://dc-locksmithservice[.]com/ft/mark` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://esl-org-msg-claim-verify[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://esl-org-txt-claim-verify[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://h8[.]amorevip[.]vip/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://instagramfeed[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `104[.]251[.]181[.]244` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `104[.]251[.]181[.]245` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `101[.]36[.]107[.]13` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 2 | `101[.]36[.]118[.]106` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 3 | `104[.]152[.]52[.]240` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 4 | `104[.]152[.]52[.]241` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 5 | `45[.]194[.]92[.]200` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 6 | `91[.]92[.]40[.]86` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 7 | `hxxp://574839129[.]amplify[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://antenorreis[.]com[.]br/z2tagoogle[.]html` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://b35-62[.]com/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://claim-alert-verify-esl-org[.]sbs/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://claim-alert-verify-esl[.]sbs/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://coinbases-support[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `hxxp://conservation-center[.]pages[.]dev/appeals/submit-appe` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 14 | `hxxp://dc-locksmithservice[.]com/ft/mark` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 15 | `hxxp://esl-org-msg-claim-verify[.]cfd/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

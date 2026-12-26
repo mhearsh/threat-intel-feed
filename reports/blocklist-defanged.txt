@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-26 00:21 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-26 07:23 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,6 +15,12 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-26
 
+101[.]36[.]107[.]13
+101[.]36[.]118[.]106
+104[.]152[.]52[.]240
+104[.]152[.]52[.]241
+45[.]194[.]92[.]200
+91[.]92[.]40[.]86
 hxxp://574839129[.]amplify[.]app/
 hxxp://antenorreis[.]com[.]br/z2tagoogle[.]html
 hxxp://b35-62[.]com/
@@ -57,40 +63,4 @@ hxxp://instagramfeed[.]pages[.]dev/
 # 2026-11-02
 
 8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-101[.]42[.]255[.]92
-8[.]160[.]179[.]57
 
