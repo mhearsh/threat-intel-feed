@@ -1,13 +1,7 @@
 indicator,type,severity,expiration_date,comment,reputation,reliability
-101.36.107.13,IP,MEDIUM,1800873991579,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
-101.36.118.106,IP,MEDIUM,1800873991579,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
-104.152.52.240,IP,MEDIUM,1800873991579,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
-104.152.52.241,IP,MEDIUM,1800873991579,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
-45.194.92.200,IP,MEDIUM,1800873991579,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
-91.92.40.86,IP,MEDIUM,1800873991579,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
-104.251.181.244,IP,MEDIUM,1800873991579,Cobaltstrike score 54 (medium) added 2026-12-23,BAD,C
-104.251.181.245,IP,MEDIUM,1800873991579,Cobaltstrike score 54 (medium) added 2026-12-23,BAD,C
-47.239.109.26,IP,MEDIUM,1800873991579,Cobaltstrike score 54 (medium) added 2026-11-04,BAD,C
-157.137.227.61,IP,MEDIUM,1800873991579,Cobaltstrike score 54 (medium) added 2026-11-03,BAD,C
-68.183.236.229,IP,MEDIUM,1800873991579,Cobaltstrike score 54 (medium) added 2026-11-03,BAD,C
-8.160.165.56,IP,MEDIUM,1800873991579,Cobaltstrike score 54 (medium) added 2026-11-02,BAD,C
+101.36.107.13,IP,MEDIUM,1800881406870,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
+101.36.118.106,IP,MEDIUM,1800881406870,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
+104.152.52.240,IP,MEDIUM,1800881406870,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
+104.152.52.241,IP,MEDIUM,1800881406870,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
+45.194.92.200,IP,MEDIUM,1800881406870,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C
+91.92.40.86,IP,MEDIUM,1800881406870,multi-blocklist score 54 (medium) added 2026-12-26,BAD,C

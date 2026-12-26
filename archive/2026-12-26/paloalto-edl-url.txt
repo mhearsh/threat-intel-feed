@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-26 10:46 UTC   Count: 685   Expiry: 30 days               #
+#  Updated: 2026-12-26 12:50 UTC   Count: 685   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -15,9 +15,15 @@
 # Malware payload URLs / TLP:CLEAR - Threat Level: Medium
 # 2026-12-26
 
+121ae4.rialona.at/stakings/cab397sk.php
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B0F4TVLFVZ/ref=zg_bs_g_5782436011_d_sccl_22_cr/132-7081483-3716722
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/ref=ap_frn_logo
+a5t4m-ner-guf4-cl401-06122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return
 antenorreis.com.br/z2tagoogle.html
 conservation-center.pages.dev/appeals/submit-appeal-form/return
 dc-locksmithservice.com/ft/mark
+es-veikata.vstn.lat/swedbank/loading.php?token=030a0b0d68912dc30cd0299f7599a295ea266f7fe40791ac08ef250521878936
+future-web.it/tr
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -25,14 +31,20 @@ dc-locksmithservice.com/ft/mark
 # 2026-12-26
 
 574839129.amplify.app
+7ypotmlr79jx-yrx7620-2y1cfftw6-6636961315.pages.dev
+account.asasbafsddsfa.pro
 b35-62.com
+ceoerap.click
 claim-alert-verify-esl-org.sbs
 claim-alert-verify-esl.sbs
 coinbases-support.vercel.app
+davluko-zermari-kavzelo.pages.dev
 esl-org-msg-claim-verify.cfd
 esl-org-txt-claim-verify.sbs
 h8.amorevip.vip
+hub-epargne-vercel.vercel.app
 instagramfeed.pages.dev
+investigate-record-48de.s3348.workers.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -990,13 +1002,6 @@ bradesco.especialistajuridico.digital
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
-# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
-# 2026-11-26
-
-allegrolokalnie.pl-oferta-0731-3941-2931.sbs/playstation-portable/m8ujba1
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-11-26
 
@@ -1004,25 +1009,14 @@ allegrolokalnie.pl-oferta-0731-3941-2931.sbs/playstation-portable/m8ujba1
 0m0rw-h0t-s3jh-twlfj-02-10-2026-hh.pages.dev
 112acil112acil112acil.duckdns.org
 1kotr-dpk-w37g-m5q15-07-10-2026-aa.pages.dev
-2017-facebook.blogspot.com
-20o0u-wdk-56sw-cw8bw-04-10-2026-hh.pages.dev
 4cy5f-9gs-rjx7-rrrpp-01-11-2026-aa.pages.dev
 5mkgl-zh4-skew-hphfl-01-11-2026-aa.pages.dev
 709r5-nk6-te8k-w8kx7-01-11-2026-aa.pages.dev
-7v6wl-584-9n96-1i02j-03-10-2026-hh.pages.dev
 7zs3ar-q00t7yicc-intelligence-agentic-models.vercel.app
 8iwkh-9zh-gifa-8ttzr-01-11-2026-aa.pages.dev
-8wvoj-dt4-av45-krx9n-27-09-2026-hh.pages.dev
-8xv5s-ft5-cyou-g77aw-27-09-2026-hh.pages.dev
 96ptl-7ca-vgjo-4cf1s-07-10-2026-aa.pages.dev
 99bug-39w-r1t9-kgh66-08-10-2026-aa.pages.dev
-9tvyd-wgn-0sax-uky6z-28-09-2026-hh.pages.dev
 adylz-8zy-sx86-9gbt1-01-11-2026-aa.pages.dev
-atth8-nkq-auj6-1ueu6-27-09-2026-hh.pages.dev
-bdajm-uc4-w950-7a5r8-28-09-2026-hh.pages.dev
-beta-instagram.vercel.app
-binance-promo-code.vercel.app
-binance-red-packet.vercel.app
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
