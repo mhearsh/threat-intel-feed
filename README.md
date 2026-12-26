@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-26 12:50 UTC. 18 IOCs (url: 12, ip: 6); 18 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-26 23:33 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://121ae4[.]rialona[.]at/stakings/cab397sk[.]php` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://7ypotmlr79jx-yrx7620-2y1cfftw6-6636961315[.]pages[.]d` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/appeal` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://account[.]asasbafsddsfa[.]pro/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://ceoerap[.]click/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://davluko-zermari-kavzelo[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://es-veikata[.]vstn[.]lat/swedbank/loading[.]php?token=` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://future-web[.]it/tr/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://hub-epargne-vercel[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://investigate-record-48de[.]s3348[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `101[.]36[.]107[.]13` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `101[.]36[.]118[.]106` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `104[.]152[.]52[.]240` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `hxxp://121ae4[.]rialona[.]at/stakings/cab397sk[.]php` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://7ypotmlr79jx-yrx7620-2y1cfftw6-6636961315[.]pages[.]d` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/appeal` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://account[.]asasbafsddsfa[.]pro/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://ceoerap[.]click/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://davluko-zermari-kavzelo[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://es-veikata[.]vstn[.]lat/swedbank/loading[.]php?token=` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://future-web[.]it/tr/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://hub-epargne-vercel[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://investigate-record-48de[.]s3348[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
