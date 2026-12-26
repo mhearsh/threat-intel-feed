@@ -6,9 +6,18 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-25 18:57 UTC   Count: 82   Expiry: 30 days                #
+#  Updated: 2026-12-26 00:21 UTC   Count: 85   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-26
+
+antenorreis.com.br/z2tagoogle.html
+conservation-center.pages.dev/appeals/submit-appeal-form/return
+dc-locksmithservice.com/ft/mark
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

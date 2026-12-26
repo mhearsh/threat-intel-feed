@@ -1,0 +1,241 @@
+###############################################################################
+#                                                                             #
+#                              MALICIOUS URL FEED                             #
+#             Phishing / Malware Delivery URLs (threat-intel-feed)            #
+#                                                                             #
+#  Purpose: IOC - Malicious URL collection (score >= 50)                      #
+#  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
+#  Usage:   Web proxy / firewall URL EDL                                      #
+#  Updated: 2026-12-26 00:21 UTC   Count: 85   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-26
+
+antenorreis.com.br/z2tagoogle.html
+conservation-center.pages.dev/appeals/submit-appeal-form/return
+dc-locksmithservice.com/ft/mark
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-25
+
+23761dsboards-62121sttingsdvice.74-163-88-173.cpanel.site/dash/microcoklogin.php?c_ds_na=GN4LAtdKVHqFzI4oSJ5kqX7sET3JeIWkGq45L08T1p
+365fvg003x.cc/?shareName=www.365fg8963fb.cc
+activar-124-198-132-135.sslip.io/buzon/wps.portal
+appsi.acherontamovebo.com/auth/login.html
+marvelous-naiad-21f3ee.netlify.app/createaccount
+marvelous-naiad-21f3ee.netlify.app/help-safety
+marvelous-naiad-21f3ee.netlify.app/search/communities
+marvelous-naiad-21f3ee.netlify.app/upgrades/robux
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-24
+
+altimiembro.casa/in
+amazon-shopping-website.vercel.app/product/172
+amazon-shopping-website.vercel.app/product/173
+amazon-shopping-website.vercel.app/product/174
+amazon-shopping-website.vercel.app/product/175
+amazon-shopping-website.vercel.app/product/176
+amazon-shopping-website.vercel.app/product/44
+amazon-shopping-website.vercel.app/product/45
+amazon-shopping-website.vercel.app/product/47
+att-bonus.com.mx/?t=XTaNCspgNVRaU8r7
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-23
+
+abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743
+abc45-2.colemancarlo418htj2.workers.dev/facebook.com-1024553743.html
+amazon-shopping-website.vercel.app/products/home-decoration
+amazon-shopping-website.vercel.app/products/mens-wathces
+amazon-shopping-website.vercel.app/products/skincare
+amazon-shopping-website.vercel.app/products/womens-bags
+amazon-shopping-website.vercel.app/products/womens-jewellery
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-22
+
+121ae4.rialona.at/stakings/supserv.php
+121ae5.rialona.at/stakings
+54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form
+54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/favicon.icoappeals/submit-appeal-form
+54830012-h1dtystnf-6639540672-vzk4a1z.pages.dev/favicon.icoappeals/submit-appeal-form/appeals/submit-appeal-form/return
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-20
+
+8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-a
+bejewelled-cheesecake-296271.netlify.app/$T
+centuryautobody.com/century/NETZO
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-19
+
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0CJ4SH8CT/ref=emc_bcc_2_i
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0GJZSGLGK/ref=twister_B0HFMHP62H
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/dp/B0GVW9LT3B/ref=twister_B0DJWRLJMD
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/product-reviews/B08YRX7G1S/ref=zg_bs_g_166887011_d_sccl_26_cr/140-7626093-5512109
+8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return
+admissions.eelouniversity.org/js/made.in.china/membercenter.made-in-china.com/index.html
+arquitecturayp.cl/sitepro/gallery/lokoja/NutEmailLogin.shtml
+baseoptionstrad.top/blocklncglc.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-18
+
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/gp/bestsellers/beauty/ref=pd_zg_ts_beauty
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/portal/customer-reviews/srp/-/R2DHB7BPDAL2OE
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/portal/customer-reviews/srp/-/RDOL6OHHLYF7D
+97ee1.tailoper.at/cnbcard/web_sms_activate.php
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-16
+
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/Best-Sellers-Health-Household-Personal-Care-Products/zgbs/hpc/3777891/ref=zg_bs_nav_hpc_1_120225718011
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/6CB84381-6174-4614-8296-D569DCC03BF8
+17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/8065B440-8FF1-4136-9D76-2252F86AE3F4
+daftloginauth.com/signin/184bfa6bc250435a5d0b2b073bc8f31f?aiauCh6sRJMUHUPuAbX7q1UH9tFPcXQQNC00CodyXtBbs3D9WP
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-15
+
+carsscanned.ebaymclaren-austin.eventshouse.app/microsite
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-14
+
+97zz2.sazivann.at/cnbcard
+bet63-76.com/about/cookies
+bet63-76.com/about/deposit
+bet63-76.com/about/us
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-13
+
+ew-uniswap.vercel.app/portfolio/nfts
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-11
+
+365fvg003x.cc/?shareName=365ijn8658.cc
+akalabar.com.br/installer/index.html
+aliadocorporativo.co/Korea.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-10
+
+adobe45-document-folder455.blogspot.com/p/adobe-document-view.html
+adobevariesfilepreviewfromteam.s3.us-central-1.ionoscloud.com/pdfstemailnick.html
+agbolumo.pages.dev/acc/membercenter.made-in-china.com
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-09
+
+142cee2.xelasiz.at/referal/zipo1hs.php
+daftloginauth.com/signin/9ba12bd284c6ff583c771b58a5f0841e?jPc0K3wYqzP4VsMLbYVypkNW2NRPs1j5MaclW2HZQ7GzuNGuQG
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-07
+
+adbdocsmzxfilesaxxczsaepdfdocxanma.pages.dev/iindex
+click.carlowork.com/midmodmn
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-06
+
+365.505-606-707-808-909.365965.top/m
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-05
+
+0365dd.com/sport/174
+365.qwe123-asd456-zxc789.365601.top/m/home
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-03
+
+24sibas.ru/assets/images/MM/general.html
+app-trezor-starts.pages.dev/robots.txt
+authorized-partner-number41.netlify.app/privacy-center
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-02
+
+2873864079789840413.alertas-de-viaje.mx/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6
+3476419080589785658.allaccess.xyz/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6
+alertas-de-viaje.mx/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-01
+
+121hiu.senes.at/stakings/?b=YTo0OntzOjU6ImxhYmVsIjtzOjA6IiI7czozOiJ1c3IiO2k6NDY3O3M6NDoibm9wZCI7czoxNDoicnNzMi5zYXlsZXIuYXQiO3M6MToibyI7aToxMTM2O30=
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-30
+
+127ky.com/index.html
+adbodocxonpdffilleessdmbnoiunvsewaonvsazxm.pages.dev/iindex
+cf.780411.xyz/accessibility/microsoft-365
+dvffv.blogspot.com/?m=1
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-29
+
+allegrolokalnie.oferta2568902.top/xbox-series-x-1tb-z-padem/k31rko7
+bucolic-empanada-56167f.netlify.app/login/login.html
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-11-26
+
+allegrolokalnie.pl-oferta-0731-3941-2931.sbs/playstation-portable/m8ujba1
+

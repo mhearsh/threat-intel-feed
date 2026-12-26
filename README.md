@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-25 18:57 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-26 00:21 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://23761dsboards-62121sttingsdvice[.]74-163-88-173[.]cpa` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://365fvg003x[.]cc/?shareName=www[.]365fg8963fb[.]cc` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://816686050-176429476-vvcpiheb-w6le8p2-4404176670[.]pag` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://activar-124-198-132-135[.]sslip[.]io/buzon/wps[.]port` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://appsi[.]acherontamovebo[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://appsi[.]acherontamovebo[.]com/auth/login[.]html` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://cebeom[.]help/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://ceroppse[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://cerrsse[.]click/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://cerrsse[.]help/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://ceteise[.]click/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://claim-alert-verify-esl[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://574839129[.]amplify[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://antenorreis[.]com[.]br/z2tagoogle[.]html` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://b35-62[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://claim-alert-verify-esl-org[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://claim-alert-verify-esl[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://coinbases-support[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://conservation-center[.]pages[.]dev/appeals/submit-appe` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://dc-locksmithservice[.]com/ft/mark` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://esl-org-msg-claim-verify[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://esl-org-txt-claim-verify[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://h8[.]amorevip[.]vip/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://instagramfeed[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 | 13 | `104[.]251[.]181[.]244` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `104[.]251[.]181[.]245` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
