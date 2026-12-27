@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-27 10:26 UTC   Count: 93   Expiry: 30 days                #
+#  Updated: 2026-12-27 22:22 UTC   Count: 94   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -17,6 +17,7 @@
 
 0parc-52n-oyrs-dkvcw-26-09-2026-hh.pages.dev/appeals/submit-appeal-form/return
 accountcommunityhub.pages.dev/creators/appeals/submit-appeal-form/return
+help-istore.info/3uc
 help.valverestore.com/id/76561197960265754
 
 

@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-27 10:26 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-27 22:22 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,18 +15,18 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-27
 
-hxxp://0parc-52n-oyrs-dkvcw-26-09-2026-hh[.]pages[.]dev/appeals/submit-appeal-form/return
-hxxp://6ssar-t7b-vovg-nmwul-30-10-2026-aa[.]pages[.]dev/
-hxxp://77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr[.]pages[.]dev/
-hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/
-hxxp://accountcommunityhub[.]pages[.]dev/creators/appeals/submit-appeal-form/return
-hxxp://coinbase-beryl[.]vercel[.]app/
-hxxp://credential-veritas-0fba[.]s3340[.]workers[.]dev/
-hxxp://davzelo-lormavi-kervuko[.]pages[.]dev/
-hxxp://esl-text-alert[.]sbs/
-hxxp://exodus-wallet-verify[.]exodusdesks[.]workers[.]dev/
-hxxp://fe6w7-c2t-rdqu-6gumf-04-10-2026-hh[.]pages[.]dev/
-hxxp://help[.]valverestore[.]com/id/76561197960265754
+hxxp://2w2ad-asm-qtbs-pcc6h-07122026-aa[.]pages[.]dev/
+hxxp://3eob-adta-pux251-fh9-gj592i[.]pages[.]dev/
+hxxp://cravath[.]esl-org-claim-verify[.]sbs/
+hxxp://dazlori-kervzani-rulmelo[.]pages[.]dev/
+hxxp://dorkelo-mavdari-zermuko[.]pages[.]dev/
+hxxp://easypdfs[.]com/
+hxxp://esl-org-claim-verify[.]cfd/
+hxxp://esl-org-claim-verify[.]sbs/
+hxxp://eternalashensteel[.]shop/
+hxxp://exodusweb3-wallet[.]pages[.]dev/
+hxxp://facebook-ilham[.]blogspot[.]com/
+hxxp://help-istore[.]info/3uc
 
 
 # Auto-Fetch-ThreatIntel

@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-27 10:26 UTC   Count: 685   Expiry: 30 days               #
+#  Updated: 2026-12-27 22:22 UTC   Count: 673   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -17,6 +17,7 @@
 
 0parc-52n-oyrs-dkvcw-26-09-2026-hh.pages.dev/appeals/submit-appeal-form/return
 accountcommunityhub.pages.dev/creators/appeals/submit-appeal-form/return
+help-istore.info/3uc
 help.valverestore.com/id/76561197960265754
 
 
@@ -24,14 +25,25 @@ help.valverestore.com/id/76561197960265754
 # C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
 # 2026-12-27
 
+2w2ad-asm-qtbs-pcc6h-07122026-aa.pages.dev
+3eob-adta-pux251-fh9-gj592i.pages.dev
 6ssar-t7b-vovg-nmwul-30-10-2026-aa.pages.dev
 77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr.pages.dev
 a5t4m-ner-guf4-cl401-06122026-aa.pages.dev
 coinbase-beryl.vercel.app
+cravath.esl-org-claim-verify.sbs
 credential-veritas-0fba.s3340.workers.dev
 davzelo-lormavi-kervuko.pages.dev
+dazlori-kervzani-rulmelo.pages.dev
+dorkelo-mavdari-zermuko.pages.dev
+easypdfs.com
+esl-org-claim-verify.cfd
+esl-org-claim-verify.sbs
 esl-text-alert.sbs
+eternalashensteel.shop
 exodus-wallet-verify.exodusdesks.workers.dev
+exodusweb3-wallet.pages.dev
+facebook-ilham.blogspot.com
 fe6w7-c2t-rdqu-6gumf-04-10-2026-hh.pages.dev
 
 
@@ -993,36 +1005,6 @@ bradesco.especialistajuridico.digital
 6jidk-zzt-6z15-mn1z4-04-10-2026-hh.pages.dev
 6jyzm-kwz-ja07-ri59y-10-10-2026-aa.pages.dev
 6ybma-noj-5ome-06mjb-05-10-2026-aa.pages.dev
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-27
-
-07pz6-ob0-xau1-a6oyv-07-09-2026-hh.pages.dev
-0a5d9-mrc-4aqy-7fp5y-04-10-2026-hh.pages.dev
-0gcfj-7nf-sad8-rz9xk-01-11-2026-aa.pages.dev
-0jxz6-z7h-y3yu-wtobu-07-10-2026-hh.pages.dev
-1f7yy-a3x-0y8c-5mz6r-10-10-2026-aa.pages.dev
-1wgen-785-kgmd-oh9ec-01-11-2026-aa.pages.dev
-2276292.cc
-2511fr1-yqxjldow.4everland.app
-28g1n-ja9-hzk8-bwdms-07-10-2026-aa.pages.dev
-2svrt-tfy-zhe0-q32yi-10-10-2026-aa.pages.dev
-2xvmf-gb9-utog-399n7-13-10-2026-aa.pages.dev
-34igj-a4b-rxoj-p4svb-03-10-2026-aa.pages.dev
-34ojz6hsjgot-2ohps8sne8q9-j8jkv3ozelz-4281951111-743657184.pages.dev
-37185029-p4x8m2-q6v1.pages.dev
-37u8a-nce-ivke-903am-07-09-2026-hh.pages.dev
-40kwpy50m7gw-j5rmezlzs91-kzewjr63jwjo-tbdkuazmfbed.pages.dev
-4jhjw-blg-brmx-x1owc-04-10-2026-hh.pages.dev
-532og-w63-rkc8-ea8h5-03-10-2026-aa.pages.dev
-5anpe-r8h-dd9n-vkb0f-07-09-2026-hh.pages.dev
-5xr3ctbkxlul-ibcajasgaegf-i7c93pbl7wz-wdafhhmveon.pages.dev
-63tvo-dyg-7bbv-ip3sq-03-10-2026-hh.pages.dev
-66rrx-qmn-wm3n-0nlqq-04-10-2026-hh.pages.dev
-68gg5-a8x-otnx-j208i-10-10-2026-aa.pages.dev
-6aifw-z2g-cz0k-9un48-11-10-2026-aa.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
