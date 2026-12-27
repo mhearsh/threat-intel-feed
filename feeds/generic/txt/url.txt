@@ -6,9 +6,18 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-26 23:33 UTC   Count: 90   Expiry: 30 days                #
+#  Updated: 2026-12-27 03:49 UTC   Count: 93   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-27
+
+0parc-52n-oyrs-dkvcw-26-09-2026-hh.pages.dev/appeals/submit-appeal-form/return
+accountcommunityhub.pages.dev/creators/appeals/submit-appeal-form/return
+help.valverestore.com/id/76561197960265754
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

@@ -1,0 +1,54 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2026-12-27 03:49 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-27
+
+101[.]36[.]127[.]85
+149[.]245[.]193[.]167
+149[.]245[.]195[.]43
+195[.]178[.]110[.]10
+45[.]135[.]194[.]31
+45[.]153[.]34[.]114
+45[.]153[.]34[.]185
+45[.]194[.]92[.]226
+45[.]194[.]92[.]24
+91[.]92[.]47[.]54
+hxxp://0parc-52n-oyrs-dkvcw-26-09-2026-hh[.]pages[.]dev/appeals/submit-appeal-form/return
+hxxp://6ssar-t7b-vovg-nmwul-30-10-2026-aa[.]pages[.]dev/
+hxxp://77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr[.]pages[.]dev/
+hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/
+hxxp://accountcommunityhub[.]pages[.]dev/creators/appeals/submit-appeal-form/return
+hxxp://coinbase-beryl[.]vercel[.]app/
+hxxp://credential-veritas-0fba[.]s3340[.]workers[.]dev/
+hxxp://davzelo-lormavi-kervuko[.]pages[.]dev/
+hxxp://esl-text-alert[.]sbs/
+hxxp://exodus-wallet-verify[.]exodusdesks[.]workers[.]dev/
+hxxp://fe6w7-c2t-rdqu-6gumf-04-10-2026-hh[.]pages[.]dev/
+hxxp://help[.]valverestore[.]com/id/76561197960265754
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
+

@@ -6,27 +6,37 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-26 23:33 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-27 03:49 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-12-26
+# 2026-12-27
 
-hxxp://121ae4[.]rialona[.]at/stakings/cab397sk[.]php
-hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.]dev/product-reviews/B0F4TVLFVZ/ref=zg_bs_g_5782436011_d_sccl_22_cr/132-7081483-3716722
-hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.]dev/ref=ap_frn_logo
-hxxp://7ypotmlr79jx-yrx7620-2y1cfftw6-6636961315[.]pages[.]dev/
-hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return
-hxxp://account[.]asasbafsddsfa[.]pro/
-hxxp://ceoerap[.]click/
-hxxp://davluko-zermari-kavzelo[.]pages[.]dev/
-hxxp://es-veikata[.]vstn[.]lat/swedbank/loading[.]php?token=030a0b0d68912dc30cd0299f7599a295ea266f7fe40791ac08ef250521878936
-hxxp://future-web[.]it/tr/
-hxxp://hub-epargne-vercel[.]vercel[.]app/
-hxxp://investigate-record-48de[.]s3348[.]workers[.]dev/
+101[.]36[.]127[.]85
+149[.]245[.]193[.]167
+149[.]245[.]195[.]43
+195[.]178[.]110[.]10
+45[.]135[.]194[.]31
+45[.]153[.]34[.]114
+45[.]153[.]34[.]185
+45[.]194[.]92[.]226
+45[.]194[.]92[.]24
+91[.]92[.]47[.]54
+hxxp://0parc-52n-oyrs-dkvcw-26-09-2026-hh[.]pages[.]dev/appeals/submit-appeal-form/return
+hxxp://6ssar-t7b-vovg-nmwul-30-10-2026-aa[.]pages[.]dev/
+hxxp://77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr[.]pages[.]dev/
+hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/
+hxxp://accountcommunityhub[.]pages[.]dev/creators/appeals/submit-appeal-form/return
+hxxp://coinbase-beryl[.]vercel[.]app/
+hxxp://credential-veritas-0fba[.]s3340[.]workers[.]dev/
+hxxp://davzelo-lormavi-kervuko[.]pages[.]dev/
+hxxp://esl-text-alert[.]sbs/
+hxxp://exodus-wallet-verify[.]exodusdesks[.]workers[.]dev/
+hxxp://fe6w7-c2t-rdqu-6gumf-04-10-2026-hh[.]pages[.]dev/
+hxxp://help[.]valverestore[.]com/id/76561197960265754
 
 
 # Auto-Fetch-ThreatIntel
@@ -41,50 +51,4 @@ hxxp://investigate-record-48de[.]s3348[.]workers[.]dev/
 # 2026-11-03
 
 157[.]137[.]227[.]61
-68[.]183[.]236[.]229
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-02
-
-8[.]160[.]165[.]56
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-01
-
-64[.]118[.]128[.]131
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-28
-
-122[.]51[.]179[.]8
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-27
-
-1[.]14[.]181[.]139
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-26
-
-39[.]96[.]78[.]162
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-10-24
-
-101[.]42[.]255[.]92
-38[.]76[.]190[.]209
-46[.]19[.]140[.]50
-8[.]160[.]179[.]57
 
