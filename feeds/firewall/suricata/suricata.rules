@@ -1,7 +1,7 @@
 ###############################################################################
 #                       THREAT-INTEL-FEED SURICATA RULES                      #
 #                         Top network IOCs (IPs, DNS)                         #
-#  Updated: 2026-12-27 03:49 UTC   Count: 12   TLP:CLEAR                      #
+#  Updated: 2026-12-27 07:52 UTC   Count: 12   TLP:CLEAR                      #
 ###############################################################################
 
 # Auto-Fetch-ThreatIntel
