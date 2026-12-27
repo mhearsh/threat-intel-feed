@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-27 07:52 UTC. 24 IOCs (url: 12, ip: 12); 22 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-27 10:26 UTC. 24 IOCs (url: 12, ip: 12); 0 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://0parc-52n-oyrs-dkvcw-26-09-2026-hh[.]pages[.]dev/appe` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://6ssar-t7b-vovg-nmwul-30-10-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr[.]pages[.]dev` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://accountcommunityhub[.]pages[.]dev/creators/appeals/su` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://coinbase-beryl[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://credential-veritas-0fba[.]s3340[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://davzelo-lormavi-kervuko[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://esl-text-alert[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://exodus-wallet-verify[.]exodusdesks[.]workers[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://fe6w7-c2t-rdqu-6gumf-04-10-2026-hh[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://help[.]valverestore[.]com/id/76561197960265754` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `101[.]36[.]127[.]85` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `149[.]245[.]193[.]167` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `149[.]245[.]195[.]43` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `hxxp://0parc-52n-oyrs-dkvcw-26-09-2026-hh[.]pages[.]dev/appe` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://6ssar-t7b-vovg-nmwul-30-10-2026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr[.]pages[.]dev` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://a5t4m-ner-guf4-cl401-06122026-aa[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://accountcommunityhub[.]pages[.]dev/creators/appeals/su` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://coinbase-beryl[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://credential-veritas-0fba[.]s3340[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://davzelo-lormavi-kervuko[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://esl-text-alert[.]sbs/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://exodus-wallet-verify[.]exodusdesks[.]workers[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://fe6w7-c2t-rdqu-6gumf-04-10-2026-hh[.]pages[.]dev/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://help[.]valverestore[.]com/id/76561197960265754` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

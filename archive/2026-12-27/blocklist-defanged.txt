@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-27 07:52 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-27 10:26 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,16 +15,6 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-27
 
-101[.]36[.]127[.]85
-149[.]245[.]193[.]167
-149[.]245[.]195[.]43
-195[.]178[.]110[.]10
-45[.]135[.]194[.]31
-45[.]153[.]34[.]114
-45[.]153[.]34[.]185
-45[.]194[.]92[.]226
-45[.]194[.]92[.]24
-91[.]92[.]47[.]54
 hxxp://0parc-52n-oyrs-dkvcw-26-09-2026-hh[.]pages[.]dev/appeals/submit-appeal-form/return
 hxxp://6ssar-t7b-vovg-nmwul-30-10-2026-aa[.]pages[.]dev/
 hxxp://77751289-4yd91gcfqq-mq3xe9mqhc7-60turzr[.]pages[.]dev/
@@ -51,4 +41,50 @@ hxxp://help[.]valverestore[.]com/id/76561197960265754
 # 2026-11-03
 
 157[.]137[.]227[.]61
+68[.]183[.]236[.]229
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-02
+
+8[.]160[.]165[.]56
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-01
+
+64[.]118[.]128[.]131
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-28
+
+122[.]51[.]179[.]8
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-27
+
+1[.]14[.]181[.]139
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-26
+
+39[.]96[.]78[.]162
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-10-24
+
+101[.]42[.]255[.]92
+38[.]76[.]190[.]209
+46[.]19[.]140[.]50
+8[.]160[.]179[.]57
 
