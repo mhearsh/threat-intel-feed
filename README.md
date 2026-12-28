@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-28 02:22 UTC. 24 IOCs (url: 12, ip: 12); 21 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-28 09:27 UTC. 24 IOCs (ip: 12, url: 12); 9 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://accountcenter[.]htt1p[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://allegrolokalnie[.]aukcja-71457432[.]cfd/oferta/2012r-` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://aridolandscapings[.]com/project226/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://ask-log-en-ledgers[.]wasmer[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://cebcero[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://coin-base-iota[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://facebook-six-delta[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://facebookaccountrecovery[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://fbhk8e-h3b2um-s49r-uka-kylbz[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://forever-guild-ledger[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://ghytfrkm2[.]pages[.]dev/-/zh/gp/video/search/ref=atv_` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://guidesecureledger[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `101[.]36[.]123[.]198` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `2[.]57[.]122[.]179` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `45[.]194[.]92[.]196` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `101[.]36[.]123[.]198` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 2 | `2[.]57[.]122[.]179` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 3 | `45[.]194[.]92[.]196` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 4 | `45[.]194[.]92[.]57` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 5 | `64[.]89[.]163[.]214` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 6 | `78[.]153[.]140[.]227` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 7 | `80[.]94[.]92[.]183` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 8 | `85[.]155[.]14[.]251` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 9 | `91[.]92[.]40[.]124` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 10 | `hxxp://accountcenter[.]htt1p[.]com/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://allegrolokalnie[.]aukcja-71457432[.]cfd/oferta/2012r-` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://aridolandscapings[.]com/project226/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 13 | `hxxp://ask-log-en-ledgers[.]wasmer[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 14 | `hxxp://cebcero[.]cfd/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
+| 15 | `hxxp://coin-base-iota[.]vercel[.]app/` | url | phishing | 54 | medium | T1566.002, T1056.003 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

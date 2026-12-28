@@ -1,16 +1,4 @@
 #UNIQ-NAME,VALUE,TYPE,CONFIDENCE,SEVERITY,PRODUCT,COMMENT
-tif-url-1,accountcenter.htt1p.com,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-2,allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-3,aridolandscapings.com/project226,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-4,ask-log-en-ledgers.wasmer.app,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-5,cebcero.cfd,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-6,coin-base-iota.vercel.app,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-7,facebook-six-delta.vercel.app,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-8,facebookaccountrecovery.blogspot.com,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-9,fbhk8e-h3b2um-s49r-uka-kylbz.pages.dev,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-10,forever-guild-ledger.pages.dev,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-11,ghytfrkm2.pages.dev/-/zh/gp/video/search/ref=atv_dp_pd_dir?phrase=Joe%20Pevney&ie=UTF8,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
-tif-url-12,guidesecureledger.pages.dev,URL,medium,medium,AB,phishing score 60 (medium) added 2026-12-28
 tif-ip-1,101.36.123.198,IP,medium,medium,AB,multi-blocklist score 54 (medium) added 2026-12-28
 tif-ip-2,2.57.122.179,IP,medium,medium,AB,multi-blocklist score 54 (medium) added 2026-12-28
 tif-ip-3,45.194.92.196,IP,medium,medium,AB,multi-blocklist score 54 (medium) added 2026-12-28
@@ -20,6 +8,18 @@ tif-ip-6,78.153.140.227,IP,medium,medium,AB,multi-blocklist score 54 (medium) ad
 tif-ip-7,80.94.92.183,IP,medium,medium,AB,multi-blocklist score 54 (medium) added 2026-12-28
 tif-ip-8,85.155.14.251,IP,medium,medium,AB,multi-blocklist score 54 (medium) added 2026-12-28
 tif-ip-9,91.92.40.124,IP,medium,medium,AB,multi-blocklist score 54 (medium) added 2026-12-28
+tif-url-1,accountcenter.htt1p.com,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-2,allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-3,aridolandscapings.com/project226,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-4,ask-log-en-ledgers.wasmer.app,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-5,cebcero.cfd,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-6,coin-base-iota.vercel.app,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-7,facebook-six-delta.vercel.app,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-8,facebookaccountrecovery.blogspot.com,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-9,fbhk8e-h3b2um-s49r-uka-kylbz.pages.dev,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-10,forever-guild-ledger.pages.dev,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-11,ghytfrkm2.pages.dev/-/zh/gp/video/search/ref=atv_dp_pd_dir?phrase=Joe%20Pevney&ie=UTF8,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
+tif-url-12,guidesecureledger.pages.dev,URL,medium,medium,AB,phishing score 54 (medium) added 2026-12-28
 tif-ip-10,47.239.109.26,IP,medium,medium,AB,Cobaltstrike score 54 (medium) added 2026-11-04
 tif-ip-11,157.137.227.61,IP,medium,medium,AB,Cobaltstrike score 54 (medium) added 2026-11-03
 tif-ip-12,68.183.236.229,IP,medium,medium,AB,Cobaltstrike score 54 (medium) added 2026-11-03
