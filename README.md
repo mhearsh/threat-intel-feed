@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-27 22:22 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-28 00:22 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://2w2ad-asm-qtbs-pcc6h-07122026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://3eob-adta-pux251-fh9-gj592i[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://cravath[.]esl-org-claim-verify[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://dazlori-kervzani-rulmelo[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://dorkelo-mavdari-zermuko[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://easypdfs[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://esl-org-claim-verify[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://esl-org-claim-verify[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://eternalashensteel[.]shop/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://exodusweb3-wallet[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://facebook-ilham[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://help-istore[.]info/3uc` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://accountcenter[.]htt1p[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://allegrolokalnie[.]aukcja-71457432[.]cfd/oferta/2012r-` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://aridolandscapings[.]com/project226/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://ask-log-en-ledgers[.]wasmer[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://cebcero[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://coin-base-iota[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://facebook-six-delta[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://facebookaccountrecovery[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://fbhk8e-h3b2um-s49r-uka-kylbz[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://forever-guild-ledger[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://ghytfrkm2[.]pages[.]dev/-/zh/gp/video/search/ref=atv_` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://guidesecureledger[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 | 13 | `47[.]239[.]109[.]26` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 14 | `157[.]137[.]227[.]61` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 | 15 | `68[.]183[.]236[.]229` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |

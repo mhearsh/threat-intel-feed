@@ -6,9 +6,18 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-27 22:22 UTC   Count: 94   Expiry: 30 days                #
+#  Updated: 2026-12-28 00:22 UTC   Count: 97   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-28
+
+allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576
+aridolandscapings.com/project226
+ghytfrkm2.pages.dev/-/zh/gp/video/search/ref=atv_dp_pd_dir?phrase=Joe%20Pevney&ie=UTF8
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
