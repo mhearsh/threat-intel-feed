@@ -1,13 +1,4 @@
 Indicator,Type,Family,Score,Band,Mitre,FirstPublished
-101.36.123.198,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-2.57.122.179,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-45.194.92.196,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-45.194.92.57,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-64.89.163.214,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-78.153.140.227,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-80.94.92.183,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-85.155.14.251,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
-91.92.40.124,ip,multi-blocklist,54,medium,"T1595, T1110",2026-12-28T02:22:49Z
 http://accountcenter.htt1p.com/,url,phishing,54,medium,"T1566.002, T1056.003",2026-12-28T00:22:43Z
 http://allegrolokalnie.aukcja-71457432.cfd/oferta/2012r-sam-przyczepa-pod-koparke/83576,url,phishing,54,medium,"T1566.002, T1056.003",2026-12-28T00:22:43Z
 http://aridolandscapings.com/project226/,url,phishing,54,medium,"T1566.002, T1056.003",2026-12-28T00:22:43Z
@@ -23,3 +14,12 @@ http://guidesecureledger.pages.dev/,url,phishing,54,medium,"T1566.002, T1056.003
 47.239.109.26,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-04T06:25:00Z
 157.137.227.61,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T21:06:11Z
 68.183.236.229,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-03T08:57:32Z
+8.160.165.56,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-02T05:22:13Z
+64.118.128.131,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-11-01T00:11:13Z
+122.51.179.8,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-28T06:05:17Z
+1.14.181.139,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-27T21:39:41Z
+39.96.78.162,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-26T21:22:53Z
+8.160.179.57,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:42:09Z
+101.42.255.92,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:36:27Z
+38.76.190.209,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:36:27Z
+46.19.140.50,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-10-24T06:36:27Z

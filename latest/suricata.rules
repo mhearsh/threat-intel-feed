@@ -1,32 +1,27 @@
 ###############################################################################
 #                       THREAT-INTEL-FEED SURICATA RULES                      #
 #                         Top network IOCs (IPs, DNS)                         #
-#  Updated: 2026-12-28 07:25 UTC   Count: 12   TLP:CLEAR                      #
+#  Updated: 2026-12-29 05:45 UTC   Count: 12   TLP:CLEAR                      #
 ###############################################################################
 
 # Auto-Fetch-ThreatIntel
 # Top network IOCs / TLP:CLEAR
-# 2026-12-28
+# 2026-12-29
 
-alert ip $HOME_NET any -> 101.36.123.198 any (msg:"XIOC multi-blocklist C2 101.36.123.198"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100001; rev:1;)
-alert ip $HOME_NET any -> 2.57.122.179 any (msg:"XIOC multi-blocklist C2 2.57.122.179"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100002; rev:1;)
-alert ip $HOME_NET any -> 45.194.92.196 any (msg:"XIOC multi-blocklist C2 45.194.92.196"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100003; rev:1;)
-alert ip $HOME_NET any -> 45.194.92.57 any (msg:"XIOC multi-blocklist C2 45.194.92.57"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100004; rev:1;)
-alert ip $HOME_NET any -> 64.89.163.214 any (msg:"XIOC multi-blocklist C2 64.89.163.214"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100005; rev:1;)
-alert ip $HOME_NET any -> 78.153.140.227 any (msg:"XIOC multi-blocklist C2 78.153.140.227"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100006; rev:1;)
-alert ip $HOME_NET any -> 80.94.92.183 any (msg:"XIOC multi-blocklist C2 80.94.92.183"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100007; rev:1;)
-alert ip $HOME_NET any -> 85.155.14.251 any (msg:"XIOC multi-blocklist C2 85.155.14.251"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100008; rev:1;)
-alert ip $HOME_NET any -> 91.92.40.124 any (msg:"XIOC multi-blocklist C2 91.92.40.124"; classtype:trojan-activity; metadata:created_at 2026_12_28, updated_at 2026_12_28; sid:9100009; rev:1;)
+alert ip $HOME_NET any -> 101.36.122.32 any (msg:"XIOC multi-blocklist C2 101.36.122.32"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100001; rev:1;)
+alert ip $HOME_NET any -> 138.226.237.225 any (msg:"XIOC multi-blocklist C2 138.226.237.225"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100002; rev:1;)
+alert ip $HOME_NET any -> 185.242.3.12 any (msg:"XIOC multi-blocklist C2 185.242.3.12"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100003; rev:1;)
+alert ip $HOME_NET any -> 185.242.3.170 any (msg:"XIOC multi-blocklist C2 185.242.3.170"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100004; rev:1;)
+alert ip $HOME_NET any -> 2.57.122.167 any (msg:"XIOC multi-blocklist C2 2.57.122.167"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100005; rev:1;)
+alert ip $HOME_NET any -> 45.138.12.179 any (msg:"XIOC multi-blocklist C2 45.138.12.179"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100006; rev:1;)
+alert ip $HOME_NET any -> 45.138.12.180 any (msg:"XIOC multi-blocklist C2 45.138.12.180"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100007; rev:1;)
+alert ip $HOME_NET any -> 45.194.92.22 any (msg:"XIOC multi-blocklist C2 45.194.92.22"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100008; rev:1;)
+alert ip $HOME_NET any -> 45.194.92.8 any (msg:"XIOC multi-blocklist C2 45.194.92.8"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100009; rev:1;)
+alert ip $HOME_NET any -> 77.239.124.17 any (msg:"XIOC multi-blocklist C2 77.239.124.17"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100010; rev:1;)
+alert ip $HOME_NET any -> 92.118.39.10 any (msg:"XIOC multi-blocklist C2 92.118.39.10"; classtype:trojan-activity; metadata:created_at 2026_12_29, updated_at 2026_12_29; sid:9100011; rev:1;)
 
 # Auto-Fetch-ThreatIntel
 # Top network IOCs / TLP:CLEAR
 # 2026-11-04
 
-alert ip $HOME_NET any -> 47.239.109.26 any (msg:"XIOC Cobaltstrike C2 47.239.109.26"; classtype:trojan-activity; metadata:created_at 2026_11_04, updated_at 2026_12_28; sid:9100010; rev:1;)
-
-# Auto-Fetch-ThreatIntel
-# Top network IOCs / TLP:CLEAR
-# 2026-11-03
-
-alert ip $HOME_NET any -> 157.137.227.61 any (msg:"XIOC Cobaltstrike C2 157.137.227.61"; classtype:trojan-activity; metadata:created_at 2026_11_03, updated_at 2026_12_28; sid:9100011; rev:1;)
-alert ip $HOME_NET any -> 68.183.236.229 any (msg:"XIOC Cobaltstrike C2 68.183.236.229"; classtype:trojan-activity; metadata:created_at 2026_11_03, updated_at 2026_12_28; sid:9100012; rev:1;)
+alert ip $HOME_NET any -> 47.239.109.26 any (msg:"XIOC Cobaltstrike C2 47.239.109.26"; classtype:trojan-activity; metadata:created_at 2026_11_04, updated_at 2026_12_29; sid:9100012; rev:1;)
