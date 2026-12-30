@@ -6,7 +6,7 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-30 09:02 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-30 22:57 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
@@ -15,7 +15,6 @@
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
 # 2026-12-30
 
-101[.]36[.]110[.]97
 134[.]122[.]140[.]185
 143[.]92[.]43[.]153
 143[.]92[.]43[.]231
@@ -26,17 +25,30 @@
 27[.]124[.]46[.]46
 27[.]124[.]46[.]56
 27[.]124[.]46[.]83
-45[.]194[.]92[.]70
-hxxp://5mzuht7r6wqx1oa36[.]cixwo-uina[.]in[.]net/
-hxxp://acessorapido[.]space/
-hxxp://alerta-ishop-mx[.]com/isignesp[.]php
-hxxp://amazon-us-1k[.]netlify[.]app/
-hxxp://ancientblox[.]com/
-hxxp://arubaitalyspidomains[.]autos/
-hxxp://bank-of-americaac[.]vercel[.]app/
-hxxp://belle-3n9[.]pages[.]dev/
-hxxp://cairo-ledger-general[.]pages[.]dev/
-hxxp://ceratops[.]help/
-hxxp://chas3verif99[.]biz[.]id/
-hxxp://compensation-augmentation-02b3[.]90601334[.]workers[.]dev/
+hxxp://ai[.]stagging-server786[.]com/verqwnc/hqsgct1/esnfqgw/css[.]/wellsfargo/
+hxxp://altimiembro[.]cfd/br
+hxxp://cartn-colengica-98632[.]pages[.]dev/favicon[.]icoappeals/submit-appeal-form/return
+hxxp://check-multi-99345[.]pages[.]dev/help/contact/154514636217926appeals/submit-appeal-form/return
+hxxp://check-multi-99345[.]pages[.]dev/help/contact/405580322615747appeals/submit-appeal-form/return
+hxxp://check-smulti-993144[.]pages[.]dev/help/contact/421907238706294appeals/submit-appeal-form/return
+hxxp://coinbase-official[.]vercel[.]app/
+hxxp://dazkari-ruldoro-kervmari[.]pages[.]dev/
+hxxp://dazkari-zulkari-velzani[.]pages[.]dev/
+hxxp://dazmari-kervdoro-zermuko[.]pages[.]dev/
+hxxp://dazvuko-zermelo-velzari[.]pages[.]dev/
+hxxp://dorkari-zulkelo-kavmari[.]pages[.]dev/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-04
+
+47[.]239[.]109[.]26
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-11-03
+
+157[.]137[.]227[.]61
 
