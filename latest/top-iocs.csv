@@ -1,25 +1,25 @@
 rank,ioc_defanged,type,family,score,band,sources,age_h,context,mitre,first_published
-1,134[.]122[.]140[.]185,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-2,143[.]92[.]43[.]153,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-3,143[.]92[.]43[.]231,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-4,143[.]92[.]43[.]246,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-5,193[.]142[.]146[.]30,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-6,195[.]24[.]237[.]79,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-7,223[.]26[.]62[.]209,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-8,27[.]124[.]46[.]46,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-9,27[.]124[.]46[.]56,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-10,27[.]124[.]46[.]83,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,0.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
-11,hxxp://5mzuht7r6wqx1oa36[.]cixwo-uina[.]in[.]net/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-12,hxxp://acessorapido[.]space/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-13,hxxp://alerta-ishop-mx[.]com/isignesp[.]php,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-14,hxxp://amazon-us-1k[.]netlify[.]app/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-15,hxxp://ancientblox[.]com/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-16,hxxp://arubaitalyspidomains[.]autos/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-17,hxxp://bank-of-americaac[.]vercel[.]app/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-18,hxxp://belle-3n9[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-19,hxxp://cairo-ledger-general[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-20,hxxp://ceratops[.]help/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-21,hxxp://chas3verif99[.]biz[.]id/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-22,hxxp://compensation-augmentation-02b3[.]90601334[.]workers[.]dev/,url,phishing,60,medium,OpenPhish,0.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
-23,101[.]36[.]110[.]97,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-30T06:02:55Z
-24,45[.]194[.]92[.]70,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,0.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-30T06:02:55Z
+1,134[.]122[.]140[.]185,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+2,143[.]92[.]43[.]153,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+3,143[.]92[.]43[.]231,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+4,143[.]92[.]43[.]246,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+5,193[.]142[.]146[.]30,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+6,195[.]24[.]237[.]79,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+7,223[.]26[.]62[.]209,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+8,27[.]124[.]46[.]46,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+9,27[.]124[.]46[.]56,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+10,27[.]124[.]46[.]83,ip,Cobaltstrike,66,medium,C2IntelFeeds|Spamhaus-DROP,3.0,Malware infrastructure (ThreatFox-reported),"T1071, T1105",2026-12-30T06:02:55Z
+11,hxxp://5mzuht7r6wqx1oa36[.]cixwo-uina[.]in[.]net/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+12,hxxp://acessorapido[.]space/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+13,hxxp://alerta-ishop-mx[.]com/isignesp[.]php,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+14,hxxp://amazon-us-1k[.]netlify[.]app/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+15,hxxp://ancientblox[.]com/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+16,hxxp://arubaitalyspidomains[.]autos/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+17,hxxp://bank-of-americaac[.]vercel[.]app/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+18,hxxp://belle-3n9[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+19,hxxp://cairo-ledger-general[.]pages[.]dev/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+20,hxxp://ceratops[.]help/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+21,hxxp://chas3verif99[.]biz[.]id/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+22,hxxp://compensation-augmentation-02b3[.]90601334[.]workers[.]dev/,url,phishing,60,medium,OpenPhish,3.0,Credential-harvesting page,"T1566.002, T1056.003",2026-12-30T06:02:55Z
+23,101[.]36[.]110[.]97,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,3.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-30T06:02:55Z
+24,45[.]194[.]92[.]70,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,3.0,Flagged by 5+ independent blocklists (IPsum),"T1595, T1110",2026-12-30T06:02:55Z
