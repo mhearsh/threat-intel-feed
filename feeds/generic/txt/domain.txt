@@ -6,9 +6,26 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-29 05:45 UTC   Count: 576   Expiry: 30 days               #
+#  Updated: 2026-12-30 06:02 UTC   Count: 565   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
+# 2026-12-30
+
+5mzuht7r6wqx1oa36.cixwo-uina.in.net
+acessorapido.space
+amazon-us-1k.netlify.app
+ancientblox.com
+arubaitalyspidomains.autos
+bank-of-americaac.vercel.app
+belle-3n9.pages.dev
+cairo-ledger-general.pages.dev
+ceratops.help
+chas3verif99.biz.id
+compensation-augmentation-02b3.90601334.workers.dev
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -736,34 +753,6 @@ e10fq-wlx-38zb-8jj6q-16-11-2026-aa.pages.dev
 e9tli-yl0-vstw-40nv0-23-11-2026-aa.pages.dev
 gotkgo.l.cd
 ksm0o-ixd-sfkn-xlbta-26-09-2026-hh.pages.dev
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-11-29
-
-12822768811-xrqjibinswkx-rbta5at1mlj-o2ef7tqv38-662061.pages.dev
-13n6e-ihp-8ewf-quiys-06-10-2026-hh.pages.dev
-1weu0-o1c-xztw-kjuxp-06-10-2026-hh.pages.dev
-2gp8e-lr0-10d2-gr5hf-20-09-2026-hh.pages.dev
-2vsed-p6z-xf0k-qokok-06-10-2026-hh.pages.dev
-356388405719-psxvpdwgo-phnbyixmao-761841372.pages.dev
-3nmfx-5p9-p4xz-k2t30-06-10-2026-aa.pages.dev
-41470670517-lnhtddqcqpi-2484411833-bu8acecesqs.pages.dev
-4d7t7-m4v-wrht-5k5f3-09-10-2026-hh.pages.dev
-4s3se-ldb-3y07-igtrt-20-11-2026-aa.pages.dev
-50004081680-opjhwz4weoc5-suzuftybenjd-ffmcnirbde.pages.dev
-5321w-2su-dy9h-20hht-17-11-2026-aa.pages.dev
-5klec-mcw-vir7-ntlit-13-11-2026-aa.pages.dev
-6ky11-qsm-iohe-4ubti-13-11-2026-aa.pages.dev
-8n1si-64m-qeyp-8b7l5-26-09-2026-aa.pages.dev
-9lw5743f0-x2q56lkdzx72-d3npkawiqt-is0rqhcm7w-drn8jm26q.pages.dev
-account-pxo4.vercel.app
-afd-mujin-prod-f5f0cwamevcwdycy.a03.azurefd.net
-bet-365-world.com
-blue-checkmark.pages.dev
-blue-tick-center.pages.dev
-bradesco.especialistajuridico.digital
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

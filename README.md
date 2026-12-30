@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-29 05:45 UTC. 24 IOCs (url: 12, ip: 12); 23 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-30 06:02 UTC. 24 IOCs (ip: 12, url: 12); 24 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://121ae2[.]rialona[.]at/stakings/cab3981ek[.]php` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5[.]atarimworker[.` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `101[.]36[.]122[.]32` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `138[.]226[.]237[.]225` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `185[.]242[.]3[.]12` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `134[.]122[.]140[.]185` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 2 | `143[.]92[.]43[.]153` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 3 | `143[.]92[.]43[.]231` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 4 | `143[.]92[.]43[.]246` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 5 | `193[.]142[.]146[.]30` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 6 | `195[.]24[.]237[.]79` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 7 | `223[.]26[.]62[.]209` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 8 | `27[.]124[.]46[.]46` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 9 | `27[.]124[.]46[.]56` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 10 | `27[.]124[.]46[.]83` | ip | Cobaltstrike | 66 | medium | T1071, T1105 |
+| 11 | `hxxp://5mzuht7r6wqx1oa36[.]cixwo-uina[.]in[.]net/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://acessorapido[.]space/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `hxxp://alerta-ishop-mx[.]com/isignesp[.]php` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 14 | `hxxp://amazon-us-1k[.]netlify[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 15 | `hxxp://ancientblox[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>
