@@ -6,9 +6,29 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2026-12-30 22:57 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2026-12-31 02:50 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-31
+
+130[.]12[.]182[.]211
+185[.]239[.]85[.]144
+hxxp://1honestlawyer[.]com/
+hxxp://25381515[.]cc/
+hxxp://258[.]binance-bn[.]cn/
+hxxp://32confirm2systems[.]leadforge[.]lifestyle/
+hxxp://365886a22[.]com/
+hxxp://365886a28[.]com/
+hxxp://365[.]binance-bn[.]cn/
+hxxp://365tucdsv[.]cc/
+hxxp://520[.]binance-bn[.]cn/
+hxxp://7held[.]posnutrigo[.]com/
+hxxp://888[.]binance-bn[.]cn/
+hxxp://a4n1zt4g2xg3px6rg33cgj59optm29u4[.]lx470[.]vu/
 
 
 # Auto-Fetch-ThreatIntel
@@ -25,30 +45,4 @@
 27[.]124[.]46[.]46
 27[.]124[.]46[.]56
 27[.]124[.]46[.]83
-hxxp://ai[.]stagging-server786[.]com/verqwnc/hqsgct1/esnfqgw/css[.]/wellsfargo/
-hxxp://altimiembro[.]cfd/br
-hxxp://cartn-colengica-98632[.]pages[.]dev/favicon[.]icoappeals/submit-appeal-form/return
-hxxp://check-multi-99345[.]pages[.]dev/help/contact/154514636217926appeals/submit-appeal-form/return
-hxxp://check-multi-99345[.]pages[.]dev/help/contact/405580322615747appeals/submit-appeal-form/return
-hxxp://check-smulti-993144[.]pages[.]dev/help/contact/421907238706294appeals/submit-appeal-form/return
-hxxp://coinbase-official[.]vercel[.]app/
-hxxp://dazkari-ruldoro-kervmari[.]pages[.]dev/
-hxxp://dazkari-zulkari-velzani[.]pages[.]dev/
-hxxp://dazmari-kervdoro-zermuko[.]pages[.]dev/
-hxxp://dazvuko-zermelo-velzari[.]pages[.]dev/
-hxxp://dorkari-zulkelo-kavmari[.]pages[.]dev/
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-04
-
-47[.]239[.]109[.]26
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-03
-
-157[.]137[.]227[.]61
 

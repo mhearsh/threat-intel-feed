@@ -109,24 +109,24 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-30 22:57 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-31 02:50 UTC. 24 IOCs (url: 12, ip: 12); 14 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://ai[.]stagging-server786[.]com/verqwnc/hqsgct1/esnfqgw` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://altimiembro[.]cfd/br` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://cartn-colengica-98632[.]pages[.]dev/favicon[.]icoappe` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://check-multi-99345[.]pages[.]dev/help/contact/15451463` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://check-multi-99345[.]pages[.]dev/help/contact/40558032` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://check-smulti-993144[.]pages[.]dev/help/contact/421907` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://coinbase-official[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://dazkari-ruldoro-kervmari[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://dazkari-zulkari-velzani[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://dazmari-kervdoro-zermuko[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://dazvuko-zermelo-velzari[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://dorkari-zulkelo-kavmari[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 1 | `hxxp://1honestlawyer[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://25381515[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://258[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://32confirm2systems[.]leadforge[.]lifestyle/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://365[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://365886a22[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://365886a28[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://365tucdsv[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://520[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://7held[.]posnutrigo[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://888[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://a4n1zt4g2xg3px6rg33cgj59optm29u4[.]lx470[.]vu/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
 | 13 | `134[.]122[.]140[.]185` | ip | Cobaltstrike | 60 | medium | T1071, T1105 |
 | 14 | `143[.]92[.]43[.]153` | ip | Cobaltstrike | 60 | medium | T1071, T1105 |
 | 15 | `143[.]92[.]43[.]231` | ip | Cobaltstrike | 60 | medium | T1071, T1105 |
