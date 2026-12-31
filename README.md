@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2026-12-31 08:23 UTC. 24 IOCs (url: 12, ip: 12); 22 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2026-12-31 21:25 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://1honestlawyer[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://25381515[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://258[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://32confirm2systems[.]leadforge[.]lifestyle/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://365[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://365886a22[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://365886a28[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://365tucdsv[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://520[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://7held[.]posnutrigo[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://888[.]binance-bn[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://a4n1zt4g2xg3px6rg33cgj59optm29u4[.]lx470[.]vu/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `130[.]12[.]182[.]211` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 14 | `185[.]239[.]85[.]144` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
-| 15 | `193[.]32[.]162[.]229` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 1 | `hxxp://365886a22[.]com/unsubscribe` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://ads3[.]business-partner-portal[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://bloxgrader[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://bncpersonas[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://booking-clone-demo[.]vercel[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://booking-dotcom[.]netlify[.]app/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://ceropwei[.]help/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://crra1026[.]odns[.]fr/peepee/bible%20readings%20(1)[.]` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://evilgpt[.]world/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://evilgpt[.]world/login[.]html` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://facebbook-login[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://g5[.]lu/denrp` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `134[.]122[.]140[.]185` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 14 | `143[.]92[.]43[.]153` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 15 | `143[.]92[.]43[.]231` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

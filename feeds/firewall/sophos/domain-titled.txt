@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-31 08:23 UTC   Count: 552   Expiry: 30 days               #
+#  Updated: 2026-12-31 21:25 UTC   Count: 560   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -27,6 +27,14 @@
 7held.posnutrigo.com
 888.binance-bn.cn
 a4n1zt4g2xg3px6rg33cgj59optm29u4.lx470.vu
+ads3.business-partner-portal.com
+bloxgrader.com
+bncpersonas.vercel.app
+booking-clone-demo.vercel.app
+booking-dotcom.netlify.app
+ceropwei.help
+evilgpt.world
+facebbook-login.blogspot.com
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

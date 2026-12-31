@@ -6,9 +6,18 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-31 08:23 UTC   Count: 661   Expiry: 30 days               #
+#  Updated: 2026-12-31 21:25 UTC   Count: 672   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-31
+
+365886a22.com/unsubscribe
+evilgpt.world/login.html
+g5.lu/denrp
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
@@ -27,6 +36,14 @@
 7held.posnutrigo.com
 888.binance-bn.cn
 a4n1zt4g2xg3px6rg33cgj59optm29u4.lx470.vu
+ads3.business-partner-portal.com
+bloxgrader.com
+bncpersonas.vercel.app
+booking-clone-demo.vercel.app
+booking-dotcom.netlify.app
+ceropwei.help
+evilgpt.world
+facebbook-login.blogspot.com
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish

@@ -6,9 +6,18 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2026-12-31 08:23 UTC   Count: 109   Expiry: 30 days               #
+#  Updated: 2026-12-31 21:25 UTC   Count: 112   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
+
+
+# Auto-Fetch-ThreatIntel: OpenPhish
+# Malware payload URLs / TLP:CLEAR - Threat Level: Medium
+# 2026-12-31
+
+365886a22.com/unsubscribe
+evilgpt.world/login.html
+g5.lu/denrp
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
