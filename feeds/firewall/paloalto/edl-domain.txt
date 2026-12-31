@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious domain collection (score >= 50)                   #
 #  Format:  one FQDN per line, not defanged; '#' = comment                    #
 #  Usage:   DNS filtering, web proxy, firewall EDL                            #
-#  Updated: 2026-12-31 21:25 UTC   Count: 560   Expiry: 30 days               #
+#  Updated: 2026-12-31 23:59 UTC   Count: 548   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -730,24 +730,6 @@ bralxaventhorius-morquazendrium-zunplavexolium-qeldrath.pages.dev
 78fd-67ae-colnbase-listings.pages.dev
 8qi2m-75r-8k1n-3807h-01122026-aa.pages.dev
 8ulgg-1lx-mact-ftvfy-01122026-aa.pages.dev
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-12-01
-
-00f2v-fss-wkvu-4557k-01122026-aa.pages.dev
-01tpm-lsv-i0et-r2vt1-21-11-2026-aa.pages.dev
-11gw4-72y-sfi8-170r7-21-11-2026-aa.pages.dev
-138-124-62-174.sslip.io
-2suf5-li7-qed0-uhiea-22-11-2026-aa.pages.dev
-3mlzl-nxe-x8ka-wecht-21-11-2026-aa.pages.dev
-3s21a-aqt-pxpv-rbtt5-12-10-2026-hh.pages.dev
-4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh.pages.dev
-508bd-yq6-8n85-v7n1t-12-10-2026-hh.pages.dev
-5un9b-u1q-56sf-xn9l5-12-10-2026-hh.pages.dev
-6dor6-wa0-9mwh-uwhy5-21-11-2026-aa.pages.dev
-9jicq-thx-nb4k-qq5xt-12-10-2026-hh.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox

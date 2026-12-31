@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URLs + domains (score >= 50)                      #
 #  Format:  one URL or FQDN per line, no scheme; '#' = comment                #
 #  Usage:   Palo Alto URL EDL, web proxy                                      #
-#  Updated: 2026-12-31 21:25 UTC   Count: 672   Expiry: 30 days               #
+#  Updated: 2026-12-31 23:59 UTC   Count: 660   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -992,24 +992,6 @@ alertas-de-viaje.mx/2513501.doc/18a80a/fad0f483-81b2-45c6-ad47-7272058d9cb6
 78fd-67ae-colnbase-listings.pages.dev
 8qi2m-75r-8k1n-3807h-01122026-aa.pages.dev
 8ulgg-1lx-mact-ftvfy-01122026-aa.pages.dev
-
-
-# Auto-Fetch-ThreatIntel: OpenPhish
-# C2 & phishing domains / TLP:CLEAR - Threat Level: Medium
-# 2026-12-01
-
-00f2v-fss-wkvu-4557k-01122026-aa.pages.dev
-01tpm-lsv-i0et-r2vt1-21-11-2026-aa.pages.dev
-11gw4-72y-sfi8-170r7-21-11-2026-aa.pages.dev
-138-124-62-174.sslip.io
-2suf5-li7-qed0-uhiea-22-11-2026-aa.pages.dev
-3mlzl-nxe-x8ka-wecht-21-11-2026-aa.pages.dev
-3s21a-aqt-pxpv-rbtt5-12-10-2026-hh.pages.dev
-4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh.pages.dev
-508bd-yq6-8n85-v7n1t-12-10-2026-hh.pages.dev
-5un9b-u1q-56sf-xn9l5-12-10-2026-hh.pages.dev
-6dor6-wa0-9mwh-uwhy5-21-11-2026-aa.pages.dev
-9jicq-thx-nb4k-qq5xt-12-10-2026-hh.pages.dev
 
 
 # Auto-Fetch-ThreatIntel: C2IntelFeeds + ThreatFox
