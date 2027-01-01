@@ -1,0 +1,25 @@
+value,type,family,score,band,sources,first_seen,mitre,first_published
+8o0.powerplatekonya.com,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+aqxpvkeq-8fj9y6x6x95d-qgghdjuo-1o4qjf083-rtvvjavrum.pages.dev,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+asureindirect.blogspot.com/2021/09/?m=1,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+blainebrasseur-cubuvia.pages.dev/2606:4700:310c::ac42:2f05appeals/appeals,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+blainebrasseur-cubuvia.pages.dev/2606:4700:310c::ac42:2f05appeals/appeals/appeals/submit-appeal-form/return,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+blainebrasseur-cubuvia.pages.dev/2606:4700:310c::ac42:2f05appeals/appeals/submit-appeal-form,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+blainebrasseur-cubuvia.pages.dev/2606:4700:310c::ac42:2f05appeals/appeals/submit-appeal-form/appeals/submit-appeal-form/return,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+blainebrasseur-cubuvia.pages.dev/2606:4700:310c::ac42:2f05appeals/submit-appeal-form/appeals,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+blainebrasseur-cubuvia.pages.dev/2606:4700:310c::ac42:2f05appeals/submit-appeal-form/appeals/submit-appeal-form,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+blainebrasseur-cubuvia.pages.dev/2606:4700:310c::ac42:2f05appealsappeals/submit-appeal-form/return,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+d6cic9580x-9224492516-h7si4guozo-2s0jo98d3.pages.dev,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+daftloginauth.com/signin/0ed245b1458efc00f386504003764d3f?itNC2Yu7lqdgfiI4KP2TohsB1HWeK2jjLd8bclhbXCYUTApmM7,url,phishing,60,medium,OpenPhish,2027-01-01T06:08:45Z,"T1566.002, T1056.003",2027-01-01T06:08:45Z
+130.12.183.37,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+185.93.89.154,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+213.177.179.19,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+213.177.179.21,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+45.194.92.178,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+45.194.92.195,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+45.194.92.237,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+45.194.92.39,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+45.194.92.73,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+77.239.124.242,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+85.155.14.247,ip,multi-blocklist,54,medium,IPsum-L5|Spamhaus-DROP,2027-01-01T06:08:45Z,"T1595, T1110",2027-01-01T06:08:45Z
+134.122.140.185,ip,Cobaltstrike,54,medium,C2IntelFeeds|Spamhaus-DROP,2026-12-30T06:02:55Z,"T1071, T1105",2026-12-30T06:02:55Z
