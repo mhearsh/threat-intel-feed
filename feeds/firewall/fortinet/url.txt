@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2027-01-01 09:17 UTC   Count: 114   Expiry: 30 days               #
+#  Updated: 2027-01-01 22:54 UTC   Count: 115   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -17,6 +17,7 @@
 
 asureindirect.blogspot.com/2021/09/?m=1
 daftloginauth.com/signin/0ed245b1458efc00f386504003764d3f?itNC2Yu7lqdgfiI4KP2TohsB1HWeK2jjLd8bclhbXCYUTApmM7
+uphold-cdn-eng.pages.dev/connection-glass
 
 
 # Auto-Fetch-ThreatIntel: OpenPhish
