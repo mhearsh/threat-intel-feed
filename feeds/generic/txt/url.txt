@@ -6,7 +6,7 @@
 #  Purpose: IOC - Malicious URL collection (score >= 50)                      #
 #  Format:  one URL per line, no scheme, not defanged; '#' = comment          #
 #  Usage:   Web proxy / firewall URL EDL                                      #
-#  Updated: 2027-01-02 06:00 UTC   Count: 113   Expiry: 30 days               #
+#  Updated: 2027-01-02 10:56 UTC   Count: 111   Expiry: 30 days               #
 #                                                                             #
 ###############################################################################
 
@@ -276,6 +276,4 @@ click.carlowork.com/midmodmn
 # 2026-12-03
 
 24sibas.ru/assets/images/MM/general.html
-app-trezor-starts.pages.dev/robots.txt
-authorized-partner-number41.netlify.app/privacy-center
 

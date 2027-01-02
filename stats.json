@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 06:00 UTC",
+ "updated": "2027-01-02 10:56 UTC",
  "count": 24,
  "score_scale": "0-100",
  "bands": {
@@ -26,7 +26,8 @@
  "sources": {
   "OpenPhish": 12,
   "IPsum-L5": 5,
-  "Spamhaus-DROP": 12,
-  "C2IntelFeeds": 7
+  "Spamhaus-DROP": 5,
+  "C2IntelFeeds": 7,
+  "ThreatFox": 7
  }
 }
