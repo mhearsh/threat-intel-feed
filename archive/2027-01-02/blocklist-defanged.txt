@@ -1,0 +1,48 @@
+###############################################################################
+#                                                                             #
+#                     TOP IOCs - DEFANGED (HUMAN-READABLE)                    #
+#                 Highest-scored indicators of the latest run                 #
+#                                                                             #
+#  Purpose: Reporting / sharing only, not for blocking                        #
+#  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
+#  Usage:   Reports, tickets, chat (safe to paste)                            #
+#  Updated: 2027-01-02 06:00 UTC   Count: 24   Expiry: 30 days                #
+#                                                                             #
+###############################################################################
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2027-01-02
+
+101[.]36[.]108[.]91
+141[.]98[.]11[.]117
+45[.]194[.]92[.]71
+77[.]239[.]124[.]25
+91[.]224[.]92[.]64
+hxxp://263918475-vx7m2q-nk5p9z-31[.]pages[.]dev/
+hxxp://3j9-yqird-71zbve-xm2-i0m[.]pages[.]dev/
+hxxp://80uhiy3[.]jimushiguang[.]com/
+hxxp://alert-notify-esl[.]cfd/
+hxxp://alert-notify-esl[.]sbs/
+hxxp://alerts-notify-esl[.]cfd/
+hxxp://alerts-notify-esl[.]sbs/
+hxxp://alerts-warning-esl[.]cfd/
+hxxp://allrobuux[.]blogspot[.]com/
+hxxp://cf[.]premiumcut[.]cn/
+hxxp://d33wubrfki0l68[.]cloudfront[.]net/ebca1206-ec9e-49b1-b244-eb9f571725dc/indLi2chr[.]html
+hxxp://getcashnow-danaloanpaylater[.]tty1[.]web[.]id/
+
+
+# Auto-Fetch-ThreatIntel
+# Top-scored indicators / TLP:CLEAR - Threat Level: High
+# 2026-12-30
+
+134[.]122[.]140[.]185
+143[.]92[.]43[.]153
+143[.]92[.]43[.]231
+143[.]92[.]43[.]246
+193[.]142[.]146[.]30
+195[.]24[.]237[.]79
+223[.]26[.]62[.]209
+

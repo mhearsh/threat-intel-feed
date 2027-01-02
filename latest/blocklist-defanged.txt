@@ -6,27 +6,32 @@
 #  Purpose: Reporting / sharing only, not for blocking                        #
 #  Format:  one defanged IOC per line ([.] and hxxp); '#' = comment           #
 #  Usage:   Reports, tickets, chat (safe to paste)                            #
-#  Updated: 2027-01-01 22:54 UTC   Count: 24   Expiry: 30 days                #
+#  Updated: 2027-01-02 06:00 UTC   Count: 24   Expiry: 30 days                #
 #                                                                             #
 ###############################################################################
 
 
 # Auto-Fetch-ThreatIntel
 # Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2027-01-01
+# 2027-01-02
 
-hxxp://ceterom[.]help/
-hxxp://clalm-hadiah-10jt[.]dadanasa[.]biz[.]id/
-hxxp://gemini-balance[.]475500[.]xyz/
-hxxp://gemini3[.]618816[.]xyz/
-hxxp://ishopgh[.]live/
-hxxp://js-1-2[.]cc/
-hxxp://nd7sf-458-qxzc-uvslt-01-11-2026-aa[.]pages[.]dev/
-hxxp://project-heimdall[.]dev/
-hxxp://shwta[.]com/
-hxxp://uphold-cdn-eng[.]pages[.]dev/connection-glass
-hxxp://www[.]0112020[.]com/
-hxxp://www[.]claim-r0bux-100k[.]blogspot[.]com/
+101[.]36[.]108[.]91
+141[.]98[.]11[.]117
+45[.]194[.]92[.]71
+77[.]239[.]124[.]25
+91[.]224[.]92[.]64
+hxxp://263918475-vx7m2q-nk5p9z-31[.]pages[.]dev/
+hxxp://3j9-yqird-71zbve-xm2-i0m[.]pages[.]dev/
+hxxp://80uhiy3[.]jimushiguang[.]com/
+hxxp://alert-notify-esl[.]cfd/
+hxxp://alert-notify-esl[.]sbs/
+hxxp://alerts-notify-esl[.]cfd/
+hxxp://alerts-notify-esl[.]sbs/
+hxxp://alerts-warning-esl[.]cfd/
+hxxp://allrobuux[.]blogspot[.]com/
+hxxp://cf[.]premiumcut[.]cn/
+hxxp://d33wubrfki0l68[.]cloudfront[.]net/ebca1206-ec9e-49b1-b244-eb9f571725dc/indLi2chr[.]html
+hxxp://getcashnow-danaloanpaylater[.]tty1[.]web[.]id/
 
 
 # Auto-Fetch-ThreatIntel
@@ -40,21 +45,4 @@ hxxp://www[.]claim-r0bux-100k[.]blogspot[.]com/
 193[.]142[.]146[.]30
 195[.]24[.]237[.]79
 223[.]26[.]62[.]209
-27[.]124[.]46[.]46
-27[.]124[.]46[.]56
-27[.]124[.]46[.]83
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-04
-
-47[.]239[.]109[.]26
-
-
-# Auto-Fetch-ThreatIntel
-# Top-scored indicators / TLP:CLEAR - Threat Level: High
-# 2026-11-03
-
-157[.]137[.]227[.]61
 

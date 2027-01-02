@@ -109,27 +109,27 @@ Every IOC gets a **score from 0 to 100** (`score` and `band` columns in the CSVs
 Details: [docs/methodology.md](docs/methodology.md#score-scale).
 
 ## Today's stats
-_Last update: 2027-01-01 22:54 UTC. 24 IOCs (url: 12, ip: 12); 12 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
+_Last update: 2027-01-02 06:00 UTC. 24 IOCs (url: 12, ip: 12); 17 first seen under 6h ago. File-hash feed: 0 SHA-256 · 0 SHA-1 · 0 MD5._
 
 <img src="assets/families.svg" alt="family breakdown" width="100%">
 
 | # | IOC (defanged) | Type | Family | Score | Band | ATT&CK |
 |---|---|---|---|---|---|---|
-| 1 | `hxxp://ceterom[.]help/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 2 | `hxxp://clalm-hadiah-10jt[.]dadanasa[.]biz[.]id/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 3 | `hxxp://gemini-balance[.]475500[.]xyz/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 4 | `hxxp://gemini3[.]618816[.]xyz/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 5 | `hxxp://ishopgh[.]live/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 6 | `hxxp://js-1-2[.]cc/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 7 | `hxxp://nd7sf-458-qxzc-uvslt-01-11-2026-aa[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 8 | `hxxp://project-heimdall[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 9 | `hxxp://shwta[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 10 | `hxxp://uphold-cdn-eng[.]pages[.]dev/connection-glass` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 11 | `hxxp://www[.]0112020[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 12 | `hxxp://www[.]claim-r0bux-100k[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
-| 13 | `134[.]122[.]140[.]185` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 14 | `143[.]92[.]43[.]153` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
-| 15 | `143[.]92[.]43[.]231` | ip | Cobaltstrike | 54 | medium | T1071, T1105 |
+| 1 | `hxxp://263918475-vx7m2q-nk5p9z-31[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 2 | `hxxp://3j9-yqird-71zbve-xm2-i0m[.]pages[.]dev/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 3 | `hxxp://80uhiy3[.]jimushiguang[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 4 | `hxxp://alert-notify-esl[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 5 | `hxxp://alert-notify-esl[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 6 | `hxxp://alerts-notify-esl[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 7 | `hxxp://alerts-notify-esl[.]sbs/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 8 | `hxxp://alerts-warning-esl[.]cfd/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 9 | `hxxp://allrobuux[.]blogspot[.]com/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 10 | `hxxp://cf[.]premiumcut[.]cn/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 11 | `hxxp://d33wubrfki0l68[.]cloudfront[.]net/ebca1206-ec9e-49b1-` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 12 | `hxxp://getcashnow-danaloanpaylater[.]tty1[.]web[.]id/` | url | phishing | 60 | medium | T1566.002, T1056.003 |
+| 13 | `101[.]36[.]108[.]91` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 14 | `141[.]98[.]11[.]117` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
+| 15 | `45[.]194[.]92[.]71` | ip | multi-blocklist | 54 | medium | T1595, T1110 |
 
 ## FAQ
 **How often does it update?** Every 2 hours. A commit is made only when the data changes.<br>

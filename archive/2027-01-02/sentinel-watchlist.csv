@@ -1,0 +1,25 @@
+Indicator,Type,Family,Score,Band,Mitre,FirstPublished
+http://263918475-vx7m2q-nk5p9z-31.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://3j9-yqird-71zbve-xm2-i0m.pages.dev/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://80uhiy3.jimushiguang.com/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://alert-notify-esl.cfd/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://alert-notify-esl.sbs/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://alerts-notify-esl.cfd/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://alerts-notify-esl.sbs/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://alerts-warning-esl.cfd/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://allrobuux.blogspot.com/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://cf.premiumcut.cn/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://d33wubrfki0l68.cloudfront.net/ebca1206-ec9e-49b1-b244-eb9f571725dc/indLi2chr.html,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+http://getcashnow-danaloanpaylater.tty1.web.id/,url,phishing,60,medium,"T1566.002, T1056.003",2027-01-02T05:59:57Z
+101.36.108.91,ip,multi-blocklist,54,medium,"T1595, T1110",2027-01-02T05:59:57Z
+141.98.11.117,ip,multi-blocklist,54,medium,"T1595, T1110",2027-01-02T05:59:57Z
+45.194.92.71,ip,multi-blocklist,54,medium,"T1595, T1110",2027-01-02T05:59:57Z
+77.239.124.25,ip,multi-blocklist,54,medium,"T1595, T1110",2027-01-02T05:59:57Z
+91.224.92.64,ip,multi-blocklist,54,medium,"T1595, T1110",2027-01-02T05:59:57Z
+134.122.140.185,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-12-30T06:02:55Z
+143.92.43.153,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-12-30T06:02:55Z
+143.92.43.231,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-12-30T06:02:55Z
+143.92.43.246,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-12-30T06:02:55Z
+193.142.146.30,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-12-30T06:02:55Z
+195.24.237.79,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-12-30T06:02:55Z
+223.26.62.209,ip,Cobaltstrike,54,medium,"T1071, T1105",2026-12-30T06:02:55Z
